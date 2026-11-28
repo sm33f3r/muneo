@@ -1,0 +1,441 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-11-28T21:10:07 UTC",
+    "report_type": "global",
+    "script_version": "2.0.0",
+    "schema_version": "3.0.0"
+  },
+  "market_structure": {
+    "total_market_cap_usd": 2063833699064.13,
+    "total_market_cap_change_24h_pct": -3.4984,
+    "total_volume_24h_usd": 44759203634.32,
+    "btc_dominance_pct": 57.7147,
+    "eth_dominance_pct": 9.7329,
+    "total2_usd": 872698292586.51,
+    "total3_usd": 671827385479.77,
+    "active_cryptocurrencies": 21188,
+    "altcoin_season_index": 77,
+    "altcoin_season_label": "altcoin_season",
+    "altcoin_season_lean": "bullish",
+    "altcoin_season_data_note": "Computed from 7d returns (CoinGecko free tier does not support 90d window)",
+    "top_gainers": [
+      {
+        "symbol": "O",
+        "name": "o1.exchange",
+        "price_change_24h_pct": 32.7223,
+        "price_usd": 0.885106,
+        "market_cap_usd": 142623500
+      },
+      {
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price_change_24h_pct": 10.4752,
+        "price_usd": 1.28,
+        "market_cap_usd": 1936656652
+      },
+      {
+        "symbol": "SENT",
+        "name": "Sentient",
+        "price_change_24h_pct": 7.4119,
+        "price_usd": 0.02473744,
+        "market_cap_usd": 179052002
+      },
+      {
+        "symbol": "MNT",
+        "name": "Mantle",
+        "price_change_24h_pct": 5.5923,
+        "price_usd": 0.392264,
+        "market_cap_usd": 1299171762
+      },
+      {
+        "symbol": "FIGR_HELOC",
+        "name": "Figure Heloc",
+        "price_change_24h_pct": 5.2972,
+        "price_usd": 1.059,
+        "market_cap_usd": 29067146375
+      }
+    ],
+    "top_losers": [
+      {
+        "symbol": "WLFI",
+        "name": "World Liberty Financial",
+        "price_change_24h_pct": -53.4707,
+        "price_usd": 0.01701219,
+        "market_cap_usd": 539773596
+      },
+      {
+        "symbol": "M",
+        "name": "MemeCore",
+        "price_change_24h_pct": -16.59,
+        "price_usd": 0.698697,
+        "market_cap_usd": 1609193591
+      },
+      {
+        "symbol": "TRUMP",
+        "name": "Official Trump",
+        "price_change_24h_pct": -12.4473,
+        "price_usd": 0.759383,
+        "market_cap_usd": 223181837
+      },
+      {
+        "symbol": "MET",
+        "name": "Meteora",
+        "price_change_24h_pct": -12.037,
+        "price_usd": 0.175386,
+        "market_cap_usd": 100229775
+      },
+      {
+        "symbol": "MON",
+        "name": "Monad",
+        "price_change_24h_pct": -9.16,
+        "price_usd": 0.00942691,
+        "market_cap_usd": 243399097
+      }
+    ]
+  },
+  "btc": {
+    "price_usd": 59286,
+    "price_change_24h_pct": -0.8258,
+    "price_change_7d_pct": -1.6189,
+    "market_cap_usd": 1192706956437,
+    "volume_24h_usd": 15198363417,
+    "direction": "neutral",
+    "oi_usd": 5859184097.61,
+    "funding_rate_latest": 3.174e-05,
+    "funding_rate_7d_avg": 4.705904761904762e-05,
+    "funding_lean": "neutral",
+    "long_short_ratio": 2.9809,
+    "long_account_pct": 74.88,
+    "short_account_pct": 25.12,
+    "btc_ls_lean": "bearish"
+  },
+  "eth": {
+    "price_usd": 1645.01,
+    "price_change_24h_pct": -1.2807,
+    "price_change_7d_pct": -2.3132,
+    "market_cap_usd": 201124078213,
+    "volume_24h_usd": 7204154309,
+    "eth_btc_ratio": 0.027747,
+    "eth_btc_lean": "neutral"
+  },
+  "defi": {
+    "total_defi_tvl_usd": 67484053484.96,
+    "stablecoin_market_cap_usd": 282649180287.19,
+    "stablecoin_dominance_pct": 13.6953
+  },
+  "macro_news": {
+    "source": "finnhub",
+    "article_count_24h": 17,
+    "headlines": [
+      {
+        "headline": "At risk of losing power, Netanyahu makes unity appeal to rival Eisenkot - Reuters",
+        "summary": "At risk of losing power, Netanyahu makes unity appeal to rival Eisenkot\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNldPM3Z2QVFKbkFuXzFyT29KandURVRPMzFEYXkyWkRaNWxXRTlXRGpsOTBsc3JOTXQ3WWtIcnhBSHM4bkRUVHBfMWFzVERwQUFBWHZ4MWFrME5IekZtMWpndXZZTERLYmc3NDY3LUx0Njh6Q3oyTHZRS0RTMUpLc0dyQm9DQUZfZG4yU0RVdkhuLTloeXpoODZqdXNWc0tMRTFMdlZLdzNTa2FZSktpd2RsbFJxZWJnWnR6Z3ZHbzZZRmc?oc=5",
+        "published_at": "2026-11-28T18:54:39Z"
+      },
+      {
+        "headline": "Turnout down sharply at largely peaceful marches across France - Reuters",
+        "summary": "Turnout down sharply at largely peaceful marches across France\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNHZ0cXB1X2pldzlTQS1zX3BkMkM0V1hheTcxSHd6dnhzOEdxMG9OQXlWREl5dXY5cjRGLWVqZUxzS0hZWkRRUFdOU0t0U3JGdmpFSy1sQWNhaVplcDhqZk5MYkhaTHlSSEI1NENYNVNDZm1rWVduR0dBcm1EcV9PMWNkSkZiZVFCYi1BcEFnSjJ1ZzZELWZXc085U2p0UjV6WWgw?oc=5",
+        "published_at": "2026-11-28T18:50:53Z"
+      },
+      {
+        "headline": "Indian police disperse protest outside Meta offices with water cannon - Reuters",
+        "summary": "Indian police disperse protest outside Meta offices with water cannon\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT1FMamFEdzdHVi1acTN1REVHV0NBNmwtTENMZm5rRmdPZHU5ekxQWDBldzZyVHdlRmVtMXEyY1RoWjRrWVRmQ3ZDTzRFeExQWVJ2WFZ4SEU2TDI5NWhrUTlmYXZHQTB3YVZtSlVOdzQ2Mko0VEdHZHlFa1JNYnlobG9EZTJpYUFabjhNd1M3V2lPOVNrSGF1RWxpOHVtR2QwT01TSmxycVQ4ZVFvM0ttVHVBQUt0ejJz?oc=5",
+        "published_at": "2026-11-28T18:49:20Z"
+      },
+      {
+        "headline": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry - Reuters",
+        "summary": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOEc2MTE4aHNhMGczT0FVRUtLLWRQYU5PMGJLeHJaRXM4c1B3emJqS0c5Y1VfQXlwZ2haOV92dl9sbEF3bTRRWXN4dWJjUkpOcUl2QXA4TXN6Vm01T0s1aTFYSVU2N05YZU1mZ0xSRjVTUkR2X2stYkFoY3F5bmd0NTNTemVRZFAxOHIwY1FVYWpsY21IMHpLdGd2UDFvS0FNVDdHaklDT3JSYWdzTkFhWURvNnpJdTh0T3lJTWxjOA?oc=5",
+        "published_at": "2026-11-28T18:16:09Z"
+      },
+      {
+        "headline": "Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh - Reuters",
+        "summary": "Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
+        "published_at": "2026-11-28T17:03:43Z"
+      },
+      {
+        "headline": "MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic - Reuters",
+        "summary": "MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSlN6bWNCajEzSzJDU0o3Qk5qQnJiS3Zxb2VaUnFjM05vM0hkZ2E3NnJNeXlVdEVVMkNwdGRXcmRaTGF3bHI4emRsaVhaTHVtV3dmNDJlWUFGY1YzTTFxNlNkaFViN1FYdlo3WVM4SUJlaTZkc1AyVE9MdmZkMDdYeE1wR3RzRXFzeTVvY0lrczh4N1ZGXzM4NWR2MmF6NkRYeDBWNEtMOEswT3BxU2dxYllRcmM?oc=5",
+        "published_at": "2026-11-28T17:02:37Z"
+      },
+      {
+        "headline": "Student-led protest against government turns violent in Albania - Reuters",
+        "summary": "Student-led protest against government turns violent in Albania\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbWR1RkhnZFQ4bkwtc0RrcGR1aE9Vbjd4LW1DMFNYN2RDbk81a3lkZ3lLWnl3d05BV2RLQjAtc1JwOTBoS09iVTA2RG1RR1RFczZVOFcyOFdHaTZsTkhCSW94SnNuQkFpcC1TbEhJMzFma2k0X2dad3FQZ1NaT3BRNkF3Q296Tm96SVU0?oc=5",
+        "published_at": "2026-11-28T16:48:01Z"
+      },
+      {
+        "headline": "Armed individuals exit ship off Yemen with crew safe, says UK agency - Reuters",
+        "summary": "Armed individuals exit ship off Yemen with crew safe, says UK agency\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSmJza0RDY1R0YmlvRDBuNkxHYkRHc012MDVlS0stTzcwTVZuNGpTZ3dHZFI4UlFXekZlek1VbE1rYTV2OXhJRUdkLWZDa0dUX0NxNWVUb3FCY3dBSlc0T1Y5d0NHdjhmeXVvSTA4Sk1EamlUaTdYMXJoMHRNWm5TQXJTcWYxRi1qTy1mNzk5NkxQNlhyTTlsYzJNVExXNHBoamlfNTVGbXlkbWwwTkZYcFVpOWVRdXJZZEE?oc=5",
+        "published_at": "2026-11-28T14:35:47Z"
+      },
+      {
+        "headline": "Afghanistan school blast kills 7 students, injures up to 99 - Reuters",
+        "summary": "Afghanistan school blast kills 7 students, injures up to 99\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcVRKa09nUTkyZHR6Tnp6aTFwNzFYOHd0WGRtWjFEU2Z4RmFvRzVETWJwbEF4WHROdnpCVU9NMVBYYUJtbVU5NzVqNEVkaEVhNUtmMHFrbFE0cW5OQmdXYkpiV0JvbGoteXRYamR6Mjl0clR1cmp2elB5LU9IOUFjZzcwSXFjTXVxcy1XbmJHdGQwbjZMREhfNzRwS29Jck8zbURsQkdoTXMtZw?oc=5",
+        "published_at": "2026-11-28T14:25:38Z"
+      },
+      {
+        "headline": "The doctor, the patient and the smartwatch: What physicians think of the third voice at your appointment",
+        "summary": "Many Americans use a smartwatch or fitness tracker to collect their health data, and doctors say the devices are increasingly becoming part of annual checkups.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/make-it/2026/11/28/wearable-health-trackers-doctors.html",
+        "published_at": "2026-11-28T13:00:02Z"
+      }
+    ]
+  },
+  "macro": {
+    "dxy": 104.04,
+    "dxy_lean": "neutral",
+    "dxy_source": "computed_ice_formula",
+    "dxy_calculation_note": "Computed from Alpha Vantage FX_DAILY closes (EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF) using ICE's published DXY formula. Null if any of the six FX pairs failed to fetch.",
+    "broad_dollar_index": 123.5978,
+    "broad_dollar_index_lean": "neutral",
+    "broad_dollar_index_note": "FRED DTWEXBGS (Nominal Broad U.S. Dollar Index, base Jan 2006=100) \u2014 a different, broader basket than ICE DXY. Not comparable in scale to dxy above.",
+    "spy_close": 728.32,
+    "spy_change_pct": 1.6213,
+    "spy_lean": "bullish",
+    "vix_close": 26.8,
+    "vix_lean": "bearish",
+    "coinbase_btc_price_usd": 59280.64,
+    "coinbase_premium_pct": -0.009041,
+    "coinbase_premium_lean": "neutral"
+  },
+  "tech_equities": {
+    "fetched_at": "2026-11-28T21:10:07 UTC",
+    "stocks": {
+      "NVDA": {
+        "close": 150.49,
+        "change_pct": 0.7971,
+        "prev_close": 149.3
+      },
+      "AMD": {
+        "close": 424.54,
+        "change_pct": 4.5588,
+        "prev_close": 406.03
+      },
+      "TSM": {
+        "close": 353.34,
+        "change_pct": 3.2132,
+        "prev_close": 342.34
+      },
+      "SMCI": {
+        "close": 23.76,
+        "change_pct": 1.9305,
+        "prev_close": 23.31
+      },
+      "005930.KS": {
+        "close": null,
+        "change_pct": null,
+        "prev_close": null
+      },
+      "QQQ": {
+        "close": 650.99,
+        "change_pct": 2.6911,
+        "prev_close": 633.93
+      },
+      "SOXX": {
+        "close": 134.07,
+        "change_pct": 4.7586,
+        "prev_close": 127.98
+      }
+    },
+    "tech_sector_lean": "bullish"
+  },
+  "etf_flows": {
+    "source": "sosovalue",
+    "data_date": "2026-11-27",
+    "total_net_inflow_usd": -389031583.77,
+    "total_net_assets_usd": 71338635414.82,
+    "total_value_traded_usd": 2037421588.0,
+    "cum_net_inflow_usd": 51199927856.31,
+    "flow_lean": "bearish",
+    "fetch_note": null
+  },
+  "liquidation_map": {
+    "source": "binance_futures",
+    "window_hours": 24,
+    "band_pct": 5.0,
+    "btc_reference_price": 59286,
+    "liq_clusters_above_usd": null,
+    "liq_clusters_below_usd": null,
+    "liq_pressure_lean": null,
+    "liq_count_above": 0,
+    "liq_count_below": 0,
+    "fetch_note": null
+  },
+  "sentiment": {
+    "fear_greed_value": 9,
+    "fear_greed_label": "Extreme fear",
+    "fear_greed_lean": "bullish"
+  },
+  "news": {
+    "source": "rss",
+    "article_count_24h": 13,
+    "positive_count": 5,
+    "negative_count": 2,
+    "neutral_count": 6,
+    "sentiment_ratio": 0.3846,
+    "news_volume_lean": "neutral",
+    "news_spike": false,
+    "top_headlines": [
+      {
+        "title": "WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO",
+        "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
+        "published_at": "2026-11-28T20:33:47+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
+        "url": "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter",
+        "published_at": "2026-11-28T18:01:02+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
+        "url": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
+        "published_at": "2026-11-28T17:01:02+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "CZ says Netflix\u2019s \u2018The Altruists\u2019 is \u2018basically defamation,\u2019 says he is talking to lawyers",
+        "url": "https://www.theblock.co/news/business/2026-11-28-cz-says-netflixs-the-altruists-is-basically-defamation-says-he-is-talking-to-lawyers-447599",
+        "published_at": "2026-11-28T15:16:48+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Russia Is Turning Pigeons Into Cyborg Drones\u2014and You Can Now Hire Them",
+        "url": "https://decrypt.co/384126/russia-pigeons-icyborg-drones-you-can-now-hire-them",
+        "published_at": "2026-11-28T14:01:02+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Here\u2019s what happened in crypto today",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-11-28T13:55:00+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
+        "url": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-11-28T13:28:00+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Crypto Fear And Greed Index: 16 Days Of Panic, But Is The Bitcoin Crash Really Over?",
+        "url": "https://bitcoinist.com/crypto-fear-and-greed-index-bitcoin-crash-bottom/",
+        "published_at": "2026-11-28T12:29:33+00:00",
+        "source": "Bitcoinist.com",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "ASEAN+3 agrees on initiative to explore crypto payments cooperation",
+        "url": "https://cointelegraph.com/news/asean3-agrees-on-initiative-to-explore-crypto-payments-cooperation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-11-28T10:31:00+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Binance plans Asia hub in Bhutan, receives preliminary approval",
+        "url": "https://cointelegraph.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-11-28T07:43:00+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      }
+    ]
+  },
+  "signal_summary": {
+    "signals_evaluated": 17,
+    "signals_available": 16,
+    "signals_null": 1,
+    "bullish_count": 4,
+    "bearish_count": 4,
+    "neutral_count": 8,
+    "overall_lean": "neutral",
+    "signals": {
+      "market_cap_direction_lean": "bearish",
+      "btc_dominance_lean": "neutral",
+      "altcoin_season_lean": "bullish",
+      "btc_direction_lean": "neutral",
+      "btc_funding_lean": "neutral",
+      "btc_ls_lean": "bearish",
+      "eth_btc_lean": "neutral",
+      "dxy_lean": "neutral",
+      "broad_dollar_index_lean": "neutral",
+      "spy_lean": "bullish",
+      "vix_lean": "bearish",
+      "fear_greed_lean": "bullish",
+      "news_volume_lean": "neutral",
+      "tech_sector_lean": "bullish",
+      "coinbase_premium_lean": "neutral",
+      "etf_flow_lean": "bearish",
+      "liq_pressure_lean": null
+    }
+  },
+  "fetch_errors": [
+    "Finnhub 005930.KS quote \u2014 HTTP 403",
+    "Binance BTC liquidation clusters \u2014 HTTP 404"
+  ]
+}
