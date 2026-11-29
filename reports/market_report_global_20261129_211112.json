@@ -1,0 +1,441 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-11-29T21:10:07 UTC",
+    "report_type": "global",
+    "script_version": "2.0.0",
+    "schema_version": "3.0.0"
+  },
+  "market_structure": {
+    "total_market_cap_usd": 2053380117102.86,
+    "total_market_cap_change_24h_pct": -2.9419,
+    "total_volume_24h_usd": 46120318625.31,
+    "btc_dominance_pct": 58.6832,
+    "eth_dominance_pct": 9.8535,
+    "total2_usd": 848390719259.52,
+    "total3_usd": 646060617435.38,
+    "active_cryptocurrencies": 21160,
+    "altcoin_season_index": 68,
+    "altcoin_season_label": "neutral",
+    "altcoin_season_lean": "neutral",
+    "altcoin_season_data_note": "Computed from 7d returns (CoinGecko free tier does not support 90d window)",
+    "top_gainers": [
+      {
+        "symbol": "RAIN",
+        "name": "Rain",
+        "price_change_24h_pct": 42.2272,
+        "price_usd": 0.00304935,
+        "market_cap_usd": 2197088916
+      },
+      {
+        "symbol": "KNTQ",
+        "name": "Kinetiq",
+        "price_change_24h_pct": 26.8803,
+        "price_usd": 0.250317,
+        "market_cap_usd": 95947170
+      },
+      {
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price_change_24h_pct": 12.915,
+        "price_usd": 1.45,
+        "market_cap_usd": 2167093770
+      },
+      {
+        "symbol": "LIT",
+        "name": "Lighter",
+        "price_change_24h_pct": 11.4943,
+        "price_usd": 2.82,
+        "market_cap_usd": 705105982
+      },
+      {
+        "symbol": "DRV",
+        "name": "Derive",
+        "price_change_24h_pct": 9.6279,
+        "price_usd": 0.375349,
+        "market_cap_usd": 398790214
+      }
+    ],
+    "top_losers": [
+      {
+        "symbol": "O",
+        "name": "o1.exchange",
+        "price_change_24h_pct": -21.8687,
+        "price_usd": 0.691243,
+        "market_cap_usd": 110316063
+      },
+      {
+        "symbol": "FF",
+        "name": "Falcon Finance",
+        "price_change_24h_pct": -6.5406,
+        "price_usd": 0.091051,
+        "market_cap_usd": 322837175
+      },
+      {
+        "symbol": "TRUMP",
+        "name": "Official Trump",
+        "price_change_24h_pct": -5.8919,
+        "price_usd": 0.714812,
+        "market_cap_usd": 209778103
+      },
+      {
+        "symbol": "WLFI",
+        "name": "World Liberty Financial",
+        "price_change_24h_pct": -4.8432,
+        "price_usd": 0.01615813,
+        "market_cap_usd": 512154219
+      },
+      {
+        "symbol": "BTSE",
+        "name": "BTSE Token",
+        "price_change_24h_pct": -3.8411,
+        "price_usd": 1.11,
+        "market_cap_usd": 180090627
+      }
+    ]
+  },
+  "btc": {
+    "price_usd": 59960,
+    "price_change_24h_pct": 1.1415,
+    "price_change_7d_pct": -0.7389,
+    "market_cap_usd": 1206079685191,
+    "volume_24h_usd": 19702841175,
+    "direction": "bullish",
+    "oi_usd": 5971696293.28,
+    "funding_rate_latest": 6.961e-05,
+    "funding_rate_7d_avg": 5.434523809523809e-05,
+    "funding_lean": "neutral",
+    "long_short_ratio": 3.075,
+    "long_account_pct": 75.46,
+    "short_account_pct": 24.54,
+    "btc_ls_lean": "bearish"
+  },
+  "eth": {
+    "price_usd": 1654.05,
+    "price_change_24h_pct": 0.5863,
+    "price_change_7d_pct": -2.8596,
+    "market_cap_usd": 202228224186,
+    "volume_24h_usd": 7082164633,
+    "eth_btc_ratio": 0.027586,
+    "eth_btc_lean": "bearish"
+  },
+  "defi": {
+    "total_defi_tvl_usd": 68188698949.79,
+    "stablecoin_market_cap_usd": 282123090514.76,
+    "stablecoin_dominance_pct": 13.7394
+  },
+  "macro_news": {
+    "source": "finnhub",
+    "article_count_24h": 19,
+    "headlines": [
+      {
+        "headline": "Yemen's Houthis say they attacked Saudi Arabia's Jeddah port - Reuters",
+        "summary": "Yemen's Houthis say they attacked Saudi Arabia's Jeddah port\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTlZHa0o4YTdXZkgwYlJwQ2lmQ3ZvQ3FGOHZxcVZ5T281WGl5YUI1RE83NExhSmxEOVM2UEpjakoxWDhhMkdFY205VjNycnZuSGVKTlhJcjFsTXpvblVWRnJVVmF0ankyQXFQY0NiNU13aVU1cks5WFZNS2x4clpxZ1VzRmVuWVhUSElHT1JqZV94MjMwcGpwaF9QamRXRWtKRE41T19yQnVRZzVsR292NUZTbFl0NjNsMzItS0N0QWlVQUoxc3dJeFJRSQ?oc=5",
+        "published_at": "2026-11-29T20:13:53Z"
+      },
+      {
+        "headline": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge - Reuters",
+        "summary": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
+        "published_at": "2026-11-29T19:13:52Z"
+      },
+      {
+        "headline": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says - Reuters",
+        "summary": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV21PbzhmclNPajRGeHd3Rk9BekIwOHMzREY2RERTT3V5d0JOZmdsM0NXVzM5YWljUXJvaHFLbG5Eck1hc1RjUUtrVGpWb3Fqei1RTmJ3RlgtR21zZFhaZUJhR01oRVBSVUNCXzZwQkd6MFhnWTRkbXdqNUlWS3ppVjdLQmZTZHFRcF90bDBNaXlHMU5SeTZnUkU4M25aT3RKWE9Wc3RrdlE1anVNUU9fMEFaaElnRWR5NFRLYWJNcG9QeFNRWUR1dDNMMA?oc=5",
+        "published_at": "2026-11-29T19:00:29Z"
+      },
+      {
+        "headline": "Jordan's Court of Cassation upholds death sentences for perpetrators of deadly church attack - Reuters",
+        "summary": "Jordan's Court of Cassation upholds death sentences for perpetrators of deadly church attack\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMlR4dWVndlhrR3o0OVZzQ0VsVlhZZjB0RXQydC16Ym1fMTU5bnZBUVByQ1dsVzA2WVN4dHB2NkpFaHIzb3pydEM3NU9nZmR3Ql9wMWRhVDdFUGE5cTRBU3NpakZHa0R2dDFFdE9yNF9fM1psaGppWGloMm9rSnRhalZqazlzTUR4dVhLLVFvcjU1ams1ZjhzWDI0MUwwa05seDE5djVBcWg3SzVyZ3U1emZjTG1jelBkQmxaZnhRbHN3SzI0VU44?oc=5",
+        "published_at": "2026-11-29T17:39:21Z"
+      },
+      {
+        "headline": "Israel's Eisenkot plays down unity government option after meeting Netanyahu - Reuters",
+        "summary": "Israel's Eisenkot plays down unity government option after meeting Netanyahu\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZFNib0xiSGVaSTFjcV9tSlJueUc2YW1paTU2b1l3UmcwSW9XaERxWHRXX3JqWHA5Y1Uzb2hvZERJdVJVQm9XRk13azI0MkxlWHIwNFVWY1BnNVZBVk9LMTRSeXU0RnlUUlh2eWFkZWNOX2tJYkQ5bTgzMzdWOGpGbm1tMWUwdlczUmMyVDVweXVvdEtucThKSlktS3o0SUhGeUR1bldXNVRWWGE3ajN6NkVJdWhRc2wzeHQxQTMwMk1MRFFIQWNB?oc=5",
+        "published_at": "2026-11-29T17:26:59Z"
+      },
+      {
+        "headline": "4 big things we're watching in the stock market in the week ahead",
+        "summary": "Stocks will look to build on Friday's momentum as they enter the final month of 2026.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/11/29/4-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+        "published_at": "2026-11-29T15:49:19Z"
+      },
+      {
+        "headline": "Iran presses for border security as Iraqi security official visits Tehran - Reuters",
+        "summary": "Iran presses for border security as Iraqi security official visits Tehran\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMmtWVENkdzUwWUY2aU5DTllLSklrdEtFS3o4ekwwamJmWHY2d2tiNzNldk5CS3NETVFSX0VZckE5SWlmWkxwLXBYNldXVHJCMHc4VnBpNWI3VHFNYkZXbVd3dVJ1QV9aLWl0S1k4UFhEaEs4N2h6QlowM0Y2Z1VhTElUTFUtSlpyUXJBeTZNOWMtY3dsY1VCSGlFSVJ1ellKbGR5Y1VkWFJJcXV0UjdIYldCSEpXTkg0eGVISQ?oc=5",
+        "published_at": "2026-11-29T14:35:44Z"
+      },
+      {
+        "headline": "I\u2019m a psychologist who studies couples: People in the happiest relationships avoid 4 types of apologies that make things worse\u2014and do this instead",
+        "summary": "Psychologist Mark Travers says a good apology is unconditional, comes without justification, centers your partner and is followed by real behavior change.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/make-it/2026/11/29/relationship-apology-mistakes.html",
+        "published_at": "2026-11-29T13:48:01Z"
+      },
+      {
+        "headline": "Netflix's gaming strategy is maturing. Will it pay off?",
+        "summary": "Netflix has narrowed its gaming push to four areas as it seeks stronger engagement, retention and a clearer payoff from games.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
+        "published_at": "2026-11-29T13:00:01Z"
+      },
+      {
+        "headline": "How to limit kids\u2019 smartphone use at home\u2014and raise happier, more successful children, from a psychiatrist",
+        "summary": "Parents may stress over what age to give their kids a smartphone. How much screen time they get should be just as concerning, says an Ivy League psychiatrist.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/make-it/2026/11/29/limit-kids-smartphone-use-home.html",
+        "published_at": "2026-11-29T13:00:01Z"
+      }
+    ]
+  },
+  "macro": {
+    "dxy": 104.04,
+    "dxy_lean": "neutral",
+    "dxy_source": "computed_ice_formula",
+    "dxy_calculation_note": "Computed from Alpha Vantage FX_DAILY closes (EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF) using ICE's published DXY formula. Null if any of the six FX pairs failed to fetch.",
+    "broad_dollar_index": 123.5978,
+    "broad_dollar_index_lean": "neutral",
+    "broad_dollar_index_note": "FRED DTWEXBGS (Nominal Broad U.S. Dollar Index, base Jan 2006=100) \u2014 a different, broader basket than ICE DXY. Not comparable in scale to dxy above.",
+    "spy_close": 728.32,
+    "spy_change_pct": 1.6213,
+    "spy_lean": "bullish",
+    "vix_close": 26.8,
+    "vix_lean": "bearish",
+    "coinbase_btc_price_usd": 59904.02,
+    "coinbase_premium_pct": -0.093362,
+    "coinbase_premium_lean": "bearish"
+  },
+  "tech_equities": {
+    "fetched_at": "2026-11-29T21:10:07 UTC",
+    "stocks": {
+      "NVDA": {
+        "close": 150.49,
+        "change_pct": 0.7971,
+        "prev_close": 149.3
+      },
+      "AMD": {
+        "close": 424.54,
+        "change_pct": 4.5588,
+        "prev_close": 406.03
+      },
+      "TSM": {
+        "close": 353.34,
+        "change_pct": 3.2132,
+        "prev_close": 342.34
+      },
+      "SMCI": {
+        "close": 23.76,
+        "change_pct": 1.9305,
+        "prev_close": 23.31
+      },
+      "005930.KS": {
+        "close": null,
+        "change_pct": null,
+        "prev_close": null
+      },
+      "QQQ": {
+        "close": 650.99,
+        "change_pct": 2.6911,
+        "prev_close": 633.93
+      },
+      "SOXX": {
+        "close": 134.07,
+        "change_pct": 4.7586,
+        "prev_close": 127.98
+      }
+    },
+    "tech_sector_lean": "bullish"
+  },
+  "etf_flows": {
+    "source": "sosovalue",
+    "data_date": "2026-11-27",
+    "total_net_inflow_usd": -389031583.77,
+    "total_net_assets_usd": 71338635414.82,
+    "total_value_traded_usd": 2037421588.0,
+    "cum_net_inflow_usd": 51199927856.31,
+    "flow_lean": "bearish",
+    "fetch_note": null
+  },
+  "liquidation_map": {
+    "source": "binance_futures",
+    "window_hours": 24,
+    "band_pct": 5.0,
+    "btc_reference_price": 59960,
+    "liq_clusters_above_usd": null,
+    "liq_clusters_below_usd": null,
+    "liq_pressure_lean": null,
+    "liq_count_above": 0,
+    "liq_count_below": 0,
+    "fetch_note": null
+  },
+  "sentiment": {
+    "fear_greed_value": 9,
+    "fear_greed_label": "Extreme fear",
+    "fear_greed_lean": "bullish"
+  },
+  "news": {
+    "source": "rss",
+    "article_count_24h": 10,
+    "positive_count": 2,
+    "negative_count": 1,
+    "neutral_count": 7,
+    "sentiment_ratio": 0.2,
+    "news_volume_lean": "bearish",
+    "news_spike": false,
+    "top_headlines": [
+      {
+        "title": "Leading cryptography researchers launch group for disclosing cryptographic breaks",
+        "url": "https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622",
+        "published_at": "2026-11-29T19:53:07+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
+        "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
+        "published_at": "2026-11-29T17:01:02+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "What Is Qwen? A Guide to Alibaba\u2019s AI Model Family",
+        "url": "https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family",
+        "published_at": "2026-11-29T16:01:02+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Here\u2019s what happened in crypto today",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-11-29T13:22:00+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Crypto ATM kiosks face potential January deadline in Massachusetts: Report",
+        "url": "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-11-29T13:18:00+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "AI agents can already move money \u2014 who is accountable when they get it wrong?",
+        "url": "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-11-29T11:30:00+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
+        "url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-11-29T10:38:00+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "How Transparent Is Crypto.com\u2019s Proof Of Reserves? New Questions Emerge",
+        "url": "https://bitcoinist.com/crypto-com-proof-of-reserves-scrutiny/",
+        "published_at": "2026-11-29T08:58:23+00:00",
+        "source": "Bitcoinist.com",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
+        "url": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-11-29T07:55:00+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Russian venture capitalist revealed as multibillion-dollar stakeholder in Tether: FT",
+        "url": "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607",
+        "published_at": "2026-11-28T22:09:15+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      }
+    ]
+  },
+  "signal_summary": {
+    "signals_evaluated": 17,
+    "signals_available": 16,
+    "signals_null": 1,
+    "bullish_count": 4,
+    "bearish_count": 7,
+    "neutral_count": 5,
+    "overall_lean": "neutral",
+    "signals": {
+      "market_cap_direction_lean": "bearish",
+      "btc_dominance_lean": "neutral",
+      "altcoin_season_lean": "neutral",
+      "btc_direction_lean": "bullish",
+      "btc_funding_lean": "neutral",
+      "btc_ls_lean": "bearish",
+      "eth_btc_lean": "bearish",
+      "dxy_lean": "neutral",
+      "broad_dollar_index_lean": "neutral",
+      "spy_lean": "bullish",
+      "vix_lean": "bearish",
+      "fear_greed_lean": "bullish",
+      "news_volume_lean": "bearish",
+      "tech_sector_lean": "bullish",
+      "coinbase_premium_lean": "bearish",
+      "etf_flow_lean": "bearish",
+      "liq_pressure_lean": null
+    }
+  },
+  "fetch_errors": [
+    "Finnhub 005930.KS quote \u2014 HTTP 403",
+    "Binance BTC liquidation clusters \u2014 HTTP 404"
+  ]
+}
