@@ -1,0 +1,441 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-11-30T21:10:09 UTC",
+    "report_type": "global",
+    "script_version": "2.0.0",
+    "schema_version": "3.0.0"
+  },
+  "market_structure": {
+    "total_market_cap_usd": 2055519505316.05,
+    "total_market_cap_change_24h_pct": -3.3195,
+    "total_volume_24h_usd": 71377699638.76,
+    "btc_dominance_pct": 57.4432,
+    "eth_dominance_pct": 9.7563,
+    "total2_usd": 874762378704.08,
+    "total3_usd": 674219887263.48,
+    "active_cryptocurrencies": 21137,
+    "altcoin_season_index": 72,
+    "altcoin_season_label": "neutral",
+    "altcoin_season_lean": "neutral",
+    "altcoin_season_data_note": "Computed from 7d returns (CoinGecko free tier does not support 90d window)",
+    "top_gainers": [
+      {
+        "symbol": "EVAA",
+        "name": "EVAA Protocol",
+        "price_change_24h_pct": 156.3687,
+        "price_usd": 17.75,
+        "market_cap_usd": 117807167
+      },
+      {
+        "symbol": "QRL",
+        "name": "Quantum Resistant Ledger",
+        "price_change_24h_pct": 36.8334,
+        "price_usd": 1.25,
+        "market_cap_usd": 97920944
+      },
+      {
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price_change_24h_pct": 22.9108,
+        "price_usd": 1.78,
+        "market_cap_usd": 1779125827
+      },
+      {
+        "symbol": "JST",
+        "name": "JUST",
+        "price_change_24h_pct": 11.726,
+        "price_usd": 0.171146,
+        "market_cap_usd": 1372058181
+      },
+      {
+        "symbol": "GEOD",
+        "name": "Geodnet",
+        "price_change_24h_pct": 10.5898,
+        "price_usd": 0.198711,
+        "market_cap_usd": 149485092
+      }
+    ],
+    "top_losers": [
+      {
+        "symbol": "WLFI",
+        "name": "World Liberty Financial",
+        "price_change_24h_pct": -17.8852,
+        "price_usd": 0.01321519,
+        "market_cap_usd": 418907840
+      },
+      {
+        "symbol": "RAIN",
+        "name": "Rain",
+        "price_change_24h_pct": -13.8374,
+        "price_usd": 0.0026995,
+        "market_cap_usd": 1926260131
+      },
+      {
+        "symbol": "KITE",
+        "name": "Kite",
+        "price_change_24h_pct": -13.182,
+        "price_usd": 0.117372,
+        "market_cap_usd": 280600073
+      },
+      {
+        "symbol": "O",
+        "name": "o1.exchange",
+        "price_change_24h_pct": -9.342,
+        "price_usd": 0.628622,
+        "market_cap_usd": 100558584
+      },
+      {
+        "symbol": "SOSO",
+        "name": "SoSoValue",
+        "price_change_24h_pct": -8.0142,
+        "price_usd": 0.314882,
+        "market_cap_usd": 115600315
+      }
+    ]
+  },
+  "btc": {
+    "price_usd": 58711,
+    "price_change_24h_pct": -2.0847,
+    "price_change_7d_pct": -4.7324,
+    "market_cap_usd": 1180958369007,
+    "volume_24h_usd": 29904108899,
+    "direction": "bearish",
+    "oi_usd": 6289285712.71,
+    "funding_rate_latest": 3.966e-05,
+    "funding_rate_7d_avg": 5.701619047619048e-05,
+    "funding_lean": "neutral",
+    "long_short_ratio": 3.717,
+    "long_account_pct": 78.8,
+    "short_account_pct": 21.2,
+    "btc_ls_lean": "bearish"
+  },
+  "eth": {
+    "price_usd": 1639.84,
+    "price_change_24h_pct": -0.8976,
+    "price_change_7d_pct": -5.7272,
+    "market_cap_usd": 200496497165,
+    "volume_24h_usd": 10564458493,
+    "eth_btc_ratio": 0.027931,
+    "eth_btc_lean": "neutral"
+  },
+  "defi": {
+    "total_defi_tvl_usd": 66244061277.18,
+    "stablecoin_market_cap_usd": 281298216593.08,
+    "stablecoin_dominance_pct": 13.685
+  },
+  "macro_news": {
+    "source": "finnhub",
+    "article_count_24h": 36,
+    "headlines": [
+      {
+        "headline": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
+        "summary": "\"We're looking seriously at a challenge\" of Trump's new tariff plans, Liberty Justice Center Chairman and CEO Sara Albrecht told CNBC.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
+        "published_at": "2026-11-30T19:51:29Z"
+      },
+      {
+        "headline": "What's behind the surge in cybersecurity stocks. Plus, chip names extend their rebound",
+        "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/11/30/whats-behind-the-surge-in-cybersecurity-stocks-plus-chip-names-extend-their-rebound.html",
+        "published_at": "2026-11-30T19:25:53Z"
+      },
+      {
+        "headline": "Toyflation? US holiday shoppers face rare price rises for playthings - Reuters",
+        "summary": "Toyflation? US holiday shoppers face rare price rises for playthings\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWEt5LXZ6ZGdJZVdnbjZkanRLOVd6cGdjQlZuN3dLSEkyOFFCanNLZGhTX1Bwb3hKR1pYTklCdUxlNzM1ODFzbml1YkJ2dzN3aEpxT2hrMEVUVE93SkRlbEg2SERINjdNek8tcWdxQnBDR1oxdC1iZmNZZ0dScHNOT3liMlNwdm9PLV9pZmhPLXdFT2RIXzhIMmtWSm1nREJsRE5XN2FlQXRkX3hCOHlqektVbkVodjI3ckt0SGhpVk9NZw?oc=5",
+        "published_at": "2026-11-30T18:56:07Z"
+      },
+      {
+        "headline": "Assad adviser wanted over 2013 chemical attacks arrested in Beirut, sources say - Reuters",
+        "summary": "Assad adviser wanted over 2013 chemical attacks arrested in Beirut, sources say\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOExVam9SUmV2WHJSOFBFZ3k4dFZxYUYzSjhHb3ZHU1djaFRiNmdab0xITDlPYTMxWHo2RDRNQk5qZi1tdXRHazRJc3RlVm5RektPaWlMekd5VnFsalpvZHZPOVBGcG8zTHpYSEZ6bDhHdVI5clNYSEpOdnIzSEhMN0pQNWl3RFZZcXRkUy1SN01sZHlPbV80Y1hJWU1CbGFLMU1NX0UxOXBLZEd3cXlBS0IySksyMzZLclYxTnJHNkF6YThUTkxsLQ?oc=5",
+        "published_at": "2026-11-30T18:47:37Z"
+      },
+      {
+        "headline": "Netflix taps seasoned WBD execs for new film label",
+        "summary": "A month after departing Warner Bros. Discovery following the merger into Skydance, Pam Abdy and Mike De Luca have landed at Netflix.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
+        "published_at": "2026-11-30T18:42:50Z"
+      },
+      {
+        "headline": "EXCLUSIVE: Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia - Reuters",
+        "summary": "EXCLUSIVE: Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUTM1aFdnS3VUSk9pZGFlczNnbm9vM3hRTnJaTWF4R0pETlo4R1FuVUJhZjA3dFZhd1Y1UVliRzQ5ZnN6U3JLTXJXTFYtNmlfQXFkb2FmR05xckJfSEJWX0JJaFlFcFB6cjZmLTQ5S3BMT0dfMmFnYzN6VHA0OWJpclNsTnIzZERCbDNuZWtRTmp6TWFaR2ZpZ0xJcXd0YlRYa1VMRjdSOFhoMDVaSWdQVTFBOVdDSDRrS1VRb3E1RXIweTQ?oc=5",
+        "published_at": "2026-11-30T17:30:18Z"
+      },
+      {
+        "headline": "Explainer: Is Israel's Eisenkot close to forming a government? - Reuters",
+        "summary": "Explainer: Is Israel's Eisenkot close to forming a government?\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb0Q4V3ZES0lXLWxnaHJIdlNhbHBjcXo2VnRBSVhtVnlIc1ZUbXJ5QjhiaVBmYTcwekxabVhqTGtRYWRPeVpBaTMzQncwSU5nNHhnSC1pSXltamZnYmZNdHU4RklpNlF1alpMeXNXdllfZVc2ZTM0Y1RuM2tfdWVxeUlBblltRmpPNlNXSzEzMnh4djhVU1NvWEZ0OGxOWlU?oc=5",
+        "published_at": "2026-11-30T17:19:51Z"
+      },
+      {
+        "headline": "Cramer likes this transport stock and sees knock-on benefits from Anthropic's comeback",
+        "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/11/30/cramer-likes-this-transport-stock-and-sees-knock-on-benefits-from-anthropics-comeback.html",
+        "published_at": "2026-11-30T17:12:47Z"
+      },
+      {
+        "headline": "Don\u2019t make yourself indispensable at work, says expert: You\u2019ll \u2018accidentally trap yourself\u2019",
+        "summary": "Executive coach Melody Wilding, author of \"Managing Up,\" shares signs you're indispensable \u2014 and unpromotable \u2014 and how to escape the trap and get ahead.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/make-it/2026/11/30/dont-make-yourself-indispensable-at-work-executive-coach.html",
+        "published_at": "2026-11-30T17:05:01Z"
+      },
+      {
+        "headline": "We're booking profits in an industrial stock hovering near record highs",
+        "summary": "This marks our third trim of the stock this month.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/11/30/were-booking-profits-in-an-industrial-stock-hovering-near-record-highs-.html",
+        "published_at": "2026-11-30T16:33:45Z"
+      }
+    ]
+  },
+  "macro": {
+    "dxy": 104.04,
+    "dxy_lean": "neutral",
+    "dxy_source": "computed_ice_formula",
+    "dxy_calculation_note": "Computed from Alpha Vantage FX_DAILY closes (EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF) using ICE's published DXY formula. Null if any of the six FX pairs failed to fetch.",
+    "broad_dollar_index": 123.5978,
+    "broad_dollar_index_lean": "neutral",
+    "broad_dollar_index_note": "FRED DTWEXBGS (Nominal Broad U.S. Dollar Index, base Jan 2006=100) \u2014 a different, broader basket than ICE DXY. Not comparable in scale to dxy above.",
+    "spy_close": 728.32,
+    "spy_change_pct": 1.6213,
+    "spy_lean": "bullish",
+    "vix_close": 23.81,
+    "vix_lean": "neutral",
+    "coinbase_btc_price_usd": 58700.64,
+    "coinbase_premium_pct": -0.017646,
+    "coinbase_premium_lean": "neutral"
+  },
+  "tech_equities": {
+    "fetched_at": "2026-11-30T21:10:09 UTC",
+    "stocks": {
+      "NVDA": {
+        "close": 152.55,
+        "change_pct": 1.3689,
+        "prev_close": 150.49
+      },
+      "AMD": {
+        "close": 427.78,
+        "change_pct": 0.7632,
+        "prev_close": 424.54
+      },
+      "TSM": {
+        "close": 365.37,
+        "change_pct": 3.4047,
+        "prev_close": 353.34
+      },
+      "SMCI": {
+        "close": 23.78,
+        "change_pct": 0.0842,
+        "prev_close": 23.76
+      },
+      "005930.KS": {
+        "close": null,
+        "change_pct": null,
+        "prev_close": null
+      },
+      "QQQ": {
+        "close": 658.15,
+        "change_pct": 1.0999,
+        "prev_close": 650.99
+      },
+      "SOXX": {
+        "close": 137.91,
+        "change_pct": 2.8642,
+        "prev_close": 134.07
+      }
+    },
+    "tech_sector_lean": "bullish"
+  },
+  "etf_flows": {
+    "source": "sosovalue",
+    "data_date": "2026-11-27",
+    "total_net_inflow_usd": -389031583.77,
+    "total_net_assets_usd": 71338635414.82,
+    "total_value_traded_usd": 2037421588.0,
+    "cum_net_inflow_usd": 51199927856.31,
+    "flow_lean": "bearish",
+    "fetch_note": null
+  },
+  "liquidation_map": {
+    "source": "binance_futures",
+    "window_hours": 24,
+    "band_pct": 5.0,
+    "btc_reference_price": 58711,
+    "liq_clusters_above_usd": null,
+    "liq_clusters_below_usd": null,
+    "liq_pressure_lean": null,
+    "liq_count_above": 0,
+    "liq_count_below": 0,
+    "fetch_note": null
+  },
+  "sentiment": {
+    "fear_greed_value": 9,
+    "fear_greed_label": "Extreme fear",
+    "fear_greed_lean": "bullish"
+  },
+  "news": {
+    "source": "rss",
+    "article_count_24h": 43,
+    "positive_count": 6,
+    "negative_count": 9,
+    "neutral_count": 28,
+    "sentiment_ratio": 0.1395,
+    "news_volume_lean": "bearish",
+    "news_spike": true,
+    "top_headlines": [
+      {
+        "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
+        "url": "https://decrypt.co/384267/bitcoin-worst-month-since-june-2022-price-crashes",
+        "published_at": "2026-11-30T20:26:02+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "This AI System Automatically Finds Ways to Beat Nation-State Internet Censorship",
+        "url": "https://decrypt.co/384265/ai-system-circumvolve-beat-nation-state-internet-censorship",
+        "published_at": "2026-11-30T19:36:02+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Crypto mining and AI-related stocks surge as bitcoin trades below $60,000",
+        "url": "https://www.theblock.co/news/markets/2026-11-30-mining-ai-stocks-surge-bitcoin-trades-below-60000-448135",
+        "published_at": "2026-11-30T19:30:11+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "XRP Ledger\u2019s tokenized fund market posts 10x annual growth, led by credit funds",
+        "url": "https://cointelegraph.com/news/xrp-ledgers-tokenized-fund-market-posts-10x-annual-growth-credit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-11-30T19:26:45+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "SpaceX-Tesla Merger Is Getting Closer\u2014And With It, a $1.8 Billion Bitcoin Pile",
+        "url": "https://decrypt.co/384262/spacex-tesla-merger-getting-closer-1-8-billion-bitcoin-pile",
+        "published_at": "2026-11-30T18:48:50+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Galaxy\u2019s $103 Million SKY Deal Takes Aim at DeFi\u2019s Withdrawal Crisis",
+        "url": "https://bitcoinist.com/galaxy-sky-protocol-103-million-defi-deal/",
+        "published_at": "2026-11-30T18:18:17+00:00",
+        "source": "Bitcoinist.com",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "TD Cowen expects Democrats to investigate World Liberty Financial after token plunge",
+        "url": "https://www.theblock.co/news/business/2026-11-30-td-cowen-democrats-investigate-world-liberty-financial-wlfi-clarity-act-448119",
+        "published_at": "2026-11-30T18:03:17+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Tom Lee\u2019s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked",
+        "url": "https://decrypt.co/384260/tom-lee-bitmine-ethereum-fears-encryption-may-be-cracked",
+        "published_at": "2026-11-30T17:46:02+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Bitcoin misses tech rally as Anthropic reclaims $100",
+        "url": "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-11-30T17:12:32+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "House Democrats Plan Bill to Ban President, Lawmakers and Justices From Prediction Markets",
+        "url": "https://decrypt.co/384257/house-democrats-plan-bill-to-ban-president-lawmakers-and-justices-from-prediction-markets",
+        "published_at": "2026-11-30T17:11:58+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      }
+    ]
+  },
+  "signal_summary": {
+    "signals_evaluated": 17,
+    "signals_available": 16,
+    "signals_null": 1,
+    "bullish_count": 3,
+    "bearish_count": 5,
+    "neutral_count": 8,
+    "overall_lean": "neutral",
+    "signals": {
+      "market_cap_direction_lean": "bearish",
+      "btc_dominance_lean": "neutral",
+      "altcoin_season_lean": "neutral",
+      "btc_direction_lean": "bearish",
+      "btc_funding_lean": "neutral",
+      "btc_ls_lean": "bearish",
+      "eth_btc_lean": "neutral",
+      "dxy_lean": "neutral",
+      "broad_dollar_index_lean": "neutral",
+      "spy_lean": "bullish",
+      "vix_lean": "neutral",
+      "fear_greed_lean": "bullish",
+      "news_volume_lean": "bearish",
+      "tech_sector_lean": "bullish",
+      "coinbase_premium_lean": "neutral",
+      "etf_flow_lean": "bearish",
+      "liq_pressure_lean": null
+    }
+  },
+  "fetch_errors": [
+    "Finnhub 005930.KS quote \u2014 HTTP 403",
+    "Binance BTC liquidation clusters \u2014 HTTP 404"
+  ]
+}
