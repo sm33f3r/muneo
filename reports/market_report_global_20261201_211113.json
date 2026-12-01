@@ -1,0 +1,441 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-12-01T21:10:08 UTC",
+    "report_type": "global",
+    "script_version": "2.0.0",
+    "schema_version": "3.0.0"
+  },
+  "market_structure": {
+    "total_market_cap_usd": 2090404873591.78,
+    "total_market_cap_change_24h_pct": -0.0035,
+    "total_volume_24h_usd": 77072433967.36,
+    "btc_dominance_pct": 57.7207,
+    "eth_dominance_pct": 9.7686,
+    "total2_usd": 883807772205.86,
+    "total3_usd": 679604635025.07,
+    "active_cryptocurrencies": 21104,
+    "altcoin_season_index": 54,
+    "altcoin_season_label": "neutral",
+    "altcoin_season_lean": "neutral",
+    "altcoin_season_data_note": "Computed from 7d returns (CoinGecko free tier does not support 90d window)",
+    "top_gainers": [
+      {
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price_change_24h_pct": 33.8507,
+        "price_usd": 2.38,
+        "market_cap_usd": 2375243846
+      },
+      {
+        "symbol": "USELESS",
+        "name": "Useless Coin",
+        "price_change_24h_pct": 18.1972,
+        "price_usd": 0.095028,
+        "market_cap_usd": 95022155
+      },
+      {
+        "symbol": "KNTQ",
+        "name": "Kinetiq",
+        "price_change_24h_pct": 17.5307,
+        "price_usd": 0.270634,
+        "market_cap_usd": 101773483
+      },
+      {
+        "symbol": "TRUMP",
+        "name": "Official Trump",
+        "price_change_24h_pct": 15.5069,
+        "price_usd": 0.855623,
+        "market_cap_usd": 251440128
+      },
+      {
+        "symbol": "SOXLB",
+        "name": "Semicon Bull 3X ETF (bStocks Tokenized ETF)",
+        "price_change_24h_pct": 15.4468,
+        "price_usd": 45.51,
+        "market_cap_usd": 153605070
+      }
+    ],
+    "top_losers": [
+      {
+        "symbol": "RAIN",
+        "name": "Rain",
+        "price_change_24h_pct": -20.2508,
+        "price_usd": 0.00215082,
+        "market_cap_usd": 1536564196
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price_change_24h_pct": -19.2301,
+        "price_usd": 2.95,
+        "market_cap_usd": 809278991
+      },
+      {
+        "symbol": "EVAA",
+        "name": "EVAA Protocol",
+        "price_change_24h_pct": -16.0534,
+        "price_usd": 14.57,
+        "market_cap_usd": 96405800
+      },
+      {
+        "symbol": "HASH",
+        "name": "Provenance Blockchain",
+        "price_change_24h_pct": -13.7256,
+        "price_usd": 0.00551714,
+        "market_cap_usd": 335690038
+      },
+      {
+        "symbol": "JST",
+        "name": "JUST",
+        "price_change_24h_pct": -8.6733,
+        "price_usd": 0.156312,
+        "market_cap_usd": 1253312714
+      }
+    ]
+  },
+  "btc": {
+    "price_usd": 60252,
+    "price_change_24h_pct": 2.6045,
+    "price_change_7d_pct": 1.3465,
+    "market_cap_usd": 1212263946687,
+    "volume_24h_usd": 33002245565,
+    "direction": "bullish",
+    "oi_usd": 6164749295.69,
+    "funding_rate_latest": 8.935e-05,
+    "funding_rate_7d_avg": 6.483666666666667e-05,
+    "funding_lean": "neutral",
+    "long_short_ratio": 2.231,
+    "long_account_pct": 69.05,
+    "short_account_pct": 30.95,
+    "btc_ls_lean": "bearish"
+  },
+  "eth": {
+    "price_usd": 1676.28,
+    "price_change_24h_pct": 2.2938,
+    "price_change_7d_pct": 0.7205,
+    "market_cap_usd": 205017040403,
+    "volume_24h_usd": 12310379348,
+    "eth_btc_ratio": 0.027821,
+    "eth_btc_lean": "neutral"
+  },
+  "defi": {
+    "total_defi_tvl_usd": 68066284880.63,
+    "stablecoin_market_cap_usd": 281717688944.61,
+    "stablecoin_dominance_pct": 13.4767
+  },
+  "macro_news": {
+    "source": "finnhub",
+    "article_count_24h": 90,
+    "headlines": [
+      {
+        "headline": "It's a new era for Nvidia as Jensen Huang testifies during the chipmaker's splashy conference",
+        "summary": "This is unlike any other Tuesday in Nvidia's history.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/01/its-a-new-era-for-nvidia-as-jensen-huang-testifies-during-the-chipmakers-splashy-conference.html",
+        "published_at": "2026-12-01T20:48:11Z"
+      },
+      {
+        "headline": "Amazon showcases its AI prowess. Plus, why Cardinal Health is having its worst day of 2026",
+        "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/01/amazon-showcases-its-ai-prowess-plus-why-cardinal-health-is-having-its-worst-day-of-2026.html",
+        "published_at": "2026-12-01T19:57:43Z"
+      },
+      {
+        "headline": "Disney shares are nearing a once-improbable milestone",
+        "summary": "Disney shares are breaking out to four-year highs.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/01/disney-shares-are-nearing-a-once-improbable-milestone.html",
+        "published_at": "2026-12-01T19:27:27Z"
+      },
+      {
+        "headline": "Trump says Turkey agreed to get rid of Russian S-400 defenses - Reuters",
+        "summary": "Trump says Turkey agreed to get rid of Russian S-400 defenses\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRjNKOUVXQ0RjMEZWS25JUDFzTVFNTlltVHp1TWJIclNJd3F4MEFZeHBtdVlkT2lsZTNEd2JBYUNnaHh4UWVpSkY5a0J2akp3d0hlT0NMNW1IZHhVRldkc1dadXZvd1YyN1dPOGZsd2FsbkkzLVk3S0Rpd2xHOFJWMlJXLVE3X0dkT1Mtd0lKVFF4WEdrR3YwRFZaZHBBV2pzSUppazdYdUJELW4zRDNRRi0xVGNYT0VOUUgtLWp3SQ?oc=5",
+        "published_at": "2026-12-01T19:25:10Z"
+      },
+      {
+        "headline": "Salesforce options are doing something unusual ahead of earnings",
+        "summary": "Options prices are implying an unusually large move on Wednesday's earnings",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/01/salesforce-options-are-doing-something-unusual-ahead-of-earnings.html",
+        "published_at": "2026-12-01T19:15:14Z"
+      },
+      {
+        "headline": "Trump and Azerbaijan leader meet at White House to deepen ties - Reuters",
+        "summary": "Trump and Azerbaijan leader meet at White House to deepen ties\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQmRnQ0JhdVVqellmdENWMVRFVTNETVpHNHN5QmQ5S2lUaGkzYkxmX2lRM0ZBa09DSWphV3gtdHAwbEZPVWtNYTNuNDZPQzVLMnUtX2IxWU83dkZubTFILTZEaENaYTBOT2h3LW1zMzVNT2xTQnkySHF0SWZ5LTU3Q1ljM1FzMVhEcWNZZENqaXRlN1F0Um5saTF3?oc=5",
+        "published_at": "2026-12-01T19:03:01Z"
+      },
+      {
+        "headline": "Portugal's Rangel expects major changes to Spain's immigration policy - Reuters",
+        "summary": "Portugal's Rangel expects major changes to Spain's immigration policy\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY3ltVF9iZlNJc0lmVk1uZ0xCa0VVR2JNd0xBUFNpRDFoRmdvaVBoU1pvbnB4ZDhXRnFVZUp3Wl83RHdEY1VmQ2R0QmxzSmNxZDZJMVR3SUZzQU1LbVlkNkltNjdiQUdVUG9WMFk1STBuLTJGMWJhQ095TGNKQk9mOFlQaXBxV2tydlJZYmMxYkZ1TGFMS1R5dHRScVdnYW9uNllFZHpNclFnUVNCaGlZ?oc=5",
+        "published_at": "2026-12-01T19:02:05Z"
+      },
+      {
+        "headline": "Trump envoys to give classified US Senate briefing as new Ukraine talks loom - Reuters",
+        "summary": "Trump envoys to give classified US Senate briefing as new Ukraine talks loom\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQTkxNzNwMGpKbTZpVnhRUnNwaC02aTFObWhnZ3ZaZ2JlZmdFNXI0bkhXN2pwR0RqSUFMZHFDN1FIVnFYYXpZR080ZzFnVFRYWVpEQUlhQlpRa3NUdFYzdUJRXzNCblktd3RZdVMwdXI3TjdSMVFnRWhEcU41NzZzVFlFTHBBbnZKM3lJWUhtYmQ4M1ZMZ05GV1NYZGdvOU1EdndFR1p0NDBBSzhHbXVYYzRTd1M4UQ?oc=5",
+        "published_at": "2026-12-01T18:57:22Z"
+      },
+      {
+        "headline": "Trump says US is not looking for an agreement with Iran - Reuters",
+        "summary": "Trump says US is not looking for an agreement with Iran\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUVF1RjFpOUNvWTRQaG1XaTBMdEI0QWtZWllUNElxOC1yODd2eGdobTlwM2pTbzhUMFVhaWxHdnF2NXVQeTQyUGFkeUJJcGZWSFhuS1h0LU9jT21xQ3U2ZkpUSTg4RnFIclRFZjBobmYzX2IwMlA1OHNBSGt6N3l5Tl9hbnkzbU1RWTNuZ0hraTQ5M2p1UzBuYV94YVRCdTh3WjhlcXNjdkozSDA?oc=5",
+        "published_at": "2026-12-01T18:52:48Z"
+      },
+      {
+        "headline": "UN chief calls for drastic change of course on climate change - Reuters",
+        "summary": "UN chief calls for drastic change of course on climate change\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVHplM1pHeFhoT3VvQ01qMGN6UF9qTnhkVEs2WWx0NmN5c2FydzFHZmJqTnVHZ3ZqYmJRMTBoMXFYQVVvTEltcHdxbEVWRXVlcExYZ2IyZnJfaVZVdzdhdUptNkNHYzRyZVdlYzNhTll1anVzWVVod3BYV1pXTF9KdEl4MUc0Q0NDUnZKOVdTT2dTWWJtRVhfZWJWTHBjNDBBNHFoWnB4djNnZw?oc=5",
+        "published_at": "2026-12-01T18:46:54Z"
+      }
+    ]
+  },
+  "macro": {
+    "dxy": 104.4423,
+    "dxy_lean": "bearish",
+    "dxy_source": "computed_ice_formula",
+    "dxy_calculation_note": "Computed from Alpha Vantage FX_DAILY closes (EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF) using ICE's published DXY formula. Null if any of the six FX pairs failed to fetch.",
+    "broad_dollar_index": 123.9881,
+    "broad_dollar_index_lean": "neutral",
+    "broad_dollar_index_note": "FRED DTWEXBGS (Nominal Broad U.S. Dollar Index, base Jan 2006=100) \u2014 a different, broader basket than ICE DXY. Not comparable in scale to dxy above.",
+    "spy_close": 732.92,
+    "spy_change_pct": 0.6316,
+    "spy_lean": "bullish",
+    "vix_close": 21.96,
+    "vix_lean": "neutral",
+    "coinbase_btc_price_usd": 60153.94,
+    "coinbase_premium_pct": -0.16275,
+    "coinbase_premium_lean": "bearish"
+  },
+  "tech_equities": {
+    "fetched_at": "2026-12-01T21:10:08 UTC",
+    "stocks": {
+      "NVDA": {
+        "close": 156.795,
+        "change_pct": 2.7827,
+        "prev_close": 152.55
+      },
+      "AMD": {
+        "close": 463.7,
+        "change_pct": 8.3968,
+        "prev_close": 427.78
+      },
+      "TSM": {
+        "close": 378.32,
+        "change_pct": 3.5444,
+        "prev_close": 365.37
+      },
+      "SMCI": {
+        "close": 25.625,
+        "change_pct": 7.7586,
+        "prev_close": 23.78
+      },
+      "005930.KS": {
+        "close": null,
+        "change_pct": null,
+        "prev_close": null
+      },
+      "QQQ": {
+        "close": 670.1233,
+        "change_pct": 1.8192,
+        "prev_close": 658.15
+      },
+      "SOXX": {
+        "close": 144.86,
+        "change_pct": 5.0395,
+        "prev_close": 137.91
+      }
+    },
+    "tech_sector_lean": "bullish"
+  },
+  "etf_flows": {
+    "source": "sosovalue",
+    "data_date": "2026-11-30",
+    "total_net_inflow_usd": -423452006.6,
+    "total_net_assets_usd": 68945163692.97,
+    "total_value_traded_usd": 2987517729.0,
+    "cum_net_inflow_usd": 50776475849.71,
+    "flow_lean": "bearish",
+    "fetch_note": null
+  },
+  "liquidation_map": {
+    "source": "binance_futures",
+    "window_hours": 24,
+    "band_pct": 5.0,
+    "btc_reference_price": 60252,
+    "liq_clusters_above_usd": null,
+    "liq_clusters_below_usd": null,
+    "liq_pressure_lean": null,
+    "liq_count_above": 0,
+    "liq_count_below": 0,
+    "fetch_note": null
+  },
+  "sentiment": {
+    "fear_greed_value": 11,
+    "fear_greed_label": "Extreme fear",
+    "fear_greed_lean": "bullish"
+  },
+  "news": {
+    "source": "rss",
+    "article_count_24h": 62,
+    "positive_count": 9,
+    "negative_count": 9,
+    "neutral_count": 44,
+    "sentiment_ratio": 0.1452,
+    "news_volume_lean": "bearish",
+    "news_spike": true,
+    "top_headlines": [
+      {
+        "title": "Nvidia\u2019s Jensen Huang Tells Congress He Didn\u2019t Believe Alice Huang Was a Chinese Spy",
+        "url": "https://decrypt.co/384379/nvidia-jensen-huang-congress-didnt-believe-alice-huang-was-chinese-spy",
+        "published_at": "2026-12-01T20:57:25+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Binance Kept an Executive Who Moved Money Linked to Drug Traffickers for Over a Year: NYT",
+        "url": "https://decrypt.co/384377/binance-executive-moved-money-drug-traffickers-nyt",
+        "published_at": "2026-12-01T20:36:03+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Senate panel advances Trump\u2019s SEC nominees Johnson and Levine to full Senate vote",
+        "url": "https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine-full-senate-vote-448324",
+        "published_at": "2026-12-01T20:32:43+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?",
+        "url": "https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-01T20:23:20+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Anthropic Found a Way to Break Cryptography. Here\u2019s Why Nobody\u2019s Panicking",
+        "url": "https://decrypt.co/384360/anthropic-break-cryptography-why-nobody-panicking",
+        "published_at": "2026-12-01T20:16:02+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Japan\u2019s \u00a5500 Million XRP Loans Require \u00a51.67 Billion in Collateral",
+        "url": "https://bitcoinist.com/japan-xrp-loans-collateral/",
+        "published_at": "2026-12-01T20:04:18+00:00",
+        "source": "Bitcoinist.com",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Coinbase, Bitget and more react to Anthropic\u2019s quantum research, urge crypto industry to keep testing cryptographic defenses",
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-01-coinbase-bitget-anthropic-quantum-research-post-quantum-448317",
+        "published_at": "2026-12-01T19:38:00+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Canada Detects Suspected AI-Powered Cyberattacks on Government Networks, Confirms Data Theft",
+        "url": "https://decrypt.co/384367/canada-detects-ai-powered-cyberattacks-government-networks",
+        "published_at": "2026-12-01T19:36:03+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Cypherpunk brings Zcash mining home with $8M data center deal",
+        "url": "https://cointelegraph.com/news/cypherpunk-zcash-mining-tennessee-8m-data-center-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-01T19:26:48+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack",
+        "url": "https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314",
+        "published_at": "2026-12-01T18:50:01+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      }
+    ]
+  },
+  "signal_summary": {
+    "signals_evaluated": 17,
+    "signals_available": 16,
+    "signals_null": 1,
+    "bullish_count": 4,
+    "bearish_count": 5,
+    "neutral_count": 7,
+    "overall_lean": "neutral",
+    "signals": {
+      "market_cap_direction_lean": "neutral",
+      "btc_dominance_lean": "neutral",
+      "altcoin_season_lean": "neutral",
+      "btc_direction_lean": "bullish",
+      "btc_funding_lean": "neutral",
+      "btc_ls_lean": "bearish",
+      "eth_btc_lean": "neutral",
+      "dxy_lean": "bearish",
+      "broad_dollar_index_lean": "neutral",
+      "spy_lean": "bullish",
+      "vix_lean": "neutral",
+      "fear_greed_lean": "bullish",
+      "news_volume_lean": "bearish",
+      "tech_sector_lean": "bullish",
+      "coinbase_premium_lean": "bearish",
+      "etf_flow_lean": "bearish",
+      "liq_pressure_lean": null
+    }
+  },
+  "fetch_errors": [
+    "Finnhub 005930.KS quote \u2014 HTTP 403",
+    "Binance BTC liquidation clusters \u2014 HTTP 404"
+  ]
+}
