@@ -1,0 +1,441 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-12-03T21:10:06 UTC",
+    "report_type": "global",
+    "script_version": "2.0.0",
+    "schema_version": "3.0.0"
+  },
+  "market_structure": {
+    "total_market_cap_usd": 1898333574436.3,
+    "total_market_cap_change_24h_pct": -10.9961,
+    "total_volume_24h_usd": 203090682970.73,
+    "btc_dominance_pct": 55.1827,
+    "eth_dominance_pct": 10.3443,
+    "total2_usd": 850781191936.4,
+    "total3_usd": 654412338495.68,
+    "active_cryptocurrencies": 21083,
+    "altcoin_season_index": 93,
+    "altcoin_season_label": "altcoin_season",
+    "altcoin_season_lean": "bullish",
+    "altcoin_season_data_note": "Computed from 7d returns (CoinGecko free tier does not support 90d window)",
+    "top_gainers": [
+      {
+        "symbol": "QRL",
+        "name": "Quantum Resistant Ledger",
+        "price_change_24h_pct": 55.1059,
+        "price_usd": 1.63,
+        "market_cap_usd": 127470633
+      },
+      {
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price_change_24h_pct": 44.0955,
+        "price_usd": 0.03705328,
+        "market_cap_usd": 292937574
+      },
+      {
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price_change_24h_pct": 21.9193,
+        "price_usd": 0.098185,
+        "market_cap_usd": 891950405
+      },
+      {
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "price_change_24h_pct": 16.979,
+        "price_usd": 925.24,
+        "market_cap_usd": 15798781447
+      },
+      {
+        "symbol": "SOXLB",
+        "name": "Semicon Bull 3X ETF (bStocks Tokenized ETF)",
+        "price_change_24h_pct": 13.0859,
+        "price_usd": 47.55,
+        "market_cap_usd": 152889797
+      }
+    ],
+    "top_losers": [
+      {
+        "symbol": "RITUAL",
+        "name": "Ritual",
+        "price_change_24h_pct": -35.6167,
+        "price_usd": 0.17325,
+        "market_cap_usd": 311850431
+      },
+      {
+        "symbol": "BR",
+        "name": "Bedrock",
+        "price_change_24h_pct": -18.2502,
+        "price_usd": 0.294414,
+        "market_cap_usd": 87342795
+      },
+      {
+        "symbol": "RAIN",
+        "name": "Rain",
+        "price_change_24h_pct": -16.5097,
+        "price_usd": 0.00179174,
+        "market_cap_usd": 1280038202
+      },
+      {
+        "symbol": "ASTER",
+        "name": "Aster",
+        "price_change_24h_pct": -16.3032,
+        "price_usd": 0.396517,
+        "market_cap_usd": 1020678108
+      },
+      {
+        "symbol": "EIGEN",
+        "name": "EigenCloud (prev. EigenLayer)",
+        "price_change_24h_pct": -14.5364,
+        "price_usd": 0.091873,
+        "market_cap_usd": 97831749
+      }
+    ]
+  },
+  "btc": {
+    "price_usd": 52105,
+    "price_change_24h_pct": -12.2999,
+    "price_change_7d_pct": -13.5841,
+    "market_cap_usd": 1048353842041,
+    "volume_24h_usd": 103987612889,
+    "direction": "bearish",
+    "oi_usd": 6188682171.24,
+    "funding_rate_latest": 5.25e-06,
+    "funding_rate_7d_avg": 5.4413333333333336e-05,
+    "funding_lean": "neutral",
+    "long_short_ratio": 4.5835,
+    "long_account_pct": 82.09,
+    "short_account_pct": 17.91,
+    "btc_ls_lean": "bearish"
+  },
+  "eth": {
+    "price_usd": 1608.36,
+    "price_change_24h_pct": -3.6554,
+    "price_change_7d_pct": -5.2527,
+    "market_cap_usd": 196661122056,
+    "volume_24h_usd": 30896292656,
+    "eth_btc_ratio": 0.030868,
+    "eth_btc_lean": "bullish"
+  },
+  "defi": {
+    "total_defi_tvl_usd": 63165818488.25,
+    "stablecoin_market_cap_usd": 280692202938.43,
+    "stablecoin_dominance_pct": 14.7862
+  },
+  "macro_news": {
+    "source": "finnhub",
+    "article_count_24h": 36,
+    "headlines": [
+      {
+        "headline": "Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto",
+        "summary": "It's a big, thesis-reaffirming day for cybersecurity stocks.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/03/cyber-stocks-soar-on-new-ai-fears-how-we-view-crowdstrike-palo-alto.html",
+        "published_at": "2026-12-03T20:22:11Z"
+      },
+      {
+        "headline": "GE Vernova shares climb after CEO signals strong orders, eases SoftBank exposure concerns",
+        "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/03/homestretch-nsa-nvidia-ge-vernova.html",
+        "published_at": "2026-12-03T19:44:24Z"
+      },
+      {
+        "headline": "From Hormuz to Huang, the most mispronounced words of a difficult year - Reuters",
+        "summary": "From Hormuz to Huang, the most mispronounced words of a difficult year\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRjBPTThKTk1xemJ4dWVxOUVadk11SmNEREdPLVItYkZTTUFRSzBwTGlXZ2pULUVwWTdqczh3ZDlKZm8yMHRYRnR4UEJPcFpZcWhCM1F4dHJIT0JtZlY5YmxMUEhTdndVVUFqR0pUNkNVM21fWnBJYXJ1V1Rocmp5RDlvclJfNjJ5SlQ2dUNuUU8ta2VsdjFBbGpZWWRRaTg?oc=5",
+        "published_at": "2026-12-03T17:58:42Z"
+      },
+      {
+        "headline": "Houthi strike kills Syrian officers deployed in Saudi mission, Syrian officials say - Reuters",
+        "summary": "Houthi strike kills Syrian officers deployed in Saudi mission, Syrian officials say\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMUZnLUY4LWVyM0xYMTdXZGkxekpNRUdqUkJfbTVGcE56VWU1UlFEdHpLTExaazE4TFNLd0JkZFNhLVJHYUtJTktLa0pUZy03N2tBTjdKeXdUbzd5QllwVkFCLU5xT3VSZzhkMTFpSk55NWx5RU1WaVhQX3F6RV9IbVNzYjRGMGhhU241a21aLW9hdXRTYXBOTlF2cy1raEJERnduaEhiWG4yWnRUSlJsT1VsNEIxeG9kYlJpdjdfeEdNaVZa?oc=5",
+        "published_at": "2026-12-03T17:19:06Z"
+      },
+      {
+        "headline": "Micron lands a big upgrade ahead of a key catalyst. Plus, Costco's monthly sales shine",
+        "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/03/micron-lands-a-big-upgrade-ahead-of-a-key-catalyst-plus-costcos-monthly-sales-shine.html",
+        "published_at": "2026-12-03T16:28:39Z"
+      },
+      {
+        "headline": "Tesla and SpaceX aiming to complete merger by Christmas, sources tell CNBC",
+        "summary": "Tesla and SpaceX are in \"heated negotiations\" and aiming to complete a merger by Christmas, sources told CNBC's David Faber.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
+        "published_at": "2026-12-03T16:27:36Z"
+      },
+      {
+        "headline": "BP sets up $6 billion fund investing in US Treasuries to draw line under Deepwater Horizon - Reuters",
+        "summary": "BP sets up $6 billion fund investing in US Treasuries to draw line under Deepwater Horizon\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUWRkd3JGczR0UzN3cVhEcXNTRVR0WWJNTlY3d2VhUFMzR3pST1EwSXZBRmlVREhnQmVoVWtFWF96QTJKMUd5ekdCMUVwVlg1SmVmTHVhUkt1ZVpFZ0VHRmlZczVHckdKU2theklYMjdCV2x0dmFXZ0M1UlFoS01RQmotVHM2T0wwQ2xpb0NobGpid2xPeWNuOUtTU2dxanJ2MEZnNHdsUEEtWm5maTVXblJkSGdPWGhmbVh4NHp3?oc=5",
+        "published_at": "2026-12-03T16:08:22Z"
+      },
+      {
+        "headline": "Nigeria's Dangote refinery shares briefly fall back to near IPO price - Reuters",
+        "summary": "Nigeria's Dangote refinery shares briefly fall back to near IPO price\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRnBQX0ZVRmRxVjZYeWRjZlYtV1pnd1dGdnVHOFF5d2tSbUZibnJLYnZYNXJNT3F3VERSblAtaXZ6QnE5SDZRM1ZXeGxHV21obUZGWGt2dXFESjF0N1ZDXzFHMk9rYjUzTFpjM3R4UWNkc0pHazFZVHQxdXN1VWlMZi1LcHZBOGsyTWk0dkE0MnVxWkVxOHFTZ2E5VWxxMV9ZZE5wa0NCZnAxNEpFYktRSTU0VEtzbjU2SVk2ODk2eUFDY2M?oc=5",
+        "published_at": "2026-12-03T16:04:16Z"
+      },
+      {
+        "headline": "Victoria\u2019s Secret to wind down operations of Adore Me brand",
+        "summary": "Victoria's Secret has announced it will wind down its Adore Me brand to focus on its Victoria's Secret and Pink brands.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/03/victorias-secret-adore-me-wind-down.html",
+        "published_at": "2026-12-03T16:03:07Z"
+      },
+      {
+        "headline": "Oil falls as investors weigh mounting supply against Gulf shipping attacks - Reuters",
+        "summary": "Oil falls as investors weigh mounting supply against Gulf shipping attacks\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUTNfYW40dGhPUWJtbjlEck5kUWRoQUFZMDFpVEFKM0oyYV9fS25DczdwUnNiNGFWeXNYX1NKelMxUWxLOVVLQ2RueHZyYWtIWVcybjNxeVA1amJxUjFudk1iQ1dlTEtUaEl0Q1VEOEYxVUtSaFgxcUc2NEpyS0F3eTMxR3gxYnRRanVYVER1VHpyeWxENHF1ZTF1UlhkckRFdkp1UXlOQnVVVHFYTGRoVmM3bFFvSzQx?oc=5",
+        "published_at": "2026-12-03T15:55:43Z"
+      }
+    ]
+  },
+  "macro": {
+    "dxy": 104.8418,
+    "dxy_lean": "neutral",
+    "dxy_source": "computed_ice_formula",
+    "dxy_calculation_note": "Computed from Alpha Vantage FX_DAILY closes (EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF) using ICE's published DXY formula. Null if any of the six FX pairs failed to fetch.",
+    "broad_dollar_index": 123.9881,
+    "broad_dollar_index_lean": "neutral",
+    "broad_dollar_index_note": "FRED DTWEXBGS (Nominal Broad U.S. Dollar Index, base Jan 2006=100) \u2014 a different, broader basket than ICE DXY. Not comparable in scale to dxy above.",
+    "spy_close": 738.86,
+    "spy_change_pct": -0.0257,
+    "spy_lean": "neutral",
+    "vix_close": 18.38,
+    "vix_lean": "bullish",
+    "coinbase_btc_price_usd": 52052.34,
+    "coinbase_premium_pct": -0.101065,
+    "coinbase_premium_lean": "bearish"
+  },
+  "tech_equities": {
+    "fetched_at": "2026-12-03T21:10:06 UTC",
+    "stocks": {
+      "NVDA": {
+        "close": 150.49,
+        "change_pct": -0.8107,
+        "prev_close": 151.72
+      },
+      "AMD": {
+        "close": 490.4884,
+        "change_pct": 7.152,
+        "prev_close": 457.75
+      },
+      "TSM": {
+        "close": 376.05,
+        "change_pct": 1.4679,
+        "prev_close": 370.61
+      },
+      "SMCI": {
+        "close": 25.93,
+        "change_pct": 1.3683,
+        "prev_close": 25.58
+      },
+      "005930.KS": {
+        "close": null,
+        "change_pct": null,
+        "prev_close": null
+      },
+      "QQQ": {
+        "close": 672.16,
+        "change_pct": 0.8855,
+        "prev_close": 666.26
+      },
+      "SOXX": {
+        "close": 147.3,
+        "change_pct": 4.3497,
+        "prev_close": 141.16
+      }
+    },
+    "tech_sector_lean": "bullish"
+  },
+  "etf_flows": {
+    "source": "sosovalue",
+    "data_date": "2026-12-02",
+    "total_net_inflow_usd": 190241618.55,
+    "total_net_assets_usd": 70681041196.13,
+    "total_value_traded_usd": 1304851253.8,
+    "cum_net_inflow_usd": 50652316333.16,
+    "flow_lean": "bullish",
+    "fetch_note": null
+  },
+  "liquidation_map": {
+    "source": "binance_futures",
+    "window_hours": 24,
+    "band_pct": 5.0,
+    "btc_reference_price": 52105,
+    "liq_clusters_above_usd": null,
+    "liq_clusters_below_usd": null,
+    "liq_pressure_lean": null,
+    "liq_count_above": 0,
+    "liq_count_below": 0,
+    "fetch_note": null
+  },
+  "sentiment": {
+    "fear_greed_value": 7,
+    "fear_greed_label": "Extreme fear",
+    "fear_greed_lean": "bullish"
+  },
+  "news": {
+    "source": "rss",
+    "article_count_24h": 60,
+    "positive_count": 4,
+    "negative_count": 21,
+    "neutral_count": 35,
+    "sentiment_ratio": 0.0667,
+    "news_volume_lean": "bearish",
+    "news_spike": true,
+    "top_headlines": [
+      {
+        "title": "JPMorgan says bitcoin short covering has begun after \u2018extreme\u2019 bearish positioning",
+        "url": "https://www.theblock.co/news/markets/2026-12-03-jpmorgan-bitcoin-short-covering-after-extreme-bearish-positioning-449739",
+        "published_at": "2026-12-03T20:46:17+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks",
+        "url": "https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade",
+        "published_at": "2026-12-03T20:36:28+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Solana, Ethereum and other major blockchains advance post-quantum roadmaps amid fresh cryptography scares",
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-03-solana-ethereum-major-blockchains-advance-post-quantum-roadmaps-fresh-cryptography-scares-449707",
+        "published_at": "2026-12-03T20:25:42+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Nvidia CEO tells Senate he believes company\u2019s chips are being smuggled to China",
+        "url": "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-03T20:19:09+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "CFTC targets influencer marketing, gambling-like trading in proposed prediction market rules",
+        "url": "https://www.theblock.co/news/regulation/2026-12-03-cftc-targets-influencer-marketing-gambling-like-trading-proposed-prediction-market-rules-449724",
+        "published_at": "2026-12-03T20:12:56+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?",
+        "url": "https://decrypt.co/384526/elon-musk-bitcoin-safe-for-now-what-does-that-mean-exactly",
+        "published_at": "2026-12-03T19:38:02+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
+        "url": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-03T18:49:01+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "What Is Lattice-Based Cryptography? Inside Post-Quantum Security",
+        "url": "https://decrypt.co/resources/what-is-lattice-based-cryptography-inside-post-quantum-security",
+        "published_at": "2026-12-03T18:36:02+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
+        "url": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-03T18:06:57+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Satoshi-Era Bitcoin Stirs: Oldest-Ever Dormant Coins Move as Market Panics",
+        "url": "https://decrypt.co/384507/satoshi-era-bitcoin-stirs-oldest-ever-dormant-coins-move",
+        "published_at": "2026-12-03T18:04:54+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      }
+    ]
+  },
+  "signal_summary": {
+    "signals_evaluated": 17,
+    "signals_available": 16,
+    "signals_null": 1,
+    "bullish_count": 6,
+    "bearish_count": 5,
+    "neutral_count": 5,
+    "overall_lean": "neutral",
+    "signals": {
+      "market_cap_direction_lean": "bearish",
+      "btc_dominance_lean": "neutral",
+      "altcoin_season_lean": "bullish",
+      "btc_direction_lean": "bearish",
+      "btc_funding_lean": "neutral",
+      "btc_ls_lean": "bearish",
+      "eth_btc_lean": "bullish",
+      "dxy_lean": "neutral",
+      "broad_dollar_index_lean": "neutral",
+      "spy_lean": "neutral",
+      "vix_lean": "bullish",
+      "fear_greed_lean": "bullish",
+      "news_volume_lean": "bearish",
+      "tech_sector_lean": "bullish",
+      "coinbase_premium_lean": "bearish",
+      "etf_flow_lean": "bullish",
+      "liq_pressure_lean": null
+    }
+  },
+  "fetch_errors": [
+    "Finnhub 005930.KS quote \u2014 HTTP 403",
+    "Binance BTC liquidation clusters \u2014 HTTP 404"
+  ]
+}
