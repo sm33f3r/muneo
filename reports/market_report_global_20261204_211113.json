@@ -1,0 +1,441 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-12-04T21:10:07 UTC",
+    "report_type": "global",
+    "script_version": "2.0.0",
+    "schema_version": "3.0.0"
+  },
+  "market_structure": {
+    "total_market_cap_usd": 1809473111895.58,
+    "total_market_cap_change_24h_pct": -8.1928,
+    "total_volume_24h_usd": 164499927066.25,
+    "btc_dominance_pct": 54.28,
+    "eth_dominance_pct": 10.4056,
+    "total2_usd": 827291126703.42,
+    "total3_usd": 639004746563.04,
+    "active_cryptocurrencies": 21071,
+    "altcoin_season_index": 93,
+    "altcoin_season_label": "altcoin_season",
+    "altcoin_season_lean": "bullish",
+    "altcoin_season_data_note": "Computed from 7d returns (CoinGecko free tier does not support 90d window)",
+    "top_gainers": [
+      {
+        "symbol": "A7A5",
+        "name": "A7A5",
+        "price_change_24h_pct": 538.7883,
+        "price_usd": 0.01156234,
+        "market_cap_usd": 250266545
+      },
+      {
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price_change_24h_pct": 34.9527,
+        "price_usd": 2.97,
+        "market_cap_usd": 2969704358
+      },
+      {
+        "symbol": "HASH",
+        "name": "Provenance Blockchain",
+        "price_change_24h_pct": 15.208,
+        "price_usd": 0.00650169,
+        "market_cap_usd": 396341246
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price_change_24h_pct": 8.4671,
+        "price_usd": 2.83,
+        "market_cap_usd": 775520561
+      },
+      {
+        "symbol": "O",
+        "name": "o1.exchange",
+        "price_change_24h_pct": 8.2571,
+        "price_usd": 0.625175,
+        "market_cap_usd": 99960236
+      }
+    ],
+    "top_losers": [
+      {
+        "symbol": "RITUAL",
+        "name": "Ritual",
+        "price_change_24h_pct": -45.7314,
+        "price_usd": 0.093764,
+        "market_cap_usd": 169000450
+      },
+      {
+        "symbol": "SOXLB",
+        "name": "Semicon Bull 3X ETF (bStocks Tokenized ETF)",
+        "price_change_24h_pct": -20.6928,
+        "price_usd": 37.78,
+        "market_cap_usd": 102134770
+      },
+      {
+        "symbol": "RAIN",
+        "name": "Rain",
+        "price_change_24h_pct": -20.1182,
+        "price_usd": 0.00144025,
+        "market_cap_usd": 1028253287
+      },
+      {
+        "symbol": "WLFI",
+        "name": "World Liberty Financial",
+        "price_change_24h_pct": -17.2345,
+        "price_usd": 0.00955058,
+        "market_cap_usd": 254694000
+      },
+      {
+        "symbol": "BP",
+        "name": "Backpack",
+        "price_change_24h_pct": -15.7772,
+        "price_usd": 0.619585,
+        "market_cap_usd": 154849658
+      }
+    ]
+  },
+  "btc": {
+    "price_usd": 48410,
+    "price_change_24h_pct": -6.9968,
+    "price_change_7d_pct": -18.626,
+    "market_cap_usd": 974222213165,
+    "volume_24h_usd": 82725986785,
+    "direction": "bearish",
+    "oi_usd": 5918021419.92,
+    "funding_rate_latest": 6.964e-05,
+    "funding_rate_7d_avg": 5.4386666666666665e-05,
+    "funding_lean": "neutral",
+    "long_short_ratio": 4.291,
+    "long_account_pct": 81.1,
+    "short_account_pct": 18.9,
+    "btc_ls_lean": "bearish"
+  },
+  "eth": {
+    "price_usd": 1525.49,
+    "price_change_24h_pct": -5.0114,
+    "price_change_7d_pct": -7.9863,
+    "market_cap_usd": 186642241576,
+    "volume_24h_usd": 23783925609,
+    "eth_btc_ratio": 0.031512,
+    "eth_btc_lean": "bullish"
+  },
+  "defi": {
+    "total_defi_tvl_usd": 61623098171.83,
+    "stablecoin_market_cap_usd": 279740222478.19,
+    "stablecoin_dominance_pct": 15.4598
+  },
+  "macro_news": {
+    "source": "finnhub",
+    "article_count_24h": 59,
+    "headlines": [
+      {
+        "headline": "CFTC finalizes rules for reviewing prediction-market event contracts",
+        "summary": "The CFTC finalized a framework for deciding when prediction-market event contracts, including sports contracts, are contrary to the public interest.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/04/cftc-prediction-market-event-contract-rule.html",
+        "published_at": "2026-12-04T20:42:26Z"
+      },
+      {
+        "headline": "Oil falls after US employment declines, crude inventories build - Reuters",
+        "summary": "Oil falls after US employment declines, crude inventories build\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXFxLXpxNXd0dFpjUmJrQXRvd3JGUko1MmhDalZrazNDOW9zaWg1QkN6cUtfVi1EdzF6TFFDcUhObVBoVGpQLW9ETTB4a2pWNFZYQXJxZWtMS21LSG15SEFackJZNWhERGQzME1rR2g5QzRRT2VQa0FfbU1KLXpZVU9jbjBDbjQ1UnlXZGxyQWdCNll0Z2lVYlAzcU04MDgybkV0bHN3dHoyVVlLVTA4eF9MWmduMXZGZDI0OFR1WndLcnJu?oc=5",
+        "published_at": "2026-12-04T20:16:22Z"
+      },
+      {
+        "headline": "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters",
+        "summary": "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWXhEVk81TXpSMFVpX09YX29jM0xuRHlHeENad0FRWF94TVNnanozZTlTMTV3bnRyeHRVR1VHUWJ4QUVyUzFCOVhzRnBNeW10QmlzQy1paU5NMmJPWDFiMFY3eUdnYWM2cno2UmRjbXVpT2xxcG4xa2J0VEx5LUQyaFVDS0N6VWNPbnZsaUNqTXp3TGxNNnljNk1la1IzR0R4b2NYY0VSQTBVX05yZDc5QmhQZFdiaUFYdFYzUWFTb2c?oc=5",
+        "published_at": "2026-12-04T20:13:43Z"
+      },
+      {
+        "headline": "Are \u2018zero-sugar\u2019 foods actually healthier? What nutrition experts say",
+        "summary": "Are zero-sugar foods and beverages actually sugar-free and healthier? Here's what nutrition experts say about the sweetener found in many of those products.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/make-it/2026/12/04/allulose-sugar-free-sweetener-health.html",
+        "published_at": "2026-12-04T19:53:37Z"
+      },
+      {
+        "headline": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
+        "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/04/ai-stocks-slide-on-openai-growth-jitters-plus-the-latest-on-salesforce-.html",
+        "published_at": "2026-12-04T19:49:21Z"
+      },
+      {
+        "headline": "Government shutdown threat could derail holiday travel",
+        "summary": "Over half of Americans with holiday travel plans said they would change or cancel those plans if the government shuts down, per a survey by Morning Consult.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
+        "published_at": "2026-12-04T18:37:32Z"
+      },
+      {
+        "headline": "Anti-government protesters gather across Lebanon in 'day of rage' called by Hezbollah - Reuters",
+        "summary": "Anti-government protesters gather across Lebanon in 'day of rage' called by Hezbollah\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOODc0b014V1hHcERwRG5MX0FnM1ZUbUVOY3A3aUpzbHdWT1E2QjNqVXFhTWZMZGlOQ0xGdEowaUNfRVd5dEwwYUVUalB4bjgzem9YeE5VNlJ2aV9CTXhucTZ3RWVkakxrTjM2Z1l4bkM1cDJoa2ZkeFFSRmRxbFpaaHFFeVdHSXdac1ZTbGFCOUVZT1Z6Z01NTXNTbVR3VVdWYTF4WlJPTVI3Slk3MDVRRW1tSU1yclJJdHgzSFpJVzFNMExwQ3hQdnQ4R3A4TzQ?oc=5",
+        "published_at": "2026-12-04T18:11:27Z"
+      },
+      {
+        "headline": "Where Jim Cramer stands on Nvidia after another brutal week",
+        "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/04/where-jim-cramer-stands-on-nvidia-after-another-brutal-week.html",
+        "published_at": "2026-12-04T18:09:52Z"
+      },
+      {
+        "headline": "EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails - Reuters",
+        "summary": "EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUDktQjZKQmZEdy1PZWdLaFhaeTUxdDJqY0NsTjJrcnFaVE9VNC1hTHI0Z285LTk1LURHNkY5NzM1eFlFb1dGQlpaZzdTNjM5bF9CZ3hVZXBIeHV3N2ZXbHd2X0NiMVpLeXUxaDZpYTRlbDRQbnQ2V2UwNkdDcWRtTmxIUG9DeGdjOEIxSXMwckQ1MzlFUHVZRjNLbWVZVldjeHhnczdET2FsSHdEa0E?oc=5",
+        "published_at": "2026-12-04T18:02:38Z"
+      },
+      {
+        "headline": "How cryptography guards what matters most: Visualization",
+        "summary": "An explainer on cryptography and quantum security, amid the growing security concerns posed by advancing artificial intelligence models.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/cryptography-explainer/",
+        "published_at": "2026-12-04T17:38:35Z"
+      }
+    ]
+  },
+  "macro": {
+    "dxy": 105.0465,
+    "dxy_lean": "neutral",
+    "dxy_source": "computed_ice_formula",
+    "dxy_calculation_note": "Computed from Alpha Vantage FX_DAILY closes (EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF) using ICE's published DXY formula. Null if any of the six FX pairs failed to fetch.",
+    "broad_dollar_index": 123.9881,
+    "broad_dollar_index_lean": "neutral",
+    "broad_dollar_index_note": "FRED DTWEXBGS (Nominal Broad U.S. Dollar Index, base Jan 2006=100) \u2014 a different, broader basket than ICE DXY. Not comparable in scale to dxy above.",
+    "spy_close": 739.18,
+    "spy_change_pct": 0.0433,
+    "spy_lean": "neutral",
+    "vix_close": 18.46,
+    "vix_lean": "neutral",
+    "coinbase_btc_price_usd": 48297.98,
+    "coinbase_premium_pct": -0.231398,
+    "coinbase_premium_lean": "bearish"
+  },
+  "tech_equities": {
+    "fetched_at": "2026-12-04T21:10:07 UTC",
+    "stocks": {
+      "NVDA": {
+        "close": 138.81,
+        "change_pct": -7.8103,
+        "prev_close": 150.57
+      },
+      "AMD": {
+        "close": 451.14,
+        "change_pct": -8.0113,
+        "prev_close": 490.43
+      },
+      "TSM": {
+        "close": 358.41,
+        "change_pct": -4.6909,
+        "prev_close": 376.05
+      },
+      "SMCI": {
+        "close": 24.53,
+        "change_pct": -5.3992,
+        "prev_close": 25.93
+      },
+      "005930.KS": {
+        "close": null,
+        "change_pct": null,
+        "prev_close": null
+      },
+      "QQQ": {
+        "close": 654.41,
+        "change_pct": -2.6407,
+        "prev_close": 672.16
+      },
+      "SOXX": {
+        "close": 137.6,
+        "change_pct": -6.5852,
+        "prev_close": 147.3
+      }
+    },
+    "tech_sector_lean": "bearish"
+  },
+  "etf_flows": {
+    "source": "sosovalue",
+    "data_date": "2026-12-03",
+    "total_net_inflow_usd": -715607611.6,
+    "total_net_assets_usd": 61183659110.89,
+    "total_value_traded_usd": 10854714758.0,
+    "cum_net_inflow_usd": 49936708721.56,
+    "flow_lean": "bearish",
+    "fetch_note": null
+  },
+  "liquidation_map": {
+    "source": "binance_futures",
+    "window_hours": 24,
+    "band_pct": 5.0,
+    "btc_reference_price": 48410,
+    "liq_clusters_above_usd": null,
+    "liq_clusters_below_usd": null,
+    "liq_pressure_lean": null,
+    "liq_count_above": 0,
+    "liq_count_below": 0,
+    "fetch_note": null
+  },
+  "sentiment": {
+    "fear_greed_value": 4,
+    "fear_greed_label": "Extreme fear",
+    "fear_greed_lean": "bullish"
+  },
+  "news": {
+    "source": "rss",
+    "article_count_24h": 53,
+    "positive_count": 4,
+    "negative_count": 14,
+    "neutral_count": 35,
+    "sentiment_ratio": 0.0755,
+    "news_volume_lean": "bearish",
+    "news_spike": true,
+    "top_headlines": [
+      {
+        "title": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
+        "url": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule",
+        "published_at": "2026-12-04T21:05:03+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec",
+        "url": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-04T20:39:45+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Democrats push to block World Liberty Financial bank charter after crypto turmoil",
+        "url": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714",
+        "published_at": "2026-12-04T20:37:43+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
+        "url": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-04T20:15:03+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Cathie Wood\u2019s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
+        "url": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
+        "published_at": "2026-12-04T20:06:06+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Token Terminal to acquire Artemis\u2019 crypto data business",
+        "url": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-04T19:52:10+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "AI threat is \u2018equally, if not more worrisome\u2019 than quantum threat, Aptos CEO says",
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-04-ai-threat-equally-if-not-more-worrisome-than-quantum-threat-aptos-ceo-says-450668",
+        "published_at": "2026-12-04T19:40:40+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion",
+        "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
+        "published_at": "2026-12-04T19:15:59+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
+        "url": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
+        "published_at": "2026-12-04T18:44:59+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
+        "url": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
+        "published_at": "2026-12-04T18:22:11+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      }
+    ]
+  },
+  "signal_summary": {
+    "signals_evaluated": 17,
+    "signals_available": 16,
+    "signals_null": 1,
+    "bullish_count": 3,
+    "bearish_count": 7,
+    "neutral_count": 6,
+    "overall_lean": "neutral",
+    "signals": {
+      "market_cap_direction_lean": "bearish",
+      "btc_dominance_lean": "neutral",
+      "altcoin_season_lean": "bullish",
+      "btc_direction_lean": "bearish",
+      "btc_funding_lean": "neutral",
+      "btc_ls_lean": "bearish",
+      "eth_btc_lean": "bullish",
+      "dxy_lean": "neutral",
+      "broad_dollar_index_lean": "neutral",
+      "spy_lean": "neutral",
+      "vix_lean": "neutral",
+      "fear_greed_lean": "bullish",
+      "news_volume_lean": "bearish",
+      "tech_sector_lean": "bearish",
+      "coinbase_premium_lean": "bearish",
+      "etf_flow_lean": "bearish",
+      "liq_pressure_lean": null
+    }
+  },
+  "fetch_errors": [
+    "Finnhub 005930.KS quote \u2014 HTTP 403",
+    "Binance BTC liquidation clusters \u2014 HTTP 404"
+  ]
+}
