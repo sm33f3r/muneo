@@ -1,0 +1,441 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-12-05T21:10:08 UTC",
+    "report_type": "global",
+    "script_version": "2.0.0",
+    "schema_version": "3.0.0"
+  },
+  "market_structure": {
+    "total_market_cap_usd": 1648031043731.91,
+    "total_market_cap_change_24h_pct": -11.628,
+    "total_volume_24h_usd": 238430302530.08,
+    "btc_dominance_pct": 53.0843,
+    "eth_dominance_pct": 9.8738,
+    "total2_usd": 773185760554.07,
+    "total3_usd": 610461941638.99,
+    "active_cryptocurrencies": 21049,
+    "altcoin_season_index": 95,
+    "altcoin_season_label": "altcoin_season",
+    "altcoin_season_lean": "bullish",
+    "altcoin_season_data_note": "Computed from 7d returns (CoinGecko free tier does not support 90d window)",
+    "top_gainers": [
+      {
+        "symbol": "CKB",
+        "name": "Nervos Network",
+        "price_change_24h_pct": 77.6621,
+        "price_usd": 0.00178878,
+        "market_cap_usd": 89253803
+      },
+      {
+        "symbol": "O",
+        "name": "o1.exchange",
+        "price_change_24h_pct": 50.9341,
+        "price_usd": 0.947272,
+        "market_cap_usd": 151146872
+      },
+      {
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price_change_24h_pct": 45.2939,
+        "price_usd": 0.04828159,
+        "market_cap_usd": 380866805
+      },
+      {
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price_change_24h_pct": 37.0128,
+        "price_usd": 0.131391,
+        "market_cap_usd": 1191019517
+      },
+      {
+        "symbol": "MWC",
+        "name": "MimbleWimbleCoin",
+        "price_change_24h_pct": 20.783,
+        "price_usd": 7.35,
+        "market_cap_usd": 80963959
+      }
+    ],
+    "top_losers": [
+      {
+        "symbol": "XPL",
+        "name": "Plasma",
+        "price_change_24h_pct": -47.3333,
+        "price_usd": 0.0243255,
+        "market_cap_usd": 121365827
+      },
+      {
+        "symbol": "RITUAL",
+        "name": "Ritual",
+        "price_change_24h_pct": -41.2565,
+        "price_usd": 0.055271,
+        "market_cap_usd": 99501427
+      },
+      {
+        "symbol": "COMP",
+        "name": "Compound",
+        "price_change_24h_pct": -33.8382,
+        "price_usd": 11.21,
+        "market_cap_usd": 112158686
+      },
+      {
+        "symbol": "STABLE",
+        "name": "\u200b\u200bStable",
+        "price_change_24h_pct": -26.8569,
+        "price_usd": 0.01644144,
+        "market_cap_usd": 295524101
+      },
+      {
+        "symbol": "FLUID",
+        "name": "Fluid",
+        "price_change_24h_pct": -25.7059,
+        "price_usd": 0.967024,
+        "market_cap_usd": 80927747
+      }
+    ]
+  },
+  "btc": {
+    "price_usd": 43159,
+    "price_change_24h_pct": -10.8912,
+    "price_change_7d_pct": -27.2258,
+    "market_cap_usd": 868643365938,
+    "volume_24h_usd": 108745617963,
+    "direction": "bearish",
+    "oi_usd": 4998826479.66,
+    "funding_rate_latest": 6.574e-05,
+    "funding_rate_7d_avg": 4.826571428571429e-05,
+    "funding_lean": "neutral",
+    "long_short_ratio": 2.9904,
+    "long_account_pct": 74.94,
+    "short_account_pct": 25.06,
+    "btc_ls_lean": "bearish"
+  },
+  "eth": {
+    "price_usd": 1322.9,
+    "price_change_24h_pct": -13.3735,
+    "price_change_7d_pct": -19.8603,
+    "market_cap_usd": 161827099169,
+    "volume_24h_usd": 44332730370,
+    "eth_btc_ratio": 0.030652,
+    "eth_btc_lean": "bullish"
+  },
+  "defi": {
+    "total_defi_tvl_usd": 56205596308.93,
+    "stablecoin_market_cap_usd": 279946632857.29,
+    "stablecoin_dominance_pct": 16.9867
+  },
+  "macro_news": {
+    "source": "finnhub",
+    "article_count_24h": 22,
+    "headlines": [
+      {
+        "headline": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
+        "summary": "The U.S. Army executed Nidal Hasan by firing squad at 2 p.m. EST on Saturday at Fort Hood, Texas. The Supreme Court denied his bid to delay the execution.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
+        "published_at": "2026-12-05T19:53:50Z"
+      },
+      {
+        "headline": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+        "summary": "Cybersecurity stocks kept rolling, Nvidia took another round of hits, and Salesforce came up short.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
+        "published_at": "2026-12-05T19:16:29Z"
+      },
+      {
+        "headline": "Australian, South African nationals among eight killed in Pakistan's Barrick's gold mine attack - Reuters",
+        "summary": "Australian, South African nationals among eight killed in Pakistan's Barrick's gold mine attack\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5",
+        "published_at": "2026-12-05T18:58:12Z"
+      },
+      {
+        "headline": "What to know about Fort Hood shooter Nidal Hasan's execution in US - Reuters",
+        "summary": "What to know about Fort Hood shooter Nidal Hasan's execution in US\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOGFzMVEzQTE5NUNESl81NVl0a0RFTk1sMmtvQVVPWFBTdTVPazBkWjJfTUFKUXpLT3N0dm1LMUZXS0I2bjRZdFJyU0RXWXBHYWJuMWVxYUx4YVBGLU44cmJjUWhqN1lVbXpPZmJKWWFmRGFIWVB0Y08xZnE4RkxBaDYtTUlGYlVzcU5qTVVncUxLenFOLUFRUk9JZ2VoQmlaTllF?oc=5",
+        "published_at": "2026-12-05T17:36:14Z"
+      },
+      {
+        "headline": "Hezbollah chief vows more protests against Lebanese government - Reuters",
+        "summary": "Hezbollah chief vows more protests against Lebanese government\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTk9GS1IyVll2VHBTeUUwT282eHVnRHpWVzNjV2dEZUJSUzZxeDhMYVRQTUl0eWZUZlhwc2djTkFmSUNyZnJINDNnNkNxRFFhc29SNjdTV1Y1cE5JM1ZhV0lraDBONXJIWnl0a3g1N1VSMjVLdEc1dWI5X0d0d1ZCNVc5UlV3QXBEcVVxRGN2cTFndE9SdmNYWV9UYkdYOS1KQ1l0V3duVnRoUGdhb3RKaWI2T3hUck0?oc=5",
+        "published_at": "2026-12-05T17:12:19Z"
+      },
+      {
+        "headline": "Saudi-led coalition launches response as Houthis threaten Riyadh sites - Reuters",
+        "summary": "Saudi-led coalition launches response as Houthis threaten Riyadh sites\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX3F2LThWR2FYcXNKTjZlUVBXMUUxVjhURktGV0JDMEJKMUhwejF1ckVhZXFzU0FnaU9WQ19sY2RnWTdwYW1EMUpfNXE0TWROWXpQZURfT21wTU8xVzh3VEQ2eXNSb3M4ZkpyZ1daNkxYandWWHVDWFNfTUdHSTg0aXdrV29zNnZnQmJHWHI1MDZKZWhBVnRISmxzejd4OWljNDhUOVRyYlQ4cFZCM2xQYzV6WkY4T0RNb3dBcUJGbmxzdkIzV0VHaQ?oc=5",
+        "published_at": "2026-12-05T16:15:22Z"
+      },
+      {
+        "headline": "US F-16 pilot in good condition after fighter downed near Iran, US military says - Reuters",
+        "summary": "US F-16 pilot in good condition after fighter downed near Iran, US military says\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
+        "published_at": "2026-12-05T15:23:42Z"
+      },
+      {
+        "headline": "I told my cousin he had 'over $250' in unclaimed funds\u2014it was nearly $30,000. Now my passion is reuniting people with their missing money",
+        "summary": "My cousin recovered nearly $30,000 in unclaimed funds, which kick-started my new passion for helping people find missing money.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/05/unclaimed-money-state-databases.html",
+        "published_at": "2026-12-05T15:00:01Z"
+      },
+      {
+        "headline": "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters",
+        "summary": "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWXhEVk81TXpSMFVpX09YX29jM0xuRHlHeENad0FRWF94TVNnanozZTlTMTV3bnRyeHRVR1VHUWJ4QUVyUzFCOVhzRnBNeW10QmlzQy1paU5NMmJPWDFiMFY3eUdnYWM2cno2UmRjbXVpT2xxcG4xa2J0VEx5LUQyaFVDS0N6VWNPbnZsaUNqTXp3TGxNNnljNk1la1IzR0R4b2NYY0VSQTBVX05yZDc5QmhQZFdiaUFYdFYzUWFTb2c?oc=5",
+        "published_at": "2026-12-05T14:20:47Z"
+      },
+      {
+        "headline": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
+        "summary": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
+        "published_at": "2026-12-05T14:03:48Z"
+      }
+    ]
+  },
+  "macro": {
+    "dxy": 104.9513,
+    "dxy_lean": "neutral",
+    "dxy_source": "computed_ice_formula",
+    "dxy_calculation_note": "Computed from Alpha Vantage FX_DAILY closes (EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF) using ICE's published DXY formula. Null if any of the six FX pairs failed to fetch.",
+    "broad_dollar_index": 123.9881,
+    "broad_dollar_index_lean": "neutral",
+    "broad_dollar_index_note": "FRED DTWEXBGS (Nominal Broad U.S. Dollar Index, base Jan 2006=100) \u2014 a different, broader basket than ICE DXY. Not comparable in scale to dxy above.",
+    "spy_close": 728.08,
+    "spy_change_pct": -1.5017,
+    "spy_lean": "bearish",
+    "vix_close": 18.46,
+    "vix_lean": "neutral",
+    "coinbase_btc_price_usd": 43319.71,
+    "coinbase_premium_pct": 0.372367,
+    "coinbase_premium_lean": "bullish"
+  },
+  "tech_equities": {
+    "fetched_at": "2026-12-05T21:10:08 UTC",
+    "stocks": {
+      "NVDA": {
+        "close": 138.81,
+        "change_pct": -7.8103,
+        "prev_close": 150.57
+      },
+      "AMD": {
+        "close": 451.14,
+        "change_pct": -8.0113,
+        "prev_close": 490.43
+      },
+      "TSM": {
+        "close": 358.41,
+        "change_pct": -4.6909,
+        "prev_close": 376.05
+      },
+      "SMCI": {
+        "close": 24.53,
+        "change_pct": -5.3992,
+        "prev_close": 25.93
+      },
+      "005930.KS": {
+        "close": null,
+        "change_pct": null,
+        "prev_close": null
+      },
+      "QQQ": {
+        "close": 654.41,
+        "change_pct": -2.6407,
+        "prev_close": 672.16
+      },
+      "SOXX": {
+        "close": 137.6,
+        "change_pct": -6.5852,
+        "prev_close": 147.3
+      }
+    },
+    "tech_sector_lean": "bearish"
+  },
+  "etf_flows": {
+    "source": "sosovalue",
+    "data_date": "2026-12-04",
+    "total_net_inflow_usd": -535599577.09,
+    "total_net_assets_usd": 56037941070.57,
+    "total_value_traded_usd": 6172005578.0,
+    "cum_net_inflow_usd": 49401109144.47,
+    "flow_lean": "bearish",
+    "fetch_note": null
+  },
+  "liquidation_map": {
+    "source": "binance_futures",
+    "window_hours": 24,
+    "band_pct": 5.0,
+    "btc_reference_price": 43159,
+    "liq_clusters_above_usd": null,
+    "liq_clusters_below_usd": null,
+    "liq_pressure_lean": null,
+    "liq_count_above": 0,
+    "liq_count_below": 0,
+    "fetch_note": null
+  },
+  "sentiment": {
+    "fear_greed_value": 2,
+    "fear_greed_label": "Extreme fear",
+    "fear_greed_lean": "bullish"
+  },
+  "news": {
+    "source": "rss",
+    "article_count_24h": 18,
+    "positive_count": 2,
+    "negative_count": 8,
+    "neutral_count": 8,
+    "sentiment_ratio": 0.1111,
+    "news_volume_lean": "bearish",
+    "news_spike": false,
+    "top_headlines": [
+      {
+        "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+        "published_at": "2026-12-05T19:26:21+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+        "url": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+        "published_at": "2026-12-05T17:01:02+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
+        "url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
+        "published_at": "2026-12-05T16:46:36+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don\u2019t Really Know",
+        "url": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
+        "published_at": "2026-12-05T16:01:02+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Here\u2019s what happened in crypto today",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-05T14:31:00+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Binance announces post-quantum upgrade for blockchain security",
+        "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-05T14:23:00+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
+        "url": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
+        "published_at": "2026-12-05T14:01:04+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
+        "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-05T10:23:00+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+        "url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-05T07:46:00+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more",
+        "url": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
+        "published_at": "2026-12-05T04:31:00+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      }
+    ]
+  },
+  "signal_summary": {
+    "signals_evaluated": 17,
+    "signals_available": 16,
+    "signals_null": 1,
+    "bullish_count": 4,
+    "bearish_count": 7,
+    "neutral_count": 5,
+    "overall_lean": "neutral",
+    "signals": {
+      "market_cap_direction_lean": "bearish",
+      "btc_dominance_lean": "neutral",
+      "altcoin_season_lean": "bullish",
+      "btc_direction_lean": "bearish",
+      "btc_funding_lean": "neutral",
+      "btc_ls_lean": "bearish",
+      "eth_btc_lean": "bullish",
+      "dxy_lean": "neutral",
+      "broad_dollar_index_lean": "neutral",
+      "spy_lean": "bearish",
+      "vix_lean": "neutral",
+      "fear_greed_lean": "bullish",
+      "news_volume_lean": "bearish",
+      "tech_sector_lean": "bearish",
+      "coinbase_premium_lean": "bullish",
+      "etf_flow_lean": "bearish",
+      "liq_pressure_lean": null
+    }
+  },
+  "fetch_errors": [
+    "Finnhub 005930.KS quote \u2014 HTTP 403",
+    "Binance BTC liquidation clusters \u2014 HTTP 404"
+  ]
+}
