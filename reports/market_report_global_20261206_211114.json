@@ -1,0 +1,441 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-12-06T21:10:06 UTC",
+    "report_type": "global",
+    "script_version": "2.0.0",
+    "schema_version": "3.0.0"
+  },
+  "market_structure": {
+    "total_market_cap_usd": 1706866181166.76,
+    "total_market_cap_change_24h_pct": 1.6375,
+    "total_volume_24h_usd": 99672087529.18,
+    "btc_dominance_pct": 54.6392,
+    "eth_dominance_pct": 10.3123,
+    "total2_usd": 774247966640.7,
+    "total3_usd": 598231164556.31,
+    "active_cryptocurrencies": 21011,
+    "altcoin_season_index": 94,
+    "altcoin_season_label": "altcoin_season",
+    "altcoin_season_lean": "bullish",
+    "altcoin_season_data_note": "Computed from 7d returns (CoinGecko free tier does not support 90d window)",
+    "top_gainers": [
+      {
+        "symbol": "RAIN",
+        "name": "Rain",
+        "price_change_24h_pct": 44.2841,
+        "price_usd": 0.00205683,
+        "market_cap_usd": 1469032839
+      },
+      {
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price_change_24h_pct": 30.8103,
+        "price_usd": 0.063157,
+        "market_cap_usd": 500477688
+      },
+      {
+        "symbol": "XEC",
+        "name": "eCash",
+        "price_change_24h_pct": 25.7197,
+        "price_usd": 5.13e-06,
+        "market_cap_usd": 102942855
+      },
+      {
+        "symbol": "BSV",
+        "name": "Bitcoin SV",
+        "price_change_24h_pct": 20.6895,
+        "price_usd": 13.62,
+        "market_cap_usd": 274022059
+      },
+      {
+        "symbol": "KAS",
+        "name": "Kaspa",
+        "price_change_24h_pct": 20.6489,
+        "price_usd": 0.02612399,
+        "market_cap_usd": 727506979
+      }
+    ],
+    "top_losers": [
+      {
+        "symbol": "FF",
+        "name": "Falcon Finance",
+        "price_change_24h_pct": -18.0917,
+        "price_usd": 0.066594,
+        "market_cap_usd": 249416301
+      },
+      {
+        "symbol": "O",
+        "name": "o1.exchange",
+        "price_change_24h_pct": -10.3549,
+        "price_usd": 0.849183,
+        "market_cap_usd": 135883943
+      },
+      {
+        "symbol": "QRL",
+        "name": "Quantum Resistant Ledger",
+        "price_change_24h_pct": -8.7218,
+        "price_usd": 1.55,
+        "market_cap_usd": 121216543
+      },
+      {
+        "symbol": "\u5e01\u5b89\u4eba\u751f",
+        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+        "price_change_24h_pct": -8.4337,
+        "price_usd": 0.431895,
+        "market_cap_usd": 431722703
+      },
+      {
+        "symbol": "MORPHO",
+        "name": "Morpho",
+        "price_change_24h_pct": -4.6633,
+        "price_usd": 1.23,
+        "market_cap_usd": 867020220
+      }
+    ]
+  },
+  "btc": {
+    "price_usd": 46553,
+    "price_change_24h_pct": 7.6177,
+    "price_change_7d_pct": -22.6073,
+    "market_cap_usd": 936592664365,
+    "volume_24h_usd": 46850411615,
+    "direction": "bullish",
+    "oi_usd": 5193389321.37,
+    "funding_rate_latest": -2.398e-05,
+    "funding_rate_7d_avg": 4.322238095238095e-05,
+    "funding_lean": "neutral",
+    "long_short_ratio": 2.7636,
+    "long_account_pct": 73.43,
+    "short_account_pct": 26.57,
+    "btc_ls_lean": "bearish"
+  },
+  "eth": {
+    "price_usd": 1445.73,
+    "price_change_24h_pct": 9.285,
+    "price_change_7d_pct": -12.9685,
+    "market_cap_usd": 176778218391,
+    "volume_24h_usd": 16630148743,
+    "eth_btc_ratio": 0.031056,
+    "eth_btc_lean": "bullish"
+  },
+  "defi": {
+    "total_defi_tvl_usd": 59004736556.92,
+    "stablecoin_market_cap_usd": 279716883565.2,
+    "stablecoin_dominance_pct": 16.3877
+  },
+  "macro_news": {
+    "source": "finnhub",
+    "article_count_24h": 23,
+    "headlines": [
+      {
+        "headline": "Jensen Huang\u2019s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
+        "summary": "In his Sunday column, Jim Cramer writes about the fallout of Jensen Huang's congressional testimony and the path forward for investors.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/06/jim-cramer-jensen-huang-trump.html",
+        "published_at": "2026-12-06T20:36:32Z"
+      },
+      {
+        "headline": "Israel's Eisenkot announces new government, set to unseat Netanyahu - Reuters",
+        "summary": "Israel's Eisenkot announces new government, set to unseat Netanyahu\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVzNtZ3AteEFjWHJkMERQX2ZVbHR3UHlYNTFVSU1yUlQ0dHM1RHNjZzdQYVE3TGg4V2dQQ3VuZmFUNzJzTVFCQzc3SUVrbmdPR200RG5FVk1XUEZlOGdrazNtMHBzdWZPSzk2Y0dPWXJMdEtDZ3hMcnRyc3VGOW5ycnI0UGZvVHlWYlR2ZnA5d1ZuUUM5MHAyVDNnaHU1RlBfbVJRdVlpTzBzdTZwd29fVEtIV2pSb3M?oc=5",
+        "published_at": "2026-12-06T19:23:02Z"
+      },
+      {
+        "headline": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
+        "summary": "Schumer's retirement will set off a rare open primary to replace him in New York.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
+        "published_at": "2026-12-06T17:21:36Z"
+      },
+      {
+        "headline": "Iran launches long-delayed motorcycle licensing scheme for women - Reuters",
+        "summary": "Iran launches long-delayed motorcycle licensing scheme for women\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUjdsNkwzOC16WkpSM3RJWXpIajBsNDltWXVleEJvY0ZhY0xFLUZBdGVZQ05oNDdxS2ZudG4xRXBKSm5Lc3dBc0l5dUFoR1lyanYxT2JCbWpiTUxrOGpRRlUzV1J3cTRjMmV5ZWtQd3VxNlY1SktTbDlSNHRsYWFTX2V0M0lOWlBKUXZZYWJBbVY2NFRmQy02OEFfamFpZ2gtVjFTbS1jX3FJU202amViTng3WmY?oc=5",
+        "published_at": "2026-12-06T16:51:43Z"
+      },
+      {
+        "headline": "Riyadh's Faisaliah Tower struck by drone in Houthi attack - Reuters",
+        "summary": "Riyadh's Faisaliah Tower struck by drone in Houthi attack\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5",
+        "published_at": "2026-12-06T16:50:36Z"
+      },
+      {
+        "headline": "5 big things we're watching in the stock market in the week ahead",
+        "summary": "Eli Lilly and J&J hold investor days. Costco reports earnings. Plus, the Fed's last rate decision of 2026.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/06/5-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+        "published_at": "2026-12-06T16:09:14Z"
+      },
+      {
+        "headline": "Israeli military kills chief of Hamas' armed wing in Gaza strike - Reuters",
+        "summary": "Israeli military kills chief of Hamas' armed wing in Gaza strike\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ2g1LVZBTkxrY1ItYlVhXzhDSEZmMVpoRnZXVFpGekk1WWNXekhhandGWG9YbVR3UVpEek5ESE9uNldjUHFfNVZHV3JYa2FGQXVZcF9OWTJQWi0yMjZUZjRZYTJWNVdmWmRWRkozczBSMkJIRDFjSlI1ckVpWE1GU0p3WWNtRmx0YkZoZHVjX01VMWoyOEs5TzlqMGdwYi03VkpiNUZxTV8wbnplaTExTDB6eDFuaDA0?oc=5",
+        "published_at": "2026-12-06T15:07:29Z"
+      },
+      {
+        "headline": "I've studied over 200 kids: 6 ways parents accidentally make school way more stressful\u2014what to do instead",
+        "summary": "\"Your child spends all day being evaluated. Home shouldn't feel like another place they have to perform,\" says parenting coach Reem Raouda.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/make-it/2026/12/06/parents-school-stress-reem-raouda.html",
+        "published_at": "2026-12-06T13:53:01Z"
+      },
+      {
+        "headline": "Opportunity Zone tax rules change in 2027: What wealthy investors need to know",
+        "summary": "Opportunity Zone rules change Jan. 1, 2027, adding a five-year deferral, a new map and a larger basis increase for qualifying rural funds.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/06/opportunity-zone-2027-tax-rules.html",
+        "published_at": "2026-12-06T13:50:35Z"
+      },
+      {
+        "headline": "The execution of Nidal Hasan: a Reuters eyewitness account - Reuters",
+        "summary": "The execution of Nidal Hasan: a Reuters eyewitness account\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZElYeEhOYnNJQjdYT29GQS02SjlVWV9FTXd2V0VYbDh3Z0JaSldZVmZMZm9hRlpPeEZ6Zkt0ekdyQTVReFF3bWp4NjJnWGRhQVdsUzNmaXZMSXo5enJ3d1UtNnJKU25ZcGthQ3RsdnFMTDhCQmpudjN3UlFtaS0yX3J5bmhjUVByYnJ4MlZIalIxX2F3c09pbA?oc=5",
+        "published_at": "2026-12-06T13:36:53Z"
+      }
+    ]
+  },
+  "macro": {
+    "dxy": 104.9513,
+    "dxy_lean": "neutral",
+    "dxy_source": "computed_ice_formula",
+    "dxy_calculation_note": "Computed from Alpha Vantage FX_DAILY closes (EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF) using ICE's published DXY formula. Null if any of the six FX pairs failed to fetch.",
+    "broad_dollar_index": 123.9881,
+    "broad_dollar_index_lean": "neutral",
+    "broad_dollar_index_note": "FRED DTWEXBGS (Nominal Broad U.S. Dollar Index, base Jan 2006=100) \u2014 a different, broader basket than ICE DXY. Not comparable in scale to dxy above.",
+    "spy_close": 728.08,
+    "spy_change_pct": -1.5017,
+    "spy_lean": "bearish",
+    "vix_close": 18.46,
+    "vix_lean": "neutral",
+    "coinbase_btc_price_usd": 46571.87,
+    "coinbase_premium_pct": 0.040534,
+    "coinbase_premium_lean": "neutral"
+  },
+  "tech_equities": {
+    "fetched_at": "2026-12-06T21:10:06 UTC",
+    "stocks": {
+      "NVDA": {
+        "close": 138.81,
+        "change_pct": -7.8103,
+        "prev_close": 150.57
+      },
+      "AMD": {
+        "close": 451.14,
+        "change_pct": -8.0113,
+        "prev_close": 490.43
+      },
+      "TSM": {
+        "close": 358.41,
+        "change_pct": -4.6909,
+        "prev_close": 376.05
+      },
+      "SMCI": {
+        "close": 24.53,
+        "change_pct": -5.3992,
+        "prev_close": 25.93
+      },
+      "005930.KS": {
+        "close": null,
+        "change_pct": null,
+        "prev_close": null
+      },
+      "QQQ": {
+        "close": 654.41,
+        "change_pct": -2.6407,
+        "prev_close": 672.16
+      },
+      "SOXX": {
+        "close": 137.6,
+        "change_pct": -6.5852,
+        "prev_close": 147.3
+      }
+    },
+    "tech_sector_lean": "bearish"
+  },
+  "etf_flows": {
+    "source": "sosovalue",
+    "data_date": "2026-12-04",
+    "total_net_inflow_usd": -535599577.09,
+    "total_net_assets_usd": 56037941070.57,
+    "total_value_traded_usd": 6172005578.0,
+    "cum_net_inflow_usd": 49401109144.47,
+    "flow_lean": "bearish",
+    "fetch_note": null
+  },
+  "liquidation_map": {
+    "source": "binance_futures",
+    "window_hours": 24,
+    "band_pct": 5.0,
+    "btc_reference_price": 46553,
+    "liq_clusters_above_usd": null,
+    "liq_clusters_below_usd": null,
+    "liq_pressure_lean": null,
+    "liq_count_above": 0,
+    "liq_count_below": 0,
+    "fetch_note": null
+  },
+  "sentiment": {
+    "fear_greed_value": 3,
+    "fear_greed_label": "Extreme fear",
+    "fear_greed_lean": "bullish"
+  },
+  "news": {
+    "source": "rss",
+    "article_count_24h": 17,
+    "positive_count": 0,
+    "negative_count": 3,
+    "neutral_count": 14,
+    "sentiment_ratio": 0.0,
+    "news_volume_lean": "bearish",
+    "news_spike": false,
+    "top_headlines": [
+      {
+        "title": "Vitalik Buterin says cryptography behind Ethereum\u2019s validators is \u2018no longer comfortably safe\u2019",
+        "url": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
+        "published_at": "2026-12-06T20:13:40+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Hut 8 Bitcoin Wallets Show $214 Million in Transfers Over Two Days",
+        "url": "https://bitcoinist.com/hut-8-bitcoin-transfers/",
+        "published_at": "2026-12-06T18:09:17+00:00",
+        "source": "Bitcoinist.com",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+        "published_at": "2026-12-06T17:14:44+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today\u2014With a Laptop",
+        "url": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+        "published_at": "2026-12-06T16:01:03+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+        "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+        "published_at": "2026-12-06T15:18:20+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Here\u2019s what happened in crypto today",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-06T14:20:00+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Payward wins conditional OCC approval for US national trust bank",
+        "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-06T14:08:00+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding",
+        "url": "https://decrypt.co/resources/what-is-amazon-ergo-the-open-weights-ai-model-built-for-coding",
+        "published_at": "2026-12-06T14:01:02+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "France\u2019s DeFi liability proposal could leave platforms paying",
+        "url": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-06T14:00:00+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Crypto Liquidations Top $5 Billion Across Four Exchanges",
+        "url": "https://bitcoinist.com/crypto-liquidations-market-crash/",
+        "published_at": "2026-12-06T11:52:46+00:00",
+        "source": "Bitcoinist.com",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      }
+    ]
+  },
+  "signal_summary": {
+    "signals_evaluated": 17,
+    "signals_available": 16,
+    "signals_null": 1,
+    "bullish_count": 4,
+    "bearish_count": 5,
+    "neutral_count": 7,
+    "overall_lean": "neutral",
+    "signals": {
+      "market_cap_direction_lean": "neutral",
+      "btc_dominance_lean": "neutral",
+      "altcoin_season_lean": "bullish",
+      "btc_direction_lean": "bullish",
+      "btc_funding_lean": "neutral",
+      "btc_ls_lean": "bearish",
+      "eth_btc_lean": "bullish",
+      "dxy_lean": "neutral",
+      "broad_dollar_index_lean": "neutral",
+      "spy_lean": "bearish",
+      "vix_lean": "neutral",
+      "fear_greed_lean": "bullish",
+      "news_volume_lean": "bearish",
+      "tech_sector_lean": "bearish",
+      "coinbase_premium_lean": "neutral",
+      "etf_flow_lean": "bearish",
+      "liq_pressure_lean": null
+    }
+  },
+  "fetch_errors": [
+    "Finnhub 005930.KS quote \u2014 HTTP 403",
+    "Binance BTC liquidation clusters \u2014 HTTP 404"
+  ]
+}
