@@ -1,9 +1,9 @@
 {
   "token": "SOL",
-  "generated_at": "2026-12-07T09:00:34 UTC",
+  "generated_at": "2026-12-07T09:01:15 UTC",
   "schema_version": "1.0.0",
-  "total_periods": 15,
-  "weekly_count": 9,
+  "total_periods": 14,
+  "weekly_count": 8,
   "monthly_count": 3,
   "quarterly_count": 3,
   "most_recent_weekly": {
@@ -55,18 +55,6 @@
         "close_usd": 81.88,
         "price_change_pct": -11.0097,
         "filename": "weekly_2026_W13.json"
-      },
-      {
-        "period_id": "2026-W42",
-        "period_type": "weekly",
-        "start_date": "2026-10-12",
-        "end_date": "2026-10-18",
-        "data_quality": "complete",
-        "overall_lean": "neutral",
-        "signals_available": 14,
-        "close_usd": 101.73,
-        "price_change_pct": -4.5953,
-        "filename": "weekly_2026_W42.json"
       },
       {
         "period_id": "2026-W43",
