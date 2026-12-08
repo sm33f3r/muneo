@@ -1,0 +1,441 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-12-08T21:10:06 UTC",
+    "report_type": "global",
+    "script_version": "2.0.0",
+    "schema_version": "3.0.0"
+  },
+  "market_structure": {
+    "total_market_cap_usd": 1754250873197.2,
+    "total_market_cap_change_24h_pct": -3.1462,
+    "total_volume_24h_usd": 73263236738.15,
+    "btc_dominance_pct": 54.3805,
+    "eth_dominance_pct": 9.9776,
+    "total2_usd": 800281329346.89,
+    "total3_usd": 625249895768.53,
+    "active_cryptocurrencies": 20954,
+    "altcoin_season_index": 94,
+    "altcoin_season_label": "altcoin_season",
+    "altcoin_season_lean": "bullish",
+    "altcoin_season_data_note": "Computed from 7d returns (CoinGecko free tier does not support 90d window)",
+    "top_gainers": [
+      {
+        "symbol": "ENA",
+        "name": "Ethena",
+        "price_change_24h_pct": 22.0996,
+        "price_usd": 0.109658,
+        "market_cap_usd": 1490657720
+      },
+      {
+        "symbol": "RLB",
+        "name": "Rollbit Coin",
+        "price_change_24h_pct": 16.0865,
+        "price_usd": 0.064456,
+        "market_cap_usd": 98031861
+      },
+      {
+        "symbol": "BSV",
+        "name": "Bitcoin SV",
+        "price_change_24h_pct": 15.3395,
+        "price_usd": 15.76,
+        "market_cap_usd": 317163406
+      },
+      {
+        "symbol": "Q",
+        "name": "Quack AI",
+        "price_change_24h_pct": 14.3173,
+        "price_usd": 0.02800893,
+        "market_cap_usd": 143485093
+      },
+      {
+        "symbol": "BC",
+        "name": "BCGame Coin",
+        "price_change_24h_pct": 10.6946,
+        "price_usd": 0.02953306,
+        "market_cap_usd": 94826546
+      }
+    ],
+    "top_losers": [
+      {
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price_change_24h_pct": -12.4344,
+        "price_usd": 0.098349,
+        "market_cap_usd": 893549759
+      },
+      {
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price_change_24h_pct": -12.3679,
+        "price_usd": 1.88,
+        "market_cap_usd": 1353368022
+      },
+      {
+        "symbol": "DRV",
+        "name": "Derive",
+        "price_change_24h_pct": -9.237,
+        "price_usd": 0.308407,
+        "market_cap_usd": 327921613
+      },
+      {
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "price_change_24h_pct": -7.7321,
+        "price_usd": 22.75,
+        "market_cap_usd": 1124268450
+      },
+      {
+        "symbol": "RITUAL",
+        "name": "Ritual",
+        "price_change_24h_pct": -7.3617,
+        "price_usd": 0.051828,
+        "market_cap_usd": 93290278
+      }
+    ]
+  },
+  "btc": {
+    "price_usd": 47454,
+    "price_change_24h_pct": -0.3661,
+    "price_change_7d_pct": -21.7227,
+    "market_cap_usd": 954907351378,
+    "volume_24h_usd": 31906171206,
+    "direction": "neutral",
+    "oi_usd": 5190484258.21,
+    "funding_rate_latest": -4.2e-05,
+    "funding_rate_7d_avg": 1.6184761904761903e-05,
+    "funding_lean": "neutral",
+    "long_short_ratio": 2.1566,
+    "long_account_pct": 68.32,
+    "short_account_pct": 31.68,
+    "btc_ls_lean": "bearish"
+  },
+  "eth": {
+    "price_usd": 1433.58,
+    "price_change_24h_pct": -1.4231,
+    "price_change_7d_pct": -15.0971,
+    "market_cap_usd": 175305863130,
+    "volume_24h_usd": 10870359653,
+    "eth_btc_ratio": 0.03021,
+    "eth_btc_lean": "bullish"
+  },
+  "defi": {
+    "total_defi_tvl_usd": 59207815659.71,
+    "stablecoin_market_cap_usd": 282003643602.77,
+    "stablecoin_dominance_pct": 16.0754
+  },
+  "macro_news": {
+    "source": "finnhub",
+    "article_count_24h": 67,
+    "headlines": [
+      {
+        "headline": "Why we're raising our J&J price target \u2014 plus, Boeing's latest deliveries",
+        "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/08/were-raising-our-jj-price-target-plus-boeing-deliveries.html",
+        "published_at": "2026-12-08T20:26:50Z"
+      },
+      {
+        "headline": "US House tees up Wednesday vote to extend government funding and avert shutdown - Reuters",
+        "summary": "US House tees up Wednesday vote to extend government funding and avert shutdown\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSUowRDdVbWJTVU5Ed2dwRXZ0ZzRmb3BTa01zN09NckhPS3JlZnlBdzdfeWRjWW5VYVRteVBrSjRiMDFoM0dlWXVrVHFMMmE5M2ZMRUJQdXdfc1JMeGVrYXJ2SXh1YVBWZ1hONXZOQ3pidV8ySzBtVVY1S2pfcUVoWC0xWnIzWHVKNTRydk9kQm0wSEc5MlBQbEcyNUM0cWhZRW9NX0hqZjhiNW14VEpLdmZpTFkzaUREaUQtcUU3OVZYWUU?oc=5",
+        "published_at": "2026-12-08T20:04:56Z"
+      },
+      {
+        "headline": "Young people are \u2018hobbymaxxing.\u2019 Financial planners share how much to spend on a new hobby",
+        "summary": "Staring a new hobby can be expensive. A financial planner says gives insights on how much and when to spend big on a new activity.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/make-it/2026/12/08/how-much-spend-on-hobbies-budget.html",
+        "published_at": "2026-12-08T20:00:01Z"
+      },
+      {
+        "headline": "We're buying more shares of this chipmaker ahead of a key catalyst",
+        "summary": "We're nibbling on shares ahead of a date we've long pointed to as part of our broader investment thesis.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/08/were-buying-more-shares-of-this-chip-stock-ahead-of-a-key-catalyst-.html",
+        "published_at": "2026-12-08T19:52:39Z"
+      },
+      {
+        "headline": "White House communications director Steven Cheung to step down",
+        "summary": "Cheung's announcement adds to a series of recent changes to Trump's White House staff.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/08/steven-cheung-trump-white-house.html",
+        "published_at": "2026-12-08T19:52:18Z"
+      },
+      {
+        "headline": "Syrians brave winter cold to celebrate two years since Assad's fall - Reuters",
+        "summary": "Syrians brave winter cold to celebrate two years since Assad's fall\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOXVOdkVTVFBJU3NTUGJ6bkFIZmR2Q2t2ZjVzSHRhaFg4NGIyWEw2elpRamJRdUtYREZVdGR4NXJ3OTBBXzJEajhPTFNBc0RWaWc4NmVxV205bzdZRUtNNGtJdF9wR0JhYlJVaXVlc0QwR1NYckRpSTZNclBRQ05EcUlMVjNBX3dZSEVoZVNPYXV3QVJjcDF6VldINXk0SjhLaU9GZkhoQnl5R0NVcUxKQjk2RWlQSW1a?oc=5",
+        "published_at": "2026-12-08T19:38:41Z"
+      },
+      {
+        "headline": "COMMENTARY: New Israeli leadership may temper Iran war, not its path - Reuters",
+        "summary": "COMMENTARY: New Israeli leadership may temper Iran war, not its path\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWmY4REdYNUNWMGo5Mk1YOVlTWUhQeHpld2RQd3IyT3JucUNTNXJPNmMxcUFBR21LelVFMmFMaGU0S1JCM3dvYVdzNWhZZ0N6em9YSmV0N2xaX0xlRHJUamxaRWdUZDgzQm1oY2x6Q2trLUhrVVdWQ19SanpuTVZNaTVJVG83SnozMTRtZTZCcnlza0gzS0x6OUgzOUtPM0tXandxRTBSVGFDMTdZa25uRV9iZGkxeHp1a2p0ODlqWk5yTk9JXzVuZi1WYw?oc=5",
+        "published_at": "2026-12-08T18:41:11Z"
+      },
+      {
+        "headline": "NYC pied-\u00e0-terre tax: The biggest bills and taxpayers",
+        "summary": "A Manhattan condo tower whose residents reportedly include Citadel CEO Ken Griffin is expected to be the largest taxpayer under the city's new pied-\u00e0-terre tax.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/08/nyc-pied-terre-tax-the-biggest-bills-and-taxpayers.html",
+        "published_at": "2026-12-08T18:33:07Z"
+      },
+      {
+        "headline": "AfD to lead Germany's first far-right state government since World War Two - Reuters",
+        "summary": "AfD to lead Germany's first far-right state government since World War Two\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWUFpbnozb2JZY1hHSDVrRHVzMTVDYWhMMDRVckp5Znp1bkZnRF9udklzQW1jZE9iM0YxVlpYZG8yMlRHcXpYQkpOY2x5SzRIZ0g4WVhxZHFVaFdoSDctVWt2RGV0TWVIX2JtbFkxd0NjQnpsd1plcTlyOXh4TERKTXFMUjd4YmtsUnVRRF9KamJkV1VMcjZwNzd4LTlnbk9w?oc=5",
+        "published_at": "2026-12-08T17:56:44Z"
+      },
+      {
+        "headline": "Jim Cramer's advice on AMD shares \u2014 plus, J&J offers upbeat targets at investor day",
+        "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/08/jim-cramers-advice-on-amd-plus-jjs-upbeat-targets-at-investor-day.html",
+        "published_at": "2026-12-08T16:54:37Z"
+      }
+    ]
+  },
+  "macro": {
+    "dxy": 104.6498,
+    "dxy_lean": "neutral",
+    "dxy_source": "computed_ice_formula",
+    "dxy_calculation_note": "Computed from Alpha Vantage FX_DAILY closes (EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF) using ICE's published DXY formula. Null if any of the six FX pairs failed to fetch.",
+    "broad_dollar_index": 124.5892,
+    "broad_dollar_index_lean": "neutral",
+    "broad_dollar_index_note": "FRED DTWEXBGS (Nominal Broad U.S. Dollar Index, base Jan 2006=100) \u2014 a different, broader basket than ICE DXY. Not comparable in scale to dxy above.",
+    "spy_close": 721.14,
+    "spy_change_pct": -0.9532,
+    "spy_lean": "bearish",
+    "vix_close": 23.26,
+    "vix_lean": "neutral",
+    "coinbase_btc_price_usd": 47419.22,
+    "coinbase_premium_pct": -0.073292,
+    "coinbase_premium_lean": "bearish"
+  },
+  "tech_equities": {
+    "fetched_at": "2026-12-08T21:10:06 UTC",
+    "stocks": {
+      "NVDA": {
+        "close": 129.9298,
+        "change_pct": -0.7184,
+        "prev_close": 130.87
+      },
+      "AMD": {
+        "close": 418.96,
+        "change_pct": -2.2697,
+        "prev_close": 428.69
+      },
+      "TSM": {
+        "close": 337.64,
+        "change_pct": -0.9272,
+        "prev_close": 340.8
+      },
+      "SMCI": {
+        "close": 22.34,
+        "change_pct": -3.2062,
+        "prev_close": 23.08
+      },
+      "005930.KS": {
+        "close": null,
+        "change_pct": null,
+        "prev_close": null
+      },
+      "QQQ": {
+        "close": 649.69,
+        "change_pct": 0.8585,
+        "prev_close": 644.16
+      },
+      "SOXX": {
+        "close": 130.95,
+        "change_pct": -0.6901,
+        "prev_close": 131.86
+      }
+    },
+    "tech_sector_lean": "bearish"
+  },
+  "etf_flows": {
+    "source": "sosovalue",
+    "data_date": "2026-12-07",
+    "total_net_inflow_usd": 213878751.43,
+    "total_net_assets_usd": 55452370763.04,
+    "total_value_traded_usd": 5379288044.0,
+    "cum_net_inflow_usd": 49614987895.9,
+    "flow_lean": "bullish",
+    "fetch_note": null
+  },
+  "liquidation_map": {
+    "source": "binance_futures",
+    "window_hours": 24,
+    "band_pct": 5.0,
+    "btc_reference_price": 47454,
+    "liq_clusters_above_usd": null,
+    "liq_clusters_below_usd": null,
+    "liq_pressure_lean": null,
+    "liq_count_above": 0,
+    "liq_count_below": 0,
+    "fetch_note": null
+  },
+  "sentiment": {
+    "fear_greed_value": 4,
+    "fear_greed_label": "Extreme fear",
+    "fear_greed_lean": "bullish"
+  },
+  "news": {
+    "source": "rss",
+    "article_count_24h": 64,
+    "positive_count": 14,
+    "negative_count": 14,
+    "neutral_count": 36,
+    "sentiment_ratio": 0.2188,
+    "news_volume_lean": "bearish",
+    "news_spike": true,
+    "top_headlines": [
+      {
+        "title": "Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
+        "url": "https://decrypt.co/384846/bitcoin-developers-plan-b-quantum-computers-break-future-security",
+        "published_at": "2026-12-08T20:36:02+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Bitcoin ETFs Are Back in the Green With a $340 Million Boost From Fidelity",
+        "url": "https://bitcoinist.com/bitcoin-etfs-214-million-inflows/",
+        "published_at": "2026-12-08T19:47:05+00:00",
+        "source": "Bitcoinist.com",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Google Launches Nano Banana 3, Taking on OpenAI and Photoshop With More Precise Image Editing",
+        "url": "https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop",
+        "published_at": "2026-12-08T19:46:03+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns",
+        "url": "https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607",
+        "published_at": "2026-12-08T19:38:12+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
+        "url": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-08T19:36:24+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "The Fed Will Decide on Interest Rates Tomorrow: Here\u2019s What to Expect",
+        "url": "https://decrypt.co/384837/fed-decide-interest-rates-heres-what-expect",
+        "published_at": "2026-12-08T19:16:03+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Anthropic bans use of Claude to develop new ways to break cryptography",
+        "url": "https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592",
+        "published_at": "2026-12-08T19:14:01+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Solana on track to \u2018smash\u2019 its post-quantum security deadlines, Anza CEO says",
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-08-solana-track-smash-post-quantum-security-deadlines-anza-ceo-says-451564",
+        "published_at": "2026-12-08T18:56:21+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "SEC Crypto Rules Set to Change How Wall Street Safeguards Your Bitcoin",
+        "url": "https://bitcoinist.com/sec-crypto-rules-broker-dealers/",
+        "published_at": "2026-12-08T18:42:24+00:00",
+        "source": "Bitcoinist.com",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Microsoft Wants Governments to Put Legal Limits on AI Development",
+        "url": "https://decrypt.co/384839/microsoft-wants-governments-legal-limits-ai-development",
+        "published_at": "2026-12-08T18:36:03+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      }
+    ]
+  },
+  "signal_summary": {
+    "signals_evaluated": 17,
+    "signals_available": 16,
+    "signals_null": 1,
+    "bullish_count": 4,
+    "bearish_count": 6,
+    "neutral_count": 6,
+    "overall_lean": "neutral",
+    "signals": {
+      "market_cap_direction_lean": "bearish",
+      "btc_dominance_lean": "neutral",
+      "altcoin_season_lean": "bullish",
+      "btc_direction_lean": "neutral",
+      "btc_funding_lean": "neutral",
+      "btc_ls_lean": "bearish",
+      "eth_btc_lean": "bullish",
+      "dxy_lean": "neutral",
+      "broad_dollar_index_lean": "neutral",
+      "spy_lean": "bearish",
+      "vix_lean": "neutral",
+      "fear_greed_lean": "bullish",
+      "news_volume_lean": "bearish",
+      "tech_sector_lean": "bearish",
+      "coinbase_premium_lean": "bearish",
+      "etf_flow_lean": "bullish",
+      "liq_pressure_lean": null
+    }
+  },
+  "fetch_errors": [
+    "Finnhub 005930.KS quote \u2014 HTTP 403",
+    "Binance BTC liquidation clusters \u2014 HTTP 404"
+  ]
+}
