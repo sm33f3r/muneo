@@ -1,0 +1,441 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-12-09T21:10:06 UTC",
+    "report_type": "global",
+    "script_version": "2.0.0",
+    "schema_version": "3.0.0"
+  },
+  "market_structure": {
+    "total_market_cap_usd": 1829011038874.06,
+    "total_market_cap_change_24h_pct": 1.0143,
+    "total_volume_24h_usd": 114034359444.46,
+    "btc_dominance_pct": 55.2709,
+    "eth_dominance_pct": 10.0889,
+    "total2_usd": 818101013200.36,
+    "total3_usd": 633574327079.54,
+    "active_cryptocurrencies": 20983,
+    "altcoin_season_index": 79,
+    "altcoin_season_label": "altcoin_season",
+    "altcoin_season_lean": "bullish",
+    "altcoin_season_data_note": "Computed from 7d returns (CoinGecko free tier does not support 90d window)",
+    "top_gainers": [
+      {
+        "symbol": "PONS",
+        "name": "Pons",
+        "price_change_24h_pct": 22.1633,
+        "price_usd": 0.132247,
+        "market_cap_usd": 88162426
+      },
+      {
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price_change_24h_pct": 13.3549,
+        "price_usd": 2.11,
+        "market_cap_usd": 1519265254
+      },
+      {
+        "symbol": "CAP",
+        "name": "Cap",
+        "price_change_24h_pct": 10.7447,
+        "price_usd": 0.093535,
+        "market_cap_usd": 145899065
+      },
+      {
+        "symbol": "FF",
+        "name": "Falcon Finance",
+        "price_change_24h_pct": 10.2341,
+        "price_usd": 0.051675,
+        "market_cap_usd": 193745990
+      },
+      {
+        "symbol": "MWC",
+        "name": "MimbleWimbleCoin",
+        "price_change_24h_pct": 10.0477,
+        "price_usd": 10.49,
+        "market_cap_usd": 115617746
+      }
+    ],
+    "top_losers": [
+      {
+        "symbol": "Q",
+        "name": "Quack AI",
+        "price_change_24h_pct": -14.3229,
+        "price_usd": 0.0239362,
+        "market_cap_usd": 122621172
+      },
+      {
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price_change_24h_pct": -12.7449,
+        "price_usd": 0.04297082,
+        "market_cap_usd": 339763339
+      },
+      {
+        "symbol": "M",
+        "name": "MemeCore",
+        "price_change_24h_pct": -12.1371,
+        "price_usd": 0.558409,
+        "market_cap_usd": 1288279025
+      },
+      {
+        "symbol": "ENA",
+        "name": "Ethena",
+        "price_change_24h_pct": -9.9779,
+        "price_usd": 0.09885,
+        "market_cap_usd": 1344598097
+      },
+      {
+        "symbol": "ZAMA",
+        "name": "Zama",
+        "price_change_24h_pct": -8.2355,
+        "price_usd": 0.04108408,
+        "market_cap_usd": 100808065
+      }
+    ]
+  },
+  "btc": {
+    "price_usd": 50167,
+    "price_change_24h_pct": 5.6345,
+    "price_change_7d_pct": -16.173,
+    "market_cap_usd": 1009521269768,
+    "volume_24h_usd": 39277979176,
+    "direction": "bullish",
+    "oi_usd": 5554139472.34,
+    "funding_rate_latest": -1.243e-05,
+    "funding_rate_7d_avg": 1.1891428571428571e-05,
+    "funding_lean": "neutral",
+    "long_short_ratio": 1.439,
+    "long_account_pct": 59.0,
+    "short_account_pct": 41.0,
+    "btc_ls_lean": "neutral"
+  },
+  "eth": {
+    "price_usd": 1509.28,
+    "price_change_24h_pct": 5.2859,
+    "price_change_7d_pct": -10.3589,
+    "market_cap_usd": 184567198672,
+    "volume_24h_usd": 14028939264,
+    "eth_btc_ratio": 0.030085,
+    "eth_btc_lean": "bullish"
+  },
+  "defi": {
+    "total_defi_tvl_usd": 60030875103.32,
+    "stablecoin_market_cap_usd": 282345821733.47,
+    "stablecoin_dominance_pct": 15.4371
+  },
+  "macro_news": {
+    "source": "finnhub",
+    "article_count_24h": 63,
+    "headlines": [
+      {
+        "headline": "How Lowe's plans to gain more market share in a slow housing market",
+        "summary": "Lowe's said at its investor day on Wednesday that it's aiming to grow regardless of the slow housing market.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/09/lowes-market-share-home-improvement.html",
+        "published_at": "2026-12-09T20:48:20Z"
+      },
+      {
+        "headline": "US House votes to avert shutdown as Senate struggles to align on strategy - Reuters",
+        "summary": "US House votes to avert shutdown as Senate struggles to align on strategy\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWGhoMGtNOUp3SEFzV2w2V0lsQUlKUUNxQzhxR1h6SVBILWZzOHROdVJmZXdScVJ6bnlEd2hxYmNiTjZwMTNyVlZ6MnZXelV6TUJGM0NQSDFXdFA1U1JUb1E2cWl1ZnZiME5xZ1FMS2hFdnRScEZ0NE1BRWpCWXlqUkVLM1l5MFZWMEozNzlJVUJTNkk0a1ltNGJLdTh0d2ZSZzFmMjFNU0Y4ZXhqY0NEMlBRcV9tTms2NjFTZFIxVjFmYV9i?oc=5",
+        "published_at": "2026-12-09T20:24:27Z"
+      },
+      {
+        "headline": "The Fed comes out more hawkish \u2014 plus, we're making 2 price target hikes",
+        "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/09/the-fed-comes-out-more-hawkish-plus-were-making-2-price-target-hikes.html",
+        "published_at": "2026-12-09T20:11:45Z"
+      },
+      {
+        "headline": "Federal hemp ban puts THC drinks, brewers and farmers in limbo",
+        "summary": "If federal restrictions on hemp-based THC products take effect, it could have broad ripple effects for an industry that has grown rapidly.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html",
+        "published_at": "2026-12-09T19:04:42Z"
+      },
+      {
+        "headline": "Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings",
+        "summary": "For example trades in the S&P 500, Adobe, Nvidia, and other tech names, watch today's Options Action LIVE at 1:30 P.M. CT.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/09/options-action-live-trading-fed-nvidia-10-q-broadcom-earnings.html",
+        "published_at": "2026-12-09T19:04:33Z"
+      },
+      {
+        "headline": "Oil falls on larger-than-expected build in US crude stockpiles - Reuters",
+        "summary": "Oil falls on larger-than-expected build in US crude stockpiles\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZndrLXIzbmtIUEwzMjNsdzZmbUtfeFAxYjZZNDE5WUcyRHF0TU82QU9fVHpnZWctM0dORjhGemVWSW1jOFh0UkdHbHlxUWxuSVRjTWgtay04WWxFUFowVnZsa0NaN1pWUzcxbzhIZlY2ekw4X0xfZGdweFBZTmNsQ1dLbTFYVXdsQjZvNmFVYlNsNmpuVHdMRWlNZFoyWjA?oc=5",
+        "published_at": "2026-12-09T18:46:32Z"
+      },
+      {
+        "headline": "'Loss of innocence': Saudis adjust to life in the shadow of war - Reuters",
+        "summary": "'Loss of innocence': Saudis adjust to life in the shadow of war\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNTdVVzdSWHFjLTJBc1F1SXN3bUJtWG1RM0s3RUtWUDl1WHRMUXRtcTdadWprVFR4eW1PTVg3dGlObV82dzBvSkZoVmUzR3hmNlFtdUlGamE1Y1lDa2QxSDJHOExBTkQ0bnJVS3BZTS1nQkJCTngxRkV3eGg5VjZXclBLbkJGUzhJUFMtakVITjhQbXlHejBZaVJ5MFV3Tmc?oc=5",
+        "published_at": "2026-12-09T18:09:15Z"
+      },
+      {
+        "headline": "US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal - Reuters",
+        "summary": "US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUkZHY0VBTjIzZVlvNG83WUItWnd3VGNScFpNbWhRZmVaTDY0T1ZjamRfVVgzeXprLVhxNV9RR1dtaU9JLTVBdXVDc0hoMUx3aGl1TENuMnkzeXlUVldLUTRnemRaMHBrY2lsZzJZc2VPOHNRUUlHdmVRa3pkME5FV1ptNl8zODZxTVNNbXE5T1B1WkVIcmxuZkk4bGg?oc=5",
+        "published_at": "2026-12-09T17:46:01Z"
+      },
+      {
+        "headline": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
+        "summary": "PepsiCo is shaking up its U.S. leadership team and reversing plans to integrate the North American supply chains of its food and beverage units.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html",
+        "published_at": "2026-12-09T17:39:22Z"
+      },
+      {
+        "headline": "Fed poised to unveil rate hike, updated policymakers' projections - Reuters",
+        "summary": "Fed poised to unveil rate hike, updated policymakers' projections\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+        "published_at": "2026-12-09T16:59:44Z"
+      }
+    ]
+  },
+  "macro": {
+    "dxy": 104.7386,
+    "dxy_lean": "neutral",
+    "dxy_source": "computed_ice_formula",
+    "dxy_calculation_note": "Computed from Alpha Vantage FX_DAILY closes (EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF) using ICE's published DXY formula. Null if any of the six FX pairs failed to fetch.",
+    "broad_dollar_index": 124.5892,
+    "broad_dollar_index_lean": "neutral",
+    "broad_dollar_index_note": "FRED DTWEXBGS (Nominal Broad U.S. Dollar Index, base Jan 2006=100) \u2014 a different, broader basket than ICE DXY. Not comparable in scale to dxy above.",
+    "spy_close": 724.36,
+    "spy_change_pct": 0.4465,
+    "spy_lean": "neutral",
+    "vix_close": 21.83,
+    "vix_lean": "neutral",
+    "coinbase_btc_price_usd": 50241.35,
+    "coinbase_premium_pct": 0.148205,
+    "coinbase_premium_lean": "bullish"
+  },
+  "tech_equities": {
+    "fetched_at": "2026-12-09T21:10:06 UTC",
+    "stocks": {
+      "NVDA": {
+        "close": 132.9056,
+        "change_pct": 2.3453,
+        "prev_close": 129.86
+      },
+      "AMD": {
+        "close": 437.85,
+        "change_pct": 4.5088,
+        "prev_close": 418.96
+      },
+      "TSM": {
+        "close": 341.43,
+        "change_pct": 1.1225,
+        "prev_close": 337.64
+      },
+      "SMCI": {
+        "close": 23.87,
+        "change_pct": 6.8487,
+        "prev_close": 22.34
+      },
+      "005930.KS": {
+        "close": null,
+        "change_pct": null,
+        "prev_close": null
+      },
+      "QQQ": {
+        "close": 653.69,
+        "change_pct": 0.6095,
+        "prev_close": 649.73
+      },
+      "SOXX": {
+        "close": 135.55,
+        "change_pct": 3.5128,
+        "prev_close": 130.95
+      }
+    },
+    "tech_sector_lean": "bullish"
+  },
+  "etf_flows": {
+    "source": "sosovalue",
+    "data_date": "2026-12-08",
+    "total_net_inflow_usd": 418131502.25,
+    "total_net_assets_usd": 55863269118.44,
+    "total_value_traded_usd": 3787279163.3,
+    "cum_net_inflow_usd": 50033119398.15,
+    "flow_lean": "bullish",
+    "fetch_note": null
+  },
+  "liquidation_map": {
+    "source": "binance_futures",
+    "window_hours": 24,
+    "band_pct": 5.0,
+    "btc_reference_price": 50167,
+    "liq_clusters_above_usd": null,
+    "liq_clusters_below_usd": null,
+    "liq_pressure_lean": null,
+    "liq_count_above": 0,
+    "liq_count_below": 0,
+    "fetch_note": null
+  },
+  "sentiment": {
+    "fear_greed_value": 5,
+    "fear_greed_label": "Extreme fear",
+    "fear_greed_lean": "bullish"
+  },
+  "news": {
+    "source": "rss",
+    "article_count_24h": 63,
+    "positive_count": 12,
+    "negative_count": 10,
+    "neutral_count": 41,
+    "sentiment_ratio": 0.1905,
+    "news_volume_lean": "bearish",
+    "news_spike": true,
+    "top_headlines": [
+      {
+        "title": "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint",
+        "url": "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-09T20:54:53+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
+        "url": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
+        "published_at": "2026-12-09T20:46:04+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts",
+        "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807",
+        "published_at": "2026-12-09T20:23:39+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
+        "url": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad",
+        "published_at": "2026-12-09T19:46:03+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "CryptoQuant says bitcoin\u2019s price outlook depends on progress toward quantum resistance",
+        "url": "https://www.theblock.co/news/markets/2026-12-09-cryptoquant-bitcoin-price-outlook-depends-progress-toward-quantum-resistance-452685",
+        "published_at": "2026-12-09T19:41:09+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
+        "url": "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps",
+        "published_at": "2026-12-09T19:28:03+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Coinbase, Ripple and 81 other crypto firms commit to post-quantum security in joint letter",
+        "url": "https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800",
+        "published_at": "2026-12-09T19:27:10+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
+        "url": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
+        "published_at": "2026-12-09T19:10:07+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Fed raises rates by 25 basis points, projects further hikes in 2027",
+        "url": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-09T19:05:45+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Lagarde calls digital euro \u2018much better\u2019 than stablecoins as EU talks advance",
+        "url": "https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-09T18:50:41+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      }
+    ]
+  },
+  "signal_summary": {
+    "signals_evaluated": 17,
+    "signals_available": 16,
+    "signals_null": 1,
+    "bullish_count": 7,
+    "bearish_count": 1,
+    "neutral_count": 8,
+    "overall_lean": "neutral",
+    "signals": {
+      "market_cap_direction_lean": "neutral",
+      "btc_dominance_lean": "neutral",
+      "altcoin_season_lean": "bullish",
+      "btc_direction_lean": "bullish",
+      "btc_funding_lean": "neutral",
+      "btc_ls_lean": "neutral",
+      "eth_btc_lean": "bullish",
+      "dxy_lean": "neutral",
+      "broad_dollar_index_lean": "neutral",
+      "spy_lean": "neutral",
+      "vix_lean": "neutral",
+      "fear_greed_lean": "bullish",
+      "news_volume_lean": "bearish",
+      "tech_sector_lean": "bullish",
+      "coinbase_premium_lean": "bullish",
+      "etf_flow_lean": "bullish",
+      "liq_pressure_lean": null
+    }
+  },
+  "fetch_errors": [
+    "Finnhub 005930.KS quote \u2014 HTTP 403",
+    "Binance BTC liquidation clusters \u2014 HTTP 404"
+  ]
+}
