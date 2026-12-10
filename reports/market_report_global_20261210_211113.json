@@ -1,0 +1,441 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-12-10T21:10:07 UTC",
+    "report_type": "global",
+    "script_version": "2.0.0",
+    "schema_version": "3.0.0"
+  },
+  "market_structure": {
+    "total_market_cap_usd": 1750240273648.13,
+    "total_market_cap_change_24h_pct": -6.5854,
+    "total_volume_24h_usd": 71743314115.84,
+    "btc_dominance_pct": 54.2363,
+    "eth_dominance_pct": 10.1956,
+    "total2_usd": 800974848115.92,
+    "total3_usd": 622526872682.77,
+    "active_cryptocurrencies": 20952,
+    "altcoin_season_index": 65,
+    "altcoin_season_label": "neutral",
+    "altcoin_season_lean": "neutral",
+    "altcoin_season_data_note": "Computed from 7d returns (CoinGecko free tier does not support 90d window)",
+    "top_gainers": [
+      {
+        "symbol": "RAIN",
+        "name": "Rain",
+        "price_change_24h_pct": 28.5576,
+        "price_usd": 0.00208237,
+        "market_cap_usd": 1487503081
+      },
+      {
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price_change_24h_pct": 18.4805,
+        "price_usd": 2.5,
+        "market_cap_usd": 1792767418
+      },
+      {
+        "symbol": "HASH",
+        "name": "Provenance Blockchain",
+        "price_change_24h_pct": 17.9959,
+        "price_usd": 0.00650216,
+        "market_cap_usd": 397858698
+      },
+      {
+        "symbol": "RITUAL",
+        "name": "Ritual",
+        "price_change_24h_pct": 17.284,
+        "price_usd": 0.04735821,
+        "market_cap_usd": 85254838
+      },
+      {
+        "symbol": "KITE",
+        "name": "Kite",
+        "price_change_24h_pct": 11.2075,
+        "price_usd": 0.119743,
+        "market_cap_usd": 286108324
+      }
+    ],
+    "top_losers": [
+      {
+        "symbol": "O",
+        "name": "o1.exchange",
+        "price_change_24h_pct": -19.1348,
+        "price_usd": 0.657613,
+        "market_cap_usd": 105242022
+      },
+      {
+        "symbol": "FF",
+        "name": "Falcon Finance",
+        "price_change_24h_pct": -14.0391,
+        "price_usd": 0.04447102,
+        "market_cap_usd": 166681176
+      },
+      {
+        "symbol": "AKT",
+        "name": "Akash Network",
+        "price_change_24h_pct": -7.4201,
+        "price_usd": 0.37631,
+        "market_cap_usd": 113001541
+      },
+      {
+        "symbol": "KAG",
+        "name": "Kinesis Silver",
+        "price_change_24h_pct": -7.3639,
+        "price_usd": 43.86,
+        "market_cap_usd": 159782170
+      },
+      {
+        "symbol": "TRAC",
+        "name": "OriginTrail",
+        "price_change_24h_pct": -7.308,
+        "price_usd": 0.196264,
+        "market_cap_usd": 87775753
+      }
+    ]
+  },
+  "btc": {
+    "price_usd": 47348,
+    "price_change_24h_pct": -5.7186,
+    "price_change_7d_pct": -7.8825,
+    "market_cap_usd": 952254048169,
+    "volume_24h_usd": 33142145999,
+    "direction": "bearish",
+    "oi_usd": 5295764331.42,
+    "funding_rate_latest": -1.01e-06,
+    "funding_rate_7d_avg": 9.542857142857142e-06,
+    "funding_lean": "neutral",
+    "long_short_ratio": 2.0432,
+    "long_account_pct": 67.14,
+    "short_account_pct": 32.86,
+    "btc_ls_lean": "bearish"
+  },
+  "eth": {
+    "price_usd": 1464.42,
+    "price_change_24h_pct": -2.9723,
+    "price_change_7d_pct": -6.7846,
+    "market_cap_usd": 179082168700,
+    "volume_24h_usd": 9804405096,
+    "eth_btc_ratio": 0.030929,
+    "eth_btc_lean": "neutral"
+  },
+  "defi": {
+    "total_defi_tvl_usd": 59418550531.22,
+    "stablecoin_market_cap_usd": 282514531443.43,
+    "stablecoin_dominance_pct": 16.1415
+  },
+  "macro_news": {
+    "source": "finnhub",
+    "article_count_24h": 35,
+    "headlines": [
+      {
+        "headline": "Skydance strikes exclusive partnership with James Cameron\u2019s Lightstorm",
+        "summary": "Under the agreement, Cameron will write and produce film and television and will direct what Skydance called two \"event-scale theatrical tentpoles.\"",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html",
+        "published_at": "2026-12-10T20:48:22Z"
+      },
+      {
+        "headline": "Israel's Eisenkot ousts Netanyahu, takes power with fragile new government - Reuters",
+        "summary": "Israel's Eisenkot ousts Netanyahu, takes power with fragile new government\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU9jSkxVakxGTjZZSmllRTRHSEpYcFNtZU1VTlc4d3VJSEVObURDenA1OV9lRUdwVm1EakYzRDFTZTRERUEtamdsNXV5LUY4dU9NWGVkLVhHOHpfZmtXRGJ3OUtzbUFCVlVGZ3p3dFB0dlZGem1jb0k4VlF4czJ3OENkQXhqLXdVLWhmTzFQc2FlcFVnY2k5d2ZqRFdjQlpCSkRzQ2VweWNRWFVyRTBmYUh0R0R4Y2JV?oc=5",
+        "published_at": "2026-12-10T20:32:58Z"
+      },
+      {
+        "headline": "The stock at the center of the AI collapse is cracking. Options traders are pouncing",
+        "summary": "CoreWeave and other neocloud stocks are falling. Options traders are piling in",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/10/the-stock-at-the-center-of-the-ai-collapse-is-cracking-options-traders-are-pouncing.html",
+        "published_at": "2026-12-10T19:47:19Z"
+      },
+      {
+        "headline": "We're making two buys into Thursday's ugly tape \u2014 an AI name and a self-help story",
+        "summary": "We're putting our sizable cash position to work.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/10/were-making-two-buys-into-thursdays-ugly-tape-an-ai-name-and-a-self-help-story.html",
+        "published_at": "2026-12-10T19:18:03Z"
+      },
+      {
+        "headline": "As government shutdown clock ticks, Senate lawmakers shift focus to narrow spending bill - Reuters",
+        "summary": "As government shutdown clock ticks, Senate lawmakers shift focus to narrow spending bill\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlhsZDNoaXdfVVdNdWpRenp3N19jVXhnZGRoMEVyRkFzdkxYd3psYzhTOWdEZkhGdnFQMXdzaWNfSS0xcFRYekdiZC1Wek5qTDNPSlVONVUxYjhma1c2QXdvNVBuSk00eUo5QTlNakstbURQZ292V011Tm1zaGtYOEZfSEpxTEg4S2c3eWVKMzI4WnNIZTgtZXkyVVNNOEJTZjRDeHRZZ29kdFZUc0t0WW0zUHB5Zw?oc=5",
+        "published_at": "2026-12-10T19:02:41Z"
+      },
+      {
+        "headline": "Nvidia stock sinks below where it stood before Huang\u2019s surprise comeback",
+        "summary": "Jensen Huang's sudden rehiring at Nvidia last month sent the stock soaring. Less than three weeks later, that rally has been erased.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html",
+        "published_at": "2026-12-10T18:56:07Z"
+      },
+      {
+        "headline": "Trump says US will extend trade truce with China - Reuters",
+        "summary": "Trump says US will extend trade truce with China\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
+        "published_at": "2026-12-10T18:48:06Z"
+      },
+      {
+        "headline": "My biggest investing mistake of 2026 \u2014 and what I learned from it",
+        "summary": "You must mitigate mistakes to control risk, and controlling risk can be the most important part of trading and investing.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/10/cramer-my-biggest-investing-mistake-of-2026-and-what-i-learned-from-it.html",
+        "published_at": "2026-12-10T18:07:20Z"
+      },
+      {
+        "headline": "US terminating deportation protections for Lebanese nationals - Reuters",
+        "summary": "US terminating deportation protections for Lebanese nationals\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSnJXU19XMGdFQkVNT2dDdldsS1A5U0VPWG1XR24wMEViVGVMWlVVdXJDaGRFYUpfYUl6S1lLSzZwYmxpNkZNVklMX0lSZDFwdld5cjA3ZXFrdnlaRURsV2dVZEc1YV9GaVZaeXBUZmw1MmdPY0I4VEEzS0FyNHZkQ3JSVWN0bk9pNC1PeWNLcnZXcWtIVmI4c05nY1FoLS0tSHlnYmw2TjVlT3M5c183RA?oc=5",
+        "published_at": "2026-12-10T16:40:01Z"
+      },
+      {
+        "headline": "Top fertilizer makers face antitrust allegations from Missouri - Reuters",
+        "summary": "Top fertilizer makers face antitrust allegations from Missouri\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbmdReEt0MjBfcy0zbk5xQ0lpLTZiR18wN2F3dzJTUkltZWMyS29uNGFKUEdjNkRwTVp4SmNVb01McVRacDhTTzJCZXd0WmZPLVQwZkpEcDBMaHVLcndiWk5TSVdlaGl4d19MeW9RajhwWFVmZEJzNXlybGtYY1YyakFwUlZvLUoxdkl6UXpZc0t0cVdQa0Fod0NPcDFoQjdiRXFrQ3ZzTFFOUXpZUnkw?oc=5",
+        "published_at": "2026-12-10T16:36:06Z"
+      }
+    ]
+  },
+  "macro": {
+    "dxy": 104.5957,
+    "dxy_lean": "neutral",
+    "dxy_source": "computed_ice_formula",
+    "dxy_calculation_note": "Computed from Alpha Vantage FX_DAILY closes (EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF) using ICE's published DXY formula. Null if any of the six FX pairs failed to fetch.",
+    "broad_dollar_index": 124.5892,
+    "broad_dollar_index_lean": "neutral",
+    "broad_dollar_index_note": "FRED DTWEXBGS (Nominal Broad U.S. Dollar Index, base Jan 2006=100) \u2014 a different, broader basket than ICE DXY. Not comparable in scale to dxy above.",
+    "spy_close": 724.75,
+    "spy_change_pct": 0.0538,
+    "spy_lean": "neutral",
+    "vix_close": 20.73,
+    "vix_lean": "neutral",
+    "coinbase_btc_price_usd": 47414.7,
+    "coinbase_premium_pct": 0.140872,
+    "coinbase_premium_lean": "bullish"
+  },
+  "tech_equities": {
+    "fetched_at": "2026-12-10T21:10:07 UTC",
+    "stocks": {
+      "NVDA": {
+        "close": 125.57,
+        "change_pct": -5.4585,
+        "prev_close": 132.82
+      },
+      "AMD": {
+        "close": 407.45,
+        "change_pct": -6.943,
+        "prev_close": 437.85
+      },
+      "TSM": {
+        "close": 324.26,
+        "change_pct": -5.0288,
+        "prev_close": 341.43
+      },
+      "SMCI": {
+        "close": 22.37,
+        "change_pct": -6.284,
+        "prev_close": 23.87
+      },
+      "005930.KS": {
+        "close": null,
+        "change_pct": null,
+        "prev_close": null
+      },
+      "QQQ": {
+        "close": 632.6,
+        "change_pct": -3.2263,
+        "prev_close": 653.69
+      },
+      "SOXX": {
+        "close": 128.795,
+        "change_pct": -4.9834,
+        "prev_close": 135.55
+      }
+    },
+    "tech_sector_lean": "bearish"
+  },
+  "etf_flows": {
+    "source": "sosovalue",
+    "data_date": "2026-12-09",
+    "total_net_inflow_usd": 177114317.85,
+    "total_net_assets_usd": 58719278259.53,
+    "total_value_traded_usd": 4783077497.2,
+    "cum_net_inflow_usd": 50210233716.0,
+    "flow_lean": "bullish",
+    "fetch_note": null
+  },
+  "liquidation_map": {
+    "source": "binance_futures",
+    "window_hours": 24,
+    "band_pct": 5.0,
+    "btc_reference_price": 47348,
+    "liq_clusters_above_usd": null,
+    "liq_clusters_below_usd": null,
+    "liq_pressure_lean": null,
+    "liq_count_above": 0,
+    "liq_count_below": 0,
+    "fetch_note": null
+  },
+  "sentiment": {
+    "fear_greed_value": 4,
+    "fear_greed_label": "Extreme fear",
+    "fear_greed_lean": "bullish"
+  },
+  "news": {
+    "source": "rss",
+    "article_count_24h": 58,
+    "positive_count": 10,
+    "negative_count": 8,
+    "neutral_count": 40,
+    "sentiment_ratio": 0.1724,
+    "news_volume_lean": "bearish",
+    "news_spike": true,
+    "top_headlines": [
+      {
+        "title": "Ethereum considers consensus overhaul in race against quantum threats",
+        "url": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-10T20:52:35+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Nestl\u00e9 confirms data breach as hackers demand $80 million in bitcoin, monero",
+        "url": "https://www.theblock.co/news/business/2026-12-10-nestle-confirms-data-breach-hackers-demand-80-million-bitcoin-monero-454288",
+        "published_at": "2026-12-10T20:40:56+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
+        "url": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
+        "published_at": "2026-12-10T19:46:03+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Anthropic Finds AI Models Can Learn Bad Behavior Before Safety Training Even Begins",
+        "url": "https://decrypt.co/384973/anthropic-ai-models-learn-bad-behavior-before-safety-training",
+        "published_at": "2026-12-10T19:16:03+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Stablecoin Rewards Face a New Test at the FDIC",
+        "url": "https://bitcoinist.com/fdic-stablecoin-rewards/",
+        "published_at": "2026-12-10T19:07:22+00:00",
+        "source": "Bitcoinist.com",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
+        "url": "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-10T19:01:26+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Bitcoin long liquidations near $10 billion in Q4, second-highest on record",
+        "url": "https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274",
+        "published_at": "2026-12-10T18:57:02+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says",
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252",
+        "published_at": "2026-12-10T18:41:19+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
+        "url": "https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat",
+        "published_at": "2026-12-10T18:36:04+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Bitcoin Supply in Loss Hits 11 Year High, With 12 Million BTC Underwater",
+        "url": "https://bitcoinist.com/bitcoin-supply-in-loss-61-percent/",
+        "published_at": "2026-12-10T18:20:27+00:00",
+        "source": "Bitcoinist.com",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      }
+    ]
+  },
+  "signal_summary": {
+    "signals_evaluated": 17,
+    "signals_available": 16,
+    "signals_null": 1,
+    "bullish_count": 3,
+    "bearish_count": 5,
+    "neutral_count": 8,
+    "overall_lean": "neutral",
+    "signals": {
+      "market_cap_direction_lean": "bearish",
+      "btc_dominance_lean": "neutral",
+      "altcoin_season_lean": "neutral",
+      "btc_direction_lean": "bearish",
+      "btc_funding_lean": "neutral",
+      "btc_ls_lean": "bearish",
+      "eth_btc_lean": "neutral",
+      "dxy_lean": "neutral",
+      "broad_dollar_index_lean": "neutral",
+      "spy_lean": "neutral",
+      "vix_lean": "neutral",
+      "fear_greed_lean": "bullish",
+      "news_volume_lean": "bearish",
+      "tech_sector_lean": "bearish",
+      "coinbase_premium_lean": "bullish",
+      "etf_flow_lean": "bullish",
+      "liq_pressure_lean": null
+    }
+  },
+  "fetch_errors": [
+    "Finnhub 005930.KS quote \u2014 HTTP 403",
+    "Binance BTC liquidation clusters \u2014 HTTP 404"
+  ]
+}
