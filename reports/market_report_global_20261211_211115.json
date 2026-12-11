@@ -1,0 +1,441 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-12-11T21:10:10 UTC",
+    "report_type": "global",
+    "script_version": "2.0.0",
+    "schema_version": "3.0.0"
+  },
+  "market_structure": {
+    "total_market_cap_usd": 1724824120249.24,
+    "total_market_cap_change_24h_pct": -4.224,
+    "total_volume_24h_usd": 64716506113.23,
+    "btc_dominance_pct": 54.0072,
+    "eth_dominance_pct": 10.142,
+    "total2_usd": 793294744148.4,
+    "total3_usd": 618362372270.7,
+    "active_cryptocurrencies": 20920,
+    "altcoin_season_index": 59,
+    "altcoin_season_label": "neutral",
+    "altcoin_season_lean": "neutral",
+    "altcoin_season_data_note": "Computed from 7d returns (CoinGecko free tier does not support 90d window)",
+    "top_gainers": [
+      {
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price_change_24h_pct": 83.0304,
+        "price_usd": 4.57,
+        "market_cap_usd": 3280885211
+      },
+      {
+        "symbol": "CAP",
+        "name": "Cap",
+        "price_change_24h_pct": 29.4243,
+        "price_usd": 0.130447,
+        "market_cap_usd": 203497847
+      },
+      {
+        "symbol": "PROS",
+        "name": "Pharos",
+        "price_change_24h_pct": 20.0984,
+        "price_usd": 0.740956,
+        "market_cap_usd": 100473659
+      },
+      {
+        "symbol": "COMP",
+        "name": "Compound",
+        "price_change_24h_pct": 9.3901,
+        "price_usd": 11.8,
+        "market_cap_usd": 117993411
+      },
+      {
+        "symbol": "QRL",
+        "name": "Quantum Resistant Ledger",
+        "price_change_24h_pct": 8.315,
+        "price_usd": 1.74,
+        "market_cap_usd": 136279966
+      }
+    ],
+    "top_losers": [
+      {
+        "symbol": "KITE",
+        "name": "Kite",
+        "price_change_24h_pct": -22.8698,
+        "price_usd": 0.092489,
+        "market_cap_usd": 221159467
+      },
+      {
+        "symbol": "RAIN",
+        "name": "Rain",
+        "price_change_24h_pct": -12.5286,
+        "price_usd": 0.0018203,
+        "market_cap_usd": 1300448151
+      },
+      {
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "price_change_24h_pct": -10.0814,
+        "price_usd": 21.8,
+        "market_cap_usd": 1077877033
+      },
+      {
+        "symbol": "STABLE",
+        "name": "\u200b\u200bStable",
+        "price_change_24h_pct": -9.3347,
+        "price_usd": 0.01470341,
+        "market_cap_usd": 264645151
+      },
+      {
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price_change_24h_pct": -9.0679,
+        "price_usd": 0.03992368,
+        "market_cap_usd": 315630533
+      }
+    ]
+  },
+  "btc": {
+    "price_usd": 46662,
+    "price_change_24h_pct": -1.5401,
+    "price_change_7d_pct": -4.5169,
+    "market_cap_usd": 939021341723,
+    "volume_24h_usd": 28542031555,
+    "direction": "bearish",
+    "oi_usd": 5060383404.38,
+    "funding_rate_latest": 3.01e-06,
+    "funding_rate_7d_avg": 6.546190476190476e-06,
+    "funding_lean": "neutral",
+    "long_short_ratio": 2.2552,
+    "long_account_pct": 69.28,
+    "short_account_pct": 30.72,
+    "btc_ls_lean": "bearish"
+  },
+  "eth": {
+    "price_usd": 1440.41,
+    "price_change_24h_pct": -1.5897,
+    "price_change_7d_pct": -7.0766,
+    "market_cap_usd": 176153152461,
+    "volume_24h_usd": 8394609554,
+    "eth_btc_ratio": 0.030869,
+    "eth_btc_lean": "bearish"
+  },
+  "defi": {
+    "total_defi_tvl_usd": 58839022900.36,
+    "stablecoin_market_cap_usd": 282168577401.29,
+    "stablecoin_dominance_pct": 16.3593
+  },
+  "macro_news": {
+    "source": "finnhub",
+    "article_count_24h": 53,
+    "headlines": [
+      {
+        "headline": "Iran announces second shutdown on Saturday to face gas shortages, flu spread - Reuters",
+        "summary": "Iran announces second shutdown on Saturday to face gas shortages, flu spread\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR3Y2eDhuNzlja2ItRnFuZ2thS0k4cnJXMmZhX3h6YThjVUdQN1QyN3BTaUR0ZkR4el92MldBeHhYRFRTaGpOMWtiZDZuQlJyWDFfemYyR3c4SnhUd2dwdGt4MDVCMGxtMWVnUUdXTU1MYktKMnYxVnhFYk1Jc21WYWpxdU9yYmc2WG1CLXp0OGlnWGdYN2xjcXVTMTNEVEV0dTktNGljTUkwVWFaaGR6MVZlRnUyd29nYUVhTV9LTXA?oc=5",
+        "published_at": "2026-12-11T19:50:59Z"
+      },
+      {
+        "headline": "Meta soars in a tough week for the market. What's going right there",
+        "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/11/meta-soars-in-a-tough-week-for-the-market-whats-going-right-there.html",
+        "published_at": "2026-12-11T19:23:22Z"
+      },
+      {
+        "headline": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+        "summary": "A major military escalation in the Middle East would erase oil supply forecasts that have pushed crude prices lower.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
+        "published_at": "2026-12-11T18:52:51Z"
+      },
+      {
+        "headline": "US Senate poised to pass spending bill to avert government shutdown - Reuters",
+        "summary": "US Senate poised to pass spending bill to avert government shutdown\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5",
+        "published_at": "2026-12-11T17:41:43Z"
+      },
+      {
+        "headline": "Oil falls after US House vote to curb Iran war, Netanyahu ouster - Reuters",
+        "summary": "Oil falls after US House vote to curb Iran war, Netanyahu ouster\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
+        "published_at": "2026-12-11T17:28:47Z"
+      },
+      {
+        "headline": "Is it rude to skip your work holiday party? Etiquette experts say it\u2019s \u2018mandatory fun\u2019",
+        "summary": "The office holiday party might seem like a drag, but skipping it could have consequences, according to experts.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/make-it/2026/12/11/skip-company-holiday-party-etiquette.html",
+        "published_at": "2026-12-11T16:45:01Z"
+      },
+      {
+        "headline": "Jim Cramer unpacks why he feels market 'negativity is at a strangely high level'",
+        "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/11/jim-cramer-unpacks-why-he-feels-market-negativity-is-at-a-strangely-high-level.html",
+        "published_at": "2026-12-11T16:39:10Z"
+      },
+      {
+        "headline": "Israel's new leader offers Trump openings on Gaza and Iran diplomacy - Reuters",
+        "summary": "Israel's new leader offers Trump openings on Gaza and Iran diplomacy\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUtfUENJRExISEpGdzBLcjlVbUM5ZHN0bDhfMDNXX19GcW9pUEpqNEhUOXgyNHR1R054OS0xdzBmcFBRUU1tR2VSREJlazNIcDN2MFBTak9uREpyQ2JjY216TjBRZlZ6ZzVPRDFmdURPS01TN1BmMVU2eEFsOTZCT3FRVG0zN3hhemJCZWt2azJUUFlicWpjU0pmandoTGEzVVV6ZVVQOWxVUFljUFdtX0dIMTg?oc=5",
+        "published_at": "2026-12-11T16:27:27Z"
+      },
+      {
+        "headline": "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
+        "summary": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+        "published_at": "2026-12-11T16:23:44Z"
+      },
+      {
+        "headline": "US stocks bounce back as oil prices tumble - Reuters",
+        "summary": "US stocks bounce back as oil prices tumble\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5",
+        "published_at": "2026-12-11T16:23:03Z"
+      }
+    ]
+  },
+  "macro": {
+    "dxy": 105.6924,
+    "dxy_lean": "bearish",
+    "dxy_source": "computed_ice_formula",
+    "dxy_calculation_note": "Computed from Alpha Vantage FX_DAILY closes (EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF) using ICE's published DXY formula. Null if any of the six FX pairs failed to fetch.",
+    "broad_dollar_index": 124.5892,
+    "broad_dollar_index_lean": "neutral",
+    "broad_dollar_index_note": "FRED DTWEXBGS (Nominal Broad U.S. Dollar Index, base Jan 2006=100) \u2014 a different, broader basket than ICE DXY. Not comparable in scale to dxy above.",
+    "spy_close": 703.5,
+    "spy_change_pct": -2.932,
+    "spy_lean": "bearish",
+    "vix_close": 26.23,
+    "vix_lean": "bearish",
+    "coinbase_btc_price_usd": 46728.14,
+    "coinbase_premium_pct": 0.141743,
+    "coinbase_premium_lean": "bullish"
+  },
+  "tech_equities": {
+    "fetched_at": "2026-12-11T21:10:10 UTC",
+    "stocks": {
+      "NVDA": {
+        "close": 127.3899,
+        "change_pct": 1.4493,
+        "prev_close": 125.57
+      },
+      "AMD": {
+        "close": 420.28,
+        "change_pct": 3.1489,
+        "prev_close": 407.45
+      },
+      "TSM": {
+        "close": 330.97,
+        "change_pct": 2.0693,
+        "prev_close": 324.26
+      },
+      "SMCI": {
+        "close": 21.58,
+        "change_pct": -3.5315,
+        "prev_close": 22.37
+      },
+      "005930.KS": {
+        "close": null,
+        "change_pct": null,
+        "prev_close": null
+      },
+      "QQQ": {
+        "close": 640.57,
+        "change_pct": 1.2599,
+        "prev_close": 632.6
+      },
+      "SOXX": {
+        "close": 133.75,
+        "change_pct": 3.8916,
+        "prev_close": 128.74
+      }
+    },
+    "tech_sector_lean": "bullish"
+  },
+  "etf_flows": {
+    "source": "sosovalue",
+    "data_date": "2026-12-10",
+    "total_net_inflow_usd": -41051553.13,
+    "total_net_assets_usd": 55758472345.15,
+    "total_value_traded_usd": 2405874715.9,
+    "cum_net_inflow_usd": 50169182162.86,
+    "flow_lean": "bearish",
+    "fetch_note": null
+  },
+  "liquidation_map": {
+    "source": "binance_futures",
+    "window_hours": 24,
+    "band_pct": 5.0,
+    "btc_reference_price": 46662,
+    "liq_clusters_above_usd": null,
+    "liq_clusters_below_usd": null,
+    "liq_pressure_lean": null,
+    "liq_count_above": 0,
+    "liq_count_below": 0,
+    "fetch_note": null
+  },
+  "sentiment": {
+    "fear_greed_value": 4,
+    "fear_greed_label": "Extreme fear",
+    "fear_greed_lean": "bullish"
+  },
+  "news": {
+    "source": "rss",
+    "article_count_24h": 43,
+    "positive_count": 7,
+    "negative_count": 10,
+    "neutral_count": 26,
+    "sentiment_ratio": 0.1628,
+    "news_volume_lean": "bearish",
+    "news_spike": true,
+    "top_headlines": [
+      {
+        "title": "Fed\u2019s Waller says \u2018DeFi crypto bros\u2019 can\u2019t escape the need for trust",
+        "url": "https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916",
+        "published_at": "2026-12-11T20:16:59+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Ledger finds 7 more apps affected by private key vulnerability",
+        "url": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-11T19:59:39+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Bitcoin would recover \u2018pretty fast\u2019 if hackers stole and dumped Satoshi\u2019s coins, BitGo CEO says",
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761",
+        "published_at": "2026-12-11T18:39:21+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
+        "url": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
+        "published_at": "2026-12-11T17:51:22+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
+        "url": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-11T17:43:44+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
+        "url": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-11T17:05:44+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows",
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
+        "published_at": "2026-12-11T17:00:11+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "TD Cowen cuts year-end 2027 bitcoin forecast to $104,000, lowers crypto treasury stock targets after quantum selloff",
+        "url": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733",
+        "published_at": "2026-12-11T15:39:24+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
+        "url": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
+        "published_at": "2026-12-11T15:03:37+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "'I Don't Think He Should Be CEO': Lawmakers Rebuke Jensen Huang After Classified Hearing",
+        "url": "https://decrypt.co/385006/i-dont-think-he-should-be-ceo-lawmakers-rebuke-jensen-huang-after-classified-hearing",
+        "published_at": "2026-12-11T14:02:30+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      }
+    ]
+  },
+  "signal_summary": {
+    "signals_evaluated": 17,
+    "signals_available": 16,
+    "signals_null": 1,
+    "bullish_count": 3,
+    "bearish_count": 9,
+    "neutral_count": 4,
+    "overall_lean": "slight_bearish",
+    "signals": {
+      "market_cap_direction_lean": "bearish",
+      "btc_dominance_lean": "neutral",
+      "altcoin_season_lean": "neutral",
+      "btc_direction_lean": "bearish",
+      "btc_funding_lean": "neutral",
+      "btc_ls_lean": "bearish",
+      "eth_btc_lean": "bearish",
+      "dxy_lean": "bearish",
+      "broad_dollar_index_lean": "neutral",
+      "spy_lean": "bearish",
+      "vix_lean": "bearish",
+      "fear_greed_lean": "bullish",
+      "news_volume_lean": "bearish",
+      "tech_sector_lean": "bullish",
+      "coinbase_premium_lean": "bullish",
+      "etf_flow_lean": "bearish",
+      "liq_pressure_lean": null
+    }
+  },
+  "fetch_errors": [
+    "Finnhub 005930.KS quote \u2014 HTTP 403",
+    "Binance BTC liquidation clusters \u2014 HTTP 404"
+  ]
+}
