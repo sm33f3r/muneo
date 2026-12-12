@@ -1,0 +1,441 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-12-12T21:10:09 UTC",
+    "report_type": "global",
+    "script_version": "2.0.0",
+    "schema_version": "3.0.0"
+  },
+  "market_structure": {
+    "total_market_cap_usd": 1766293255672.45,
+    "total_market_cap_change_24h_pct": -0.7871,
+    "total_volume_24h_usd": 40117316328.93,
+    "btc_dominance_pct": 54.43,
+    "eth_dominance_pct": 10.1207,
+    "total2_usd": 804899626293.42,
+    "total3_usd": 626138025748.96,
+    "active_cryptocurrencies": 20884,
+    "altcoin_season_index": 19,
+    "altcoin_season_label": "bitcoin_season",
+    "altcoin_season_lean": "bearish",
+    "altcoin_season_data_note": "Computed from 7d returns (CoinGecko free tier does not support 90d window)",
+    "top_gainers": [
+      {
+        "symbol": "PONS",
+        "name": "Pons",
+        "price_change_24h_pct": 24.5498,
+        "price_usd": 0.146501,
+        "market_cap_usd": 97644220
+      },
+      {
+        "symbol": "RITUAL",
+        "name": "Ritual",
+        "price_change_24h_pct": 13.4124,
+        "price_usd": 0.057162,
+        "market_cap_usd": 102891135
+      },
+      {
+        "symbol": "QNT",
+        "name": "Quant",
+        "price_change_24h_pct": 11.2718,
+        "price_usd": 127.67,
+        "market_cap_usd": 1858458194
+      },
+      {
+        "symbol": "FLR",
+        "name": "Flare",
+        "price_change_24h_pct": 9.3611,
+        "price_usd": 0.00436823,
+        "market_cap_usd": 384689369
+      },
+      {
+        "symbol": "MON",
+        "name": "Monad",
+        "price_change_24h_pct": 9.3606,
+        "price_usd": 0.00714467,
+        "market_cap_usd": 185281724
+      }
+    ],
+    "top_losers": [
+      {
+        "symbol": "KITE",
+        "name": "Kite",
+        "price_change_24h_pct": -19.2131,
+        "price_usd": 0.074613,
+        "market_cap_usd": 178414227
+      },
+      {
+        "symbol": "UB",
+        "name": "Unibase",
+        "price_change_24h_pct": -13.1516,
+        "price_usd": 0.075031,
+        "market_cap_usd": 187576393
+      },
+      {
+        "symbol": "STABLE",
+        "name": "\u200b\u200bStable",
+        "price_change_24h_pct": -8.3248,
+        "price_usd": 0.01349601,
+        "market_cap_usd": 242913289
+      },
+      {
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price_change_24h_pct": -7.3662,
+        "price_usd": 0.093754,
+        "market_cap_usd": 851949120
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price_change_24h_pct": -6.1157,
+        "price_usd": 4.32,
+        "market_cap_usd": 1186383603
+      }
+    ]
+  },
+  "btc": {
+    "price_usd": 47852,
+    "price_change_24h_pct": 2.4706,
+    "price_change_7d_pct": 10.7548,
+    "market_cap_usd": 962980570709,
+    "volume_24h_usd": 18244460959,
+    "direction": "bullish",
+    "oi_usd": 5099043897.72,
+    "funding_rate_latest": -1.782e-05,
+    "funding_rate_7d_avg": 4.045714285714286e-06,
+    "funding_lean": "neutral",
+    "long_short_ratio": 2.0553,
+    "long_account_pct": 67.27,
+    "short_account_pct": 32.73,
+    "btc_ls_lean": "bearish"
+  },
+  "eth": {
+    "price_usd": 1463.93,
+    "price_change_24h_pct": 1.5573,
+    "price_change_7d_pct": 11.5613,
+    "market_cap_usd": 179010154868,
+    "volume_24h_usd": 4932773647,
+    "eth_btc_ratio": 0.030593,
+    "eth_btc_lean": "neutral"
+  },
+  "defi": {
+    "total_defi_tvl_usd": 59531301246.12,
+    "stablecoin_market_cap_usd": 282655963665.5,
+    "stablecoin_dominance_pct": 16.0028
+  },
+  "macro_news": {
+    "source": "finnhub",
+    "article_count_24h": 31,
+    "headlines": [
+      {
+        "headline": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+        "summary": "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+        "published_at": "2026-12-12T20:28:14Z"
+      },
+      {
+        "headline": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says - Reuters",
+        "summary": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeXhENGNzdFZ6dDI0X0VRdk5fNTdFRS12Xzd3a3RUMmpLc2NBOThfWUpqWmVNRzBBa0g1cVBGa2JjcEdnM1BMa25HeW5IVE03UVRGRmMzN3NKZksxUW1UaFZkV2ZzUVVjTEtfZVV6QXVYZnRQcHBzNnRralIzb19zbE9TMDNTT21wY3dCVzgzN002M0E2TnRfUTRNQVBCMUN6ckh4bWxjOE9Mdk5hdG5ONVFn?oc=5",
+        "published_at": "2026-12-12T18:34:20Z"
+      },
+      {
+        "headline": "Iran's Khamenei rejects calls to act as top Shi'ite Muslim authority - Reuters",
+        "summary": "Iran's Khamenei rejects calls to act as top Shi'ite Muslim authority\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUlhzZzN0aHF2dmJJMDVtWElUQ1NnTXQzd3oxLXlNSVlKNEh2bVNQRGw1VFVOY1V3cGNseUpvM0VvYTFyYlZOZ1ZoT1EtLU1NV2xGVUxqUmVzSWo2SmZDVUI0RlNsa0ljMXZEMHA0RThNQ0tMWXhrQUFYN2h2am9aalFVM3Q0ZEd1aC1NVlJzX0MxN0FYdU9OanFERV9IVUxYSFc5U0tBNHpVYWZfdHdDekNtSVpSTjJwR2ZlMGp6ZzhpcFRRcXpubDNUSVU5WjA?oc=5",
+        "published_at": "2026-12-12T16:50:49Z"
+      },
+      {
+        "headline": "No final Saudi nuclear power deal until Riyadh recognizes Israel, US says - Reuters",
+        "summary": "No final Saudi nuclear power deal until Riyadh recognizes Israel, US says\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa2dMMmNTcTAwNXlSQUNVaU9Kdk9ZQl85d3NSWGF0dEdNSnUwSzV2eTh0c2RlcXVwcDR1ZEFFNjd5SU5ZQ3lTWnQ2VUVzczUzX3A2a1lvNzh6NTVuMGgtTVR2MVA5S0hyalhTUGNxeHNrYk91WlJwS2RmbEl1Y19zN0FFMUZkVzFPbHVVMVJzdkhCVzk3dG80TFREZ0QtZXVDc2FIVWxRc0dYc3d6MVpBWFlNVjRfYzVrWnRmSWtHZlgwUGJm?oc=5",
+        "published_at": "2026-12-12T16:44:31Z"
+      },
+      {
+        "headline": "Trump to host Xi for dinner at end of G20 summit - Reuters",
+        "summary": "Trump to host Xi for dinner at end of G20 summit\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeFdRSDFvQUs0Rjl6Vzd2TGxrLU5WNm1veXZlUUVEUldTdnBlMHR5OFA5N3JXWUpVZkJhdmV0SkpGMjlnMkJvMXhadndyWFVXNDRYSF9YSkNYaTdRLWRvWDdlUEdZMW1heEEzcXBBWUZfemdvTTFBV2Z3VjliOHdBTWNHVkpleEJYSEQtcg?oc=5",
+        "published_at": "2026-12-12T16:23:57Z"
+      },
+      {
+        "headline": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
+        "summary": "We trimmed a number of trim positions and selectively bought the dip in other names.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
+        "published_at": "2026-12-12T15:33:14Z"
+      },
+      {
+        "headline": "Egypt gains access to $2.3 billion after IMF completes final reviews - Reuters",
+        "summary": "Egypt gains access to $2.3 billion after IMF completes final reviews\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZUJSOWhubEFSdEw2d21uZWFsQm5VYjZUTnpFbThBZy1ZaVRpVm1zZXJFS21wWldwY1JaVXJ5Qm1SdkFjZXNJbmVBdWwyWmJXSE5KSmJ5RHJpNnV2WjJaOEhZUTFSdFRWQWp2aVpSZjFYWVp5cHluTXU3SmRGSlVDU0FybzVraUdmSkJ3UWJONVNHa19ldXZrU1J6clBGQXpHYmZRaDJIbS1qTnlZcEdEMWVB?oc=5",
+        "published_at": "2026-12-12T15:26:16Z"
+      },
+      {
+        "headline": "Gazan infant delivered by C-section after Israeli strike kills mother, medics say - Reuters",
+        "summary": "Gazan infant delivered by C-section after Israeli strike kills mother, medics say\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOLVU5MXNHdzhzajhENFlvWENDa1hYaHVDeXZBYzAxT0hnaTZOdlNNc1pmX0tCRDJzazRNeXhqZ0dJc1hpdVVzR3VqdUs3bFlLN1MxWWFtbUR4LUE1QnB0dVV3bF90LS1MVTJYSGdZMXBQSEo3ODlKeFNHRmZUaVZfV3lsSmk0ZXowMW5uNDhjbF9KSTNVaEhyWGpXZnNLZ0JYMzY1dEMwMndwamJHeFd6dlFtUE0xZUVKQTlVeDZNN0cwV1pTNWFfaG5JRnRSSTg?oc=5",
+        "published_at": "2026-12-12T15:01:34Z"
+      },
+      {
+        "headline": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza - Reuters",
+        "summary": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPejM5ZXEweEVCZTQtQXhlZ2o0ZmpjeUhSUlZWeGh6aGtjLVJKTldZeWdWZE9yTGE3T0lVOE54UC00WlkwbThzRFhyNENnb29kODFuT1NraXJUZzkyRGtxZGNTbHZlWmdhZ3djN1dmWkxKQ2pod0M0d0tuWUZoYVB1NndPck1nNlctQWpPcGtNU2hMLUZSNDE1NTE1Rmdnb0Mwb29lb0cxU1hwb2xjZWRwTXF0RkY0Y0J3LTVORw?oc=5",
+        "published_at": "2026-12-12T14:53:43Z"
+      },
+      {
+        "headline": "Gunman bearing a swastika kills 1 at Milwaukee mosque, is then shot dead - Reuters",
+        "summary": "Gunman bearing a swastika kills 1 at Milwaukee mosque, is then shot dead\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUzM2cDdDNi1meWFYbUV2ZzRtNEdTQndrLVIxbkVGY051a0NGNzI5ZmFsd1ZRSTB3YVF5dDhTSmFQeVo3d09uM01GalU0Zjh3cDY3bThQRFF1d0xzcnZCYlh2LVN1c2xyTnJsM2E3NHZGUHFrbnZRUEkwNHFKWVFqUndwVnNOLVVudlMzT1ZhdFl5NkR2YkRUanpYdnRkRnVJTEhBekVVdw?oc=5",
+        "published_at": "2026-12-12T14:31:38Z"
+      }
+    ]
+  },
+  "macro": {
+    "dxy": 105.4998,
+    "dxy_lean": "neutral",
+    "dxy_source": "computed_ice_formula",
+    "dxy_calculation_note": "Computed from Alpha Vantage FX_DAILY closes (EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF) using ICE's published DXY formula. Null if any of the six FX pairs failed to fetch.",
+    "broad_dollar_index": 124.5892,
+    "broad_dollar_index_lean": "neutral",
+    "broad_dollar_index_note": "FRED DTWEXBGS (Nominal Broad U.S. Dollar Index, base Jan 2006=100) \u2014 a different, broader basket than ICE DXY. Not comparable in scale to dxy above.",
+    "spy_close": 705.29,
+    "spy_change_pct": 0.2544,
+    "spy_lean": "neutral",
+    "vix_close": 26.23,
+    "vix_lean": "bearish",
+    "coinbase_btc_price_usd": 47823.97,
+    "coinbase_premium_pct": -0.058576,
+    "coinbase_premium_lean": "bearish"
+  },
+  "tech_equities": {
+    "fetched_at": "2026-12-12T21:10:09 UTC",
+    "stocks": {
+      "NVDA": {
+        "close": 127.53,
+        "change_pct": 1.5609,
+        "prev_close": 125.57
+      },
+      "AMD": {
+        "close": 420.28,
+        "change_pct": 3.1489,
+        "prev_close": 407.45
+      },
+      "TSM": {
+        "close": 330.97,
+        "change_pct": 2.0693,
+        "prev_close": 324.26
+      },
+      "SMCI": {
+        "close": 21.58,
+        "change_pct": -3.5315,
+        "prev_close": 22.37
+      },
+      "005930.KS": {
+        "close": null,
+        "change_pct": null,
+        "prev_close": null
+      },
+      "QQQ": {
+        "close": 640.57,
+        "change_pct": 1.2599,
+        "prev_close": 632.6
+      },
+      "SOXX": {
+        "close": 133.75,
+        "change_pct": 3.8916,
+        "prev_close": 128.74
+      }
+    },
+    "tech_sector_lean": "bullish"
+  },
+  "etf_flows": {
+    "source": "sosovalue",
+    "data_date": "2026-12-11",
+    "total_net_inflow_usd": -197185479.0,
+    "total_net_assets_usd": 54512034178.13,
+    "total_value_traded_usd": 1898915004.2,
+    "cum_net_inflow_usd": 49971996683.86,
+    "flow_lean": "bearish",
+    "fetch_note": null
+  },
+  "liquidation_map": {
+    "source": "binance_futures",
+    "window_hours": 24,
+    "band_pct": 5.0,
+    "btc_reference_price": 47852,
+    "liq_clusters_above_usd": null,
+    "liq_clusters_below_usd": null,
+    "liq_pressure_lean": null,
+    "liq_count_above": 0,
+    "liq_count_below": 0,
+    "fetch_note": null
+  },
+  "sentiment": {
+    "fear_greed_value": 5,
+    "fear_greed_label": "Extreme fear",
+    "fear_greed_lean": "bullish"
+  },
+  "news": {
+    "source": "rss",
+    "article_count_24h": 10,
+    "positive_count": 1,
+    "negative_count": 3,
+    "neutral_count": 6,
+    "sentiment_ratio": 0.1,
+    "news_volume_lean": "bearish",
+    "news_spike": false,
+    "top_headlines": [
+      {
+        "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
+        "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+        "published_at": "2026-12-12T19:01:02+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "\u2018gg no re\u2019: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
+        "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
+        "published_at": "2026-12-12T16:12:33+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
+        "url": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
+        "published_at": "2026-12-12T15:01:03+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Here\u2019s what happened in crypto today",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-12T13:19:00+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+        "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-12T12:02:00+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Scaramucci says Bitcoin\u2019s price may drop into the low-$30,000 range: Report",
+        "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-12T09:13:00+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "ECB considering adaptable digital euro protected by \u2018cryptoagility,\u2019 report says",
+        "url": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-12T06:44:00+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more",
+        "url": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
+        "published_at": "2026-12-12T05:40:00+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "US lawmaker moves to block CFTC\u2019s prediction market framework",
+        "url": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-11T21:52:25+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
+        "url": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-11T21:32:38+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      }
+    ]
+  },
+  "signal_summary": {
+    "signals_evaluated": 17,
+    "signals_available": 16,
+    "signals_null": 1,
+    "bullish_count": 3,
+    "bearish_count": 6,
+    "neutral_count": 7,
+    "overall_lean": "neutral",
+    "signals": {
+      "market_cap_direction_lean": "neutral",
+      "btc_dominance_lean": "neutral",
+      "altcoin_season_lean": "bearish",
+      "btc_direction_lean": "bullish",
+      "btc_funding_lean": "neutral",
+      "btc_ls_lean": "bearish",
+      "eth_btc_lean": "neutral",
+      "dxy_lean": "neutral",
+      "broad_dollar_index_lean": "neutral",
+      "spy_lean": "neutral",
+      "vix_lean": "bearish",
+      "fear_greed_lean": "bullish",
+      "news_volume_lean": "bearish",
+      "tech_sector_lean": "bullish",
+      "coinbase_premium_lean": "bearish",
+      "etf_flow_lean": "bearish",
+      "liq_pressure_lean": null
+    }
+  },
+  "fetch_errors": [
+    "Finnhub 005930.KS quote \u2014 HTTP 403",
+    "Binance BTC liquidation clusters \u2014 HTTP 404"
+  ]
+}
