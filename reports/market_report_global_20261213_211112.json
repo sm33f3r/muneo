@@ -1,0 +1,441 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-12-13T21:10:08 UTC",
+    "report_type": "global",
+    "script_version": "2.0.0",
+    "schema_version": "3.0.0"
+  },
+  "market_structure": {
+    "total_market_cap_usd": 1742047594805.72,
+    "total_market_cap_change_24h_pct": -3.9853,
+    "total_volume_24h_usd": 39620121703.8,
+    "btc_dominance_pct": 55.2348,
+    "eth_dominance_pct": 10.3515,
+    "total2_usd": 779830974271.51,
+    "total3_usd": 599502808524.91,
+    "active_cryptocurrencies": 20858,
+    "altcoin_season_index": 26,
+    "altcoin_season_label": "neutral",
+    "altcoin_season_lean": "neutral",
+    "altcoin_season_data_note": "Computed from 7d returns (CoinGecko free tier does not support 90d window)",
+    "top_gainers": [
+      {
+        "symbol": "ICNT",
+        "name": "Impossible Cloud Network Token",
+        "price_change_24h_pct": 38.4928,
+        "price_usd": 0.35027,
+        "market_cap_usd": 88605104
+      },
+      {
+        "symbol": "PI",
+        "name": "Pi Network",
+        "price_change_24h_pct": 16.6956,
+        "price_usd": 0.061239,
+        "market_cap_usd": 700776141
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price_change_24h_pct": 13.3784,
+        "price_usd": 4.91,
+        "market_cap_usd": 1349158910
+      },
+      {
+        "symbol": "XPL",
+        "name": "Plasma",
+        "price_change_24h_pct": 7.359,
+        "price_usd": 0.02669665,
+        "market_cap_usd": 133151859
+      },
+      {
+        "symbol": "ETC",
+        "name": "Ethereum Classic",
+        "price_change_24h_pct": 7.3399,
+        "price_usd": 4.99,
+        "market_cap_usd": 795546338
+      }
+    ],
+    "top_losers": [
+      {
+        "symbol": "O",
+        "name": "o1.exchange",
+        "price_change_24h_pct": -14.5617,
+        "price_usd": 0.580341,
+        "market_cap_usd": 92873805
+      },
+      {
+        "symbol": "PREDICT",
+        "name": "Predict.fun",
+        "price_change_24h_pct": -7.036,
+        "price_usd": 0.812653,
+        "market_cap_usd": 130092673
+      },
+      {
+        "symbol": "ZAMA",
+        "name": "Zama",
+        "price_change_24h_pct": -6.3498,
+        "price_usd": 0.03554641,
+        "market_cap_usd": 87354109
+      },
+      {
+        "symbol": "GRASS",
+        "name": "Grass",
+        "price_change_24h_pct": -5.8358,
+        "price_usd": 0.311751,
+        "market_cap_usd": 228800178
+      },
+      {
+        "symbol": "FF",
+        "name": "Falcon Finance",
+        "price_change_24h_pct": -5.6083,
+        "price_usd": 0.04053951,
+        "market_cap_usd": 151985341
+      }
+    ]
+  },
+  "btc": {
+    "price_usd": 47935,
+    "price_change_24h_pct": 0.1811,
+    "price_change_7d_pct": 2.8453,
+    "market_cap_usd": 964610995424,
+    "volume_24h_usd": 17572328236,
+    "direction": "neutral",
+    "oi_usd": 4991742862.1,
+    "funding_rate_latest": -5.6e-06,
+    "funding_rate_7d_avg": 1.5142857142857143e-06,
+    "funding_lean": "neutral",
+    "long_short_ratio": 2.1114,
+    "long_account_pct": 67.86,
+    "short_account_pct": 32.14,
+    "btc_ls_lean": "bearish"
+  },
+  "eth": {
+    "price_usd": 1478.67,
+    "price_change_24h_pct": 0.9861,
+    "price_change_7d_pct": 2.0171,
+    "market_cap_usd": 180841104575,
+    "volume_24h_usd": 6794277499,
+    "eth_btc_ratio": 0.030847,
+    "eth_btc_lean": "neutral"
+  },
+  "defi": {
+    "total_defi_tvl_usd": 59624046436.19,
+    "stablecoin_market_cap_usd": 282621003501.56,
+    "stablecoin_dominance_pct": 16.2235
+  },
+  "macro_news": {
+    "source": "finnhub",
+    "article_count_24h": 21,
+    "headlines": [
+      {
+        "headline": "Vance calls on all Fortune 100 CEOs to support Trump Accounts",
+        "summary": "At the G20 Business Roundtable, Vice \u2060President JD Vance\u00a0urged top executives to fund Trump Accounts for their employees\u2019 children.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/13/jd-vance-employer-trump-accounts.html",
+        "published_at": "2026-12-13T17:42:59Z"
+      },
+      {
+        "headline": "Warsh killed the Fed put. Here's how that changes our approach to stocks",
+        "summary": "There may be pain ahead, but there are too many reasons to stay the course.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/13/cramer-warsh-killed-the-fed-put-how-that-changes-our-approach-to-stocks.html",
+        "published_at": "2026-12-13T17:35:20Z"
+      },
+      {
+        "headline": "Iran says five tankers hit naval mines in Strait of Hormuz - Reuters",
+        "summary": "Iran says five tankers hit naval mines in Strait of Hormuz\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVVUTDR5ckRsMlczQTJzTlY4RGItVEo5Zm5CeUdfUVViN2hzU2xjbEgxbUN6U2RmbDlUMW5FS0ZrQ2VLZ1lWTFVDeTRhUlNteF9tQmdzZ1hKZTc4b1FNM1JtQTRlTkVUUkVxaDRpTWQwV2pFdTBES3YzbGFiSS1GZ2ZfV01pOWJOMHpMZnpDYkZ1M1U1ejZ1a0VRN2EyTWdKSVFINngzc0pNdw?oc=5",
+        "published_at": "2026-12-13T17:11:35Z"
+      },
+      {
+        "headline": "EU's von der Leyen congratulates Israel's Eisenkot, says Europe ready to reset ties - Reuters",
+        "summary": "EU's von der Leyen congratulates Israel's Eisenkot, says Europe ready to reset ties\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbGNmVHpHcGlVU3JINGFZN1BueXdjZDNFUmZERTZFMXhBWFFqeWhqUnBubGNGMUNxUGwyOTZEZTlSSmUwUVJiZ19ZOFg5ZkxCZ183U0xsZFd4ZGdPVWN0OGxyaUxIZ2R1V0FXbVpWY21jaHJMR3YzNDU0bE9VaFk5WGpWWnB2QUJxRUhzYTFvWmxnNzAtLWVsbzZfZFczQndzcU1NX2h0YVZIbG9wbGhfYmowR3pEakZWUEtSMW9CbW1JVVIyOGxWdm5ycw?oc=5",
+        "published_at": "2026-12-13T17:09:24Z"
+      },
+      {
+        "headline": "Israel's new foreign minister says relations with the Palestinians not a 'zero-sum game' - Reuters",
+        "summary": "Israel's new foreign minister says relations with the Palestinians not a 'zero-sum game'\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNWdBQjZRXzhvZW5hYjlzWHZ3NzZxd21nN0FZcFZ6VTI5RkliUFNSaWVHaFNxazNpTzY2ZmV6Y1h1M1poUE1UUG1JaWF2NHRZd1lZRVgwMklQNnc2TURKd0ctaHNJM1ZZWXRaT0lrUkRDV0Zja2FBS0ZQVEFnczlndkY1dlNKVVBYVm10YnBlVjZydy00RU1WNGRzYlFqZE5ReWF0TkF6MmktMkROVnlhSjk2SXFDdHFTYkVPRlA1OHZNWG8yQ25jRUlOREkzQQ?oc=5",
+        "published_at": "2026-12-13T16:56:30Z"
+      },
+      {
+        "headline": "Death toll from Serbian blasts rises to 13, government seeks cause - Reuters",
+        "summary": "Death toll from Serbian blasts rises to 13, government seeks cause\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX1dkY1Zra0c1WU9IZnRWbDhTMEs5SzhwT3Y2SGZYdEZrQWRaNkhRQ09ycVJ0OGx3aFdXZUp5YmlkWWhLaXF3Vkduam1MdDg1cEN6c0J0ZGRDVzRTSS14c2xpbmJHcll6UFhqOHNuWU01VzFSb2VDRVZmcmEweEs0cHhPbEt3U1BoRmhjSGkyVUZZbkY3a2NYaDM3eVJKZGR5eF84dVZUeXNNMUE0aTIzelctOA?oc=5",
+        "published_at": "2026-12-13T16:34:41Z"
+      },
+      {
+        "headline": "The No. 1 deathbed regret\u2014and what people often don't understand about success until the end, according to a hospice nurse",
+        "summary": "Julie McFadden has been a hospice nurse for a decade. She shares the most valuable lessons she has learned about success and living a good life.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/make-it/2026/12/13/deathbed-regrets-success-advice-from-a-hospice-nurse.html",
+        "published_at": "2026-12-13T16:05:01Z"
+      },
+      {
+        "headline": "4 big things we're watching in the stock market this week",
+        "summary": "The Street's already shaken confidence in the AI trade will face major tests.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/13/4-big-things-were-watching-in-the-stock-market-this-week.html",
+        "published_at": "2026-12-13T15:40:54Z"
+      },
+      {
+        "headline": "Netanyahu says 'We've only just begun' after protest ends in violence - Reuters",
+        "summary": "Netanyahu says 'We've only just begun' after protest ends in violence\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSjFWWVFXYlJ5R0E5U3ZuSHA3d01VUVdSQWtkR040cUxmMjg2MW5KUG9CdUZWNnB5bWUyTEFSa3U0YjBFOFMwUHRoS1pmbzNpbXQxQWNCMnRfN0txeEtLbzR5UWs0RDZtVkg5cFlGZUlCbVhGQ3FfNjNNcmlZYlN5SzNKNF91T0lsd29rQnlleUpBOUJISzVKS2dXUWRLdkNUQXJoVWpfamw2OGl0UGZsQ21nUTZTOEhl?oc=5",
+        "published_at": "2026-12-13T14:24:07Z"
+      },
+      {
+        "headline": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
+        "summary": "Heavy days of stock selling and high market volatility have led some investing experts to take a closer look at mass hedge fund moves as a swing factor.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html",
+        "published_at": "2026-12-13T13:37:55Z"
+      }
+    ]
+  },
+  "macro": {
+    "dxy": 105.4998,
+    "dxy_lean": "neutral",
+    "dxy_source": "computed_ice_formula",
+    "dxy_calculation_note": "Computed from Alpha Vantage FX_DAILY closes (EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF) using ICE's published DXY formula. Null if any of the six FX pairs failed to fetch.",
+    "broad_dollar_index": 124.5892,
+    "broad_dollar_index_lean": "neutral",
+    "broad_dollar_index_note": "FRED DTWEXBGS (Nominal Broad U.S. Dollar Index, base Jan 2006=100) \u2014 a different, broader basket than ICE DXY. Not comparable in scale to dxy above.",
+    "spy_close": 705.29,
+    "spy_change_pct": 0.2544,
+    "spy_lean": "neutral",
+    "vix_close": 26.23,
+    "vix_lean": "bearish",
+    "coinbase_btc_price_usd": 47981.84,
+    "coinbase_premium_pct": 0.097716,
+    "coinbase_premium_lean": "bullish"
+  },
+  "tech_equities": {
+    "fetched_at": "2026-12-13T21:10:08 UTC",
+    "stocks": {
+      "NVDA": {
+        "close": 127.53,
+        "change_pct": 1.5609,
+        "prev_close": 125.57
+      },
+      "AMD": {
+        "close": 420.28,
+        "change_pct": 3.1489,
+        "prev_close": 407.45
+      },
+      "TSM": {
+        "close": 330.97,
+        "change_pct": 2.0693,
+        "prev_close": 324.26
+      },
+      "SMCI": {
+        "close": 21.58,
+        "change_pct": -3.5315,
+        "prev_close": 22.37
+      },
+      "005930.KS": {
+        "close": null,
+        "change_pct": null,
+        "prev_close": null
+      },
+      "QQQ": {
+        "close": 640.57,
+        "change_pct": 1.2599,
+        "prev_close": 632.6
+      },
+      "SOXX": {
+        "close": 133.75,
+        "change_pct": 3.8916,
+        "prev_close": 128.74
+      }
+    },
+    "tech_sector_lean": "bullish"
+  },
+  "etf_flows": {
+    "source": "sosovalue",
+    "data_date": "2026-12-11",
+    "total_net_inflow_usd": -197185479.0,
+    "total_net_assets_usd": 54512034178.13,
+    "total_value_traded_usd": 1898915004.2,
+    "cum_net_inflow_usd": 49971996683.86,
+    "flow_lean": "bearish",
+    "fetch_note": null
+  },
+  "liquidation_map": {
+    "source": "binance_futures",
+    "window_hours": 24,
+    "band_pct": 5.0,
+    "btc_reference_price": 47935,
+    "liq_clusters_above_usd": null,
+    "liq_clusters_below_usd": null,
+    "liq_pressure_lean": null,
+    "liq_count_above": 0,
+    "liq_count_below": 0,
+    "fetch_note": null
+  },
+  "sentiment": {
+    "fear_greed_value": 6,
+    "fear_greed_label": "Extreme fear",
+    "fear_greed_lean": "bullish"
+  },
+  "news": {
+    "source": "rss",
+    "article_count_24h": 15,
+    "positive_count": 1,
+    "negative_count": 3,
+    "neutral_count": 11,
+    "sentiment_ratio": 0.0667,
+    "news_volume_lean": "bearish",
+    "news_spike": false,
+    "top_headlines": [
+      {
+        "title": "Saylor hints at another bitcoin buy as Strategy\u2019s STRC buybacks top $2 billion this quarter",
+        "url": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068",
+        "published_at": "2026-12-13T19:49:19+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Bitcoin Options Expiry: $12.4 Billion on Christmas. Can BTC Hit $64K?",
+        "url": "https://bitcoinist.com/bitcoin-options-expiry-christmas/",
+        "published_at": "2026-12-13T18:55:12+00:00",
+        "source": "Bitcoinist.com",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Sanctioned Russian firm A7 swapped Moscow cash for Tether\u2019s USDT in $10 billion scheme: FT",
+        "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
+        "published_at": "2026-12-13T17:01:42+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+        "url": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
+        "published_at": "2026-12-13T15:01:03+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Here\u2019s what happened in crypto today",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-13T14:25:00+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
+        "url": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-13T12:15:00+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Crypto Security Experts Fight Back Against Anthropic\u2019s AI Restrictions",
+        "url": "https://bitcoinist.com/anthropic-cryptography-research-restrictions/",
+        "published_at": "2026-12-13T10:55:27+00:00",
+        "source": "Bitcoinist.com",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+        "url": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-13T10:11:00+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Arthur Hayes\u2019 $2.6 Million Crypto Move: Why HYPE, ENA and UNI?",
+        "url": "https://bitcoinist.com/arthur-hayes-hype-ena-uni/",
+        "published_at": "2026-12-13T07:55:30+00:00",
+        "source": "Bitcoinist.com",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+        "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-13T07:07:00+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      }
+    ]
+  },
+  "signal_summary": {
+    "signals_evaluated": 17,
+    "signals_available": 16,
+    "signals_null": 1,
+    "bullish_count": 3,
+    "bearish_count": 5,
+    "neutral_count": 8,
+    "overall_lean": "neutral",
+    "signals": {
+      "market_cap_direction_lean": "bearish",
+      "btc_dominance_lean": "neutral",
+      "altcoin_season_lean": "neutral",
+      "btc_direction_lean": "neutral",
+      "btc_funding_lean": "neutral",
+      "btc_ls_lean": "bearish",
+      "eth_btc_lean": "neutral",
+      "dxy_lean": "neutral",
+      "broad_dollar_index_lean": "neutral",
+      "spy_lean": "neutral",
+      "vix_lean": "bearish",
+      "fear_greed_lean": "bullish",
+      "news_volume_lean": "bearish",
+      "tech_sector_lean": "bullish",
+      "coinbase_premium_lean": "bullish",
+      "etf_flow_lean": "bearish",
+      "liq_pressure_lean": null
+    }
+  },
+  "fetch_errors": [
+    "Finnhub 005930.KS quote \u2014 HTTP 403",
+    "Binance BTC liquidation clusters \u2014 HTTP 404"
+  ]
+}
