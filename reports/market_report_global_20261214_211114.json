@@ -1,0 +1,441 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-12-14T21:10:08 UTC",
+    "report_type": "global",
+    "script_version": "2.0.0",
+    "schema_version": "3.0.0"
+  },
+  "market_structure": {
+    "total_market_cap_usd": 1711582483117.82,
+    "total_market_cap_change_24h_pct": -4.0836,
+    "total_volume_24h_usd": 53715700897.14,
+    "btc_dominance_pct": 53.939,
+    "eth_dominance_pct": 10.0587,
+    "total2_usd": 788371218678.74,
+    "total3_usd": 616207900473.15,
+    "active_cryptocurrencies": 20828,
+    "altcoin_season_index": 56,
+    "altcoin_season_label": "neutral",
+    "altcoin_season_lean": "neutral",
+    "altcoin_season_data_note": "Computed from 7d returns (CoinGecko free tier does not support 90d window)",
+    "top_gainers": [
+      {
+        "symbol": "O",
+        "name": "o1.exchange",
+        "price_change_24h_pct": 73.1136,
+        "price_usd": 1.002,
+        "market_cap_usd": 160373655
+      },
+      {
+        "symbol": "BR",
+        "name": "Bedrock",
+        "price_change_24h_pct": 38.0786,
+        "price_usd": 0.380221,
+        "market_cap_usd": 112798906
+      },
+      {
+        "symbol": "ICNT",
+        "name": "Impossible Cloud Network Token",
+        "price_change_24h_pct": 28.5807,
+        "price_usd": 0.449527,
+        "market_cap_usd": 113733107
+      },
+      {
+        "symbol": "CRO",
+        "name": "Cronos",
+        "price_change_24h_pct": 10.8317,
+        "price_usd": 0.03629549,
+        "market_cap_usd": 1887177255
+      },
+      {
+        "symbol": "MON",
+        "name": "Monad",
+        "price_change_24h_pct": 7.3493,
+        "price_usd": 0.00730278,
+        "market_cap_usd": 189408436
+      }
+    ],
+    "top_losers": [
+      {
+        "symbol": "SENT",
+        "name": "Sentient",
+        "price_change_24h_pct": -19.6446,
+        "price_usd": 0.02169241,
+        "market_cap_usd": 157007091
+      },
+      {
+        "symbol": "PREDICT",
+        "name": "Predict.fun",
+        "price_change_24h_pct": -18.5894,
+        "price_usd": 0.662192,
+        "market_cap_usd": 105950666
+      },
+      {
+        "symbol": "KCS",
+        "name": "KuCoin",
+        "price_change_24h_pct": -12.2728,
+        "price_usd": 3.77,
+        "market_cap_usd": 526607121
+      },
+      {
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "price_change_24h_pct": -9.5427,
+        "price_usd": 659.94,
+        "market_cap_usd": 11282070455
+      },
+      {
+        "symbol": "PI",
+        "name": "Pi Network",
+        "price_change_24h_pct": -8.5167,
+        "price_usd": 0.056149,
+        "market_cap_usd": 642518559
+      }
+    ]
+  },
+  "btc": {
+    "price_usd": 46292,
+    "price_change_24h_pct": -3.4871,
+    "price_change_7d_pct": -2.3438,
+    "market_cap_usd": 931595320284,
+    "volume_24h_usd": 22431273046,
+    "direction": "bearish",
+    "oi_usd": 4917146979.74,
+    "funding_rate_latest": 1.016e-05,
+    "funding_rate_7d_avg": 8.561904761904762e-06,
+    "funding_lean": "neutral",
+    "long_short_ratio": 2.3267,
+    "long_account_pct": 69.94,
+    "short_account_pct": 30.06,
+    "btc_ls_lean": "bearish"
+  },
+  "eth": {
+    "price_usd": 1419.63,
+    "price_change_24h_pct": -4.0152,
+    "price_change_7d_pct": -1.5304,
+    "market_cap_usd": 173624586575,
+    "volume_24h_usd": 7829042502,
+    "eth_btc_ratio": 0.030667,
+    "eth_btc_lean": "neutral"
+  },
+  "defi": {
+    "total_defi_tvl_usd": 58861082669.99,
+    "stablecoin_market_cap_usd": 282551481664.98,
+    "stablecoin_dominance_pct": 16.5082
+  },
+  "macro_news": {
+    "source": "finnhub",
+    "article_count_24h": 66,
+    "headlines": [
+      {
+        "headline": "Google dives deeper into AI agents, while Disney welcomes TikTok videos",
+        "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/14/google-dives-deeper-into-ai-agents-while-disney-welcomes-tiktok-videos.html",
+        "published_at": "2026-12-14T20:12:53Z"
+      },
+      {
+        "headline": "Apple stock is not cheap. Why it's still worth it in a market looking for value",
+        "summary": "Jim Cramer described the debate around multiples as an \"anomaly.\"",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/14/apple-stock-is-not-cheap-why-its-still-worth-it-in-a-market-looking-for-value.html",
+        "published_at": "2026-12-14T19:32:04Z"
+      },
+      {
+        "headline": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets - Reuters",
+        "summary": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5",
+        "published_at": "2026-12-14T19:19:33Z"
+      },
+      {
+        "headline": "Boeing to cut more than 800 workers in Washington state",
+        "summary": "The news comes after the company announced plans to cut 5% of its commercial airline workforce in November.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html",
+        "published_at": "2026-12-14T18:56:51Z"
+      },
+      {
+        "headline": "Brazilian indigenous chief Raoni Metuktire has died, G1 reports - Reuters",
+        "summary": "Brazilian indigenous chief Raoni Metuktire has died, G1 reports\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObWlzN0l0TXR5YjdFOWFJWEhSNjdndU9vSjNoNVN4azcyUTk3aHNMNmZBNlBvcWJKeEVRQVYxNHZwQ2JQTlBJTkh1OUVrdWtrdTRya0g0RU5lZnRpUXRudDdobzdpZWR1VVRJMWdqSWpsaG8zNnRObjN4MjE1MUlpMzF5SlRhckZfdjlLbHdNckE0ZnhhR3E1MDQweGZYeTBIQlBoYVdGdjNBSldfSXRnYkp1MA?oc=5",
+        "published_at": "2026-12-14T18:42:13Z"
+      },
+      {
+        "headline": "Oil edges higher from 4-month lows on worries about Middle East supply - Reuters",
+        "summary": "Oil edges higher from 4-month lows on worries about Middle East supply\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFlmTG1pZkViOENRS1BubGd1S1d2RkRFNm5sbFdYRTdhSVI1Q0RwbHJ1SkZVUGJ4T1luZnFVbkdoWUMtdXdIR3kxbndIM1dPMjd3MjFQOFR2LXpBUFRMekFqckxGNUNydGZtRkFrVW1DNHplbHJvOHZGU2VWREtwZDBzY2ZQT2pSdnBmY3JUTWcwQThIZTE4Z0l1WXAyWnBDMkRlZzlrZ3A?oc=5",
+        "published_at": "2026-12-14T18:22:52Z"
+      },
+      {
+        "headline": "What is P-256 \u2014 and why are banks, governments and Big Tech on high alert",
+        "summary": "For years, leaders anticipated that powerful quantum computers would eventually threaten the mathematics underpinning internet security \u2014 just not this soon.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/14/what-is-p-256-and-why-are-banks-governments-and-big-tech-on-high-alert.html",
+        "published_at": "2026-12-14T18:18:13Z"
+      },
+      {
+        "headline": "UK, said to oppose UAE diplomat for top UN job, says it will push stance at G20 - Reuters",
+        "summary": "UK, said to oppose UAE diplomat for top UN job, says it will push stance at G20\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQazBJZVFUZ2JSYlZUSG5xU21LcGswVDNubUhOTGt4amdldDl6WnhnTm1hX0l1SnpkTWFpeC0xdi01WWZXckVHQ1FtdTRRTkdhU2x6aW9WejlsMGU2U2laMmdLQjV3aDFFbEZ4bEthMFVlU2lyNjJ4bXVNSTV5ZHNLUHVaVTVkLUZiMXlfRy1GR1pFbGMtTUJDVnBlTnZoREdhalFDU0NDSWJmSnBLMnVoclJR?oc=5",
+        "published_at": "2026-12-14T18:04:54Z"
+      },
+      {
+        "headline": "Trump White House plots to run out clock on Democratic investigations, sources say - Reuters",
+        "summary": "Trump White House plots to run out clock on Democratic investigations, sources say\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTFFLQndIZW5taTdOVkRxSGR1SEhvVDAwLVdTSlRzLVBCMHJJNjc1cWFSemFxdTA3Yl9TZHBhM19mRG5ncWtiWlN3MWJCR0VtQUY0eUJES0p6RHBnTHVmRS14Y2J6NkVYdzltdHFUWTNmVzh6S3RsWkFQMWFsUXJHQjFaUVUzX1lCZGtNdXNwLXMwR3lsSVhEaXZCVlV0VlhEelZSbXI1cWFNWFhWZUlCRGJwU3o2TTFRZFF3OFNrWUk0WFQwWFRZ?oc=5",
+        "published_at": "2026-12-14T17:27:14Z"
+      },
+      {
+        "headline": "Jim Cramer says these are two stocks to buy for your kids",
+        "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/14/jim-cramer-says-these-are-two-stocks-to-buy-for-your-kids.html",
+        "published_at": "2026-12-14T16:32:53Z"
+      }
+    ]
+  },
+  "macro": {
+    "dxy": 105.4998,
+    "dxy_lean": "neutral",
+    "dxy_source": "computed_ice_formula",
+    "dxy_calculation_note": "Computed from Alpha Vantage FX_DAILY closes (EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF) using ICE's published DXY formula. Null if any of the six FX pairs failed to fetch.",
+    "broad_dollar_index": 124.5892,
+    "broad_dollar_index_lean": "neutral",
+    "broad_dollar_index_note": "FRED DTWEXBGS (Nominal Broad U.S. Dollar Index, base Jan 2006=100) \u2014 a different, broader basket than ICE DXY. Not comparable in scale to dxy above.",
+    "spy_close": 705.29,
+    "spy_change_pct": 0.2544,
+    "spy_lean": "neutral",
+    "vix_close": 23.25,
+    "vix_lean": "neutral",
+    "coinbase_btc_price_usd": 46387.74,
+    "coinbase_premium_pct": 0.206818,
+    "coinbase_premium_lean": "bullish"
+  },
+  "tech_equities": {
+    "fetched_at": "2026-12-14T21:10:08 UTC",
+    "stocks": {
+      "NVDA": {
+        "close": 123.62,
+        "change_pct": -3.0659,
+        "prev_close": 127.53
+      },
+      "AMD": {
+        "close": 408.5,
+        "change_pct": -2.8029,
+        "prev_close": 420.28
+      },
+      "TSM": {
+        "close": 323.2,
+        "change_pct": -2.3476,
+        "prev_close": 330.97
+      },
+      "SMCI": {
+        "close": 21.2,
+        "change_pct": -1.7609,
+        "prev_close": 21.58
+      },
+      "005930.KS": {
+        "close": null,
+        "change_pct": null,
+        "prev_close": null
+      },
+      "QQQ": {
+        "close": 631.8,
+        "change_pct": -1.3691,
+        "prev_close": 640.57
+      },
+      "SOXX": {
+        "close": 129.36,
+        "change_pct": -3.2822,
+        "prev_close": 133.75
+      }
+    },
+    "tech_sector_lean": "bearish"
+  },
+  "etf_flows": {
+    "source": "sosovalue",
+    "data_date": "2026-12-11",
+    "total_net_inflow_usd": -197185479.0,
+    "total_net_assets_usd": 54512034178.13,
+    "total_value_traded_usd": 1898915004.2,
+    "cum_net_inflow_usd": 49971996683.86,
+    "flow_lean": "bearish",
+    "fetch_note": null
+  },
+  "liquidation_map": {
+    "source": "binance_futures",
+    "window_hours": 24,
+    "band_pct": 5.0,
+    "btc_reference_price": 46292,
+    "liq_clusters_above_usd": null,
+    "liq_clusters_below_usd": null,
+    "liq_pressure_lean": null,
+    "liq_count_above": 0,
+    "liq_count_below": 0,
+    "fetch_note": null
+  },
+  "sentiment": {
+    "fear_greed_value": 5,
+    "fear_greed_label": "Extreme fear",
+    "fear_greed_lean": "bullish"
+  },
+  "news": {
+    "source": "rss",
+    "article_count_24h": 45,
+    "positive_count": 9,
+    "negative_count": 8,
+    "neutral_count": 28,
+    "sentiment_ratio": 0.2,
+    "news_volume_lean": "bearish",
+    "news_spike": true,
+    "top_headlines": [
+      {
+        "title": "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time",
+        "url": "https://decrypt.co/385095/openai-skydive-chatgpt-control-your-computer-real-time",
+        "published_at": "2026-12-14T20:36:02+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "OCC opens stablecoin license window ahead of GENIUS Act, setting up holiday crunch for issuers",
+        "url": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353",
+        "published_at": "2026-12-14T20:32:08+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Etherscan discloses server breach linked to Microsoft vulnerabilities",
+        "url": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-14T20:08:57+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak",
+        "url": "https://decrypt.co/385093/bitmine-one-weekly-buy-away-from-ending-steak",
+        "published_at": "2026-12-14T19:36:04+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Dario Amodei Consults His Horse on Big Decisions, and the Internet Is Having a Field Day",
+        "url": "https://decrypt.co/385085/dario-amodei-consults-horse-big-decisions-internet-having-field-day",
+        "published_at": "2026-12-14T19:09:41+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Drift\u2019s $150M recovery plan falls apart as successor exchange shuts down",
+        "url": "https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-14T18:18:19+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
+        "url": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach",
+        "published_at": "2026-12-14T17:46:03+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Jack Mallers pushes back against freezing Satoshi\u2019s bitcoin: \u2018We do not confiscate people\u2019s property\u2019",
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-14-jack-mallers-pushes-back-against-freezing-satoshi-bitcoin-we-do-not-confiscate-peoples-property-455324",
+        "published_at": "2026-12-14T17:40:15+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
+        "url": "https://cointelegraph.com/news/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-14T17:27:42+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Joe Lubin Says You'll Soon Be 'Talking to Your MetaMask' as AI Becomes Crypto's UI",
+        "url": "https://decrypt.co/385064/joe-lubin-says-youll-soon-be-talking-to-your-metamask-as-ai-becomes-cryptos-ui",
+        "published_at": "2026-12-14T17:21:18+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      }
+    ]
+  },
+  "signal_summary": {
+    "signals_evaluated": 17,
+    "signals_available": 16,
+    "signals_null": 1,
+    "bullish_count": 2,
+    "bearish_count": 6,
+    "neutral_count": 8,
+    "overall_lean": "neutral",
+    "signals": {
+      "market_cap_direction_lean": "bearish",
+      "btc_dominance_lean": "neutral",
+      "altcoin_season_lean": "neutral",
+      "btc_direction_lean": "bearish",
+      "btc_funding_lean": "neutral",
+      "btc_ls_lean": "bearish",
+      "eth_btc_lean": "neutral",
+      "dxy_lean": "neutral",
+      "broad_dollar_index_lean": "neutral",
+      "spy_lean": "neutral",
+      "vix_lean": "neutral",
+      "fear_greed_lean": "bullish",
+      "news_volume_lean": "bearish",
+      "tech_sector_lean": "bearish",
+      "coinbase_premium_lean": "bullish",
+      "etf_flow_lean": "bearish",
+      "liq_pressure_lean": null
+    }
+  },
+  "fetch_errors": [
+    "Finnhub 005930.KS quote \u2014 HTTP 403",
+    "Binance BTC liquidation clusters \u2014 HTTP 404"
+  ]
+}
