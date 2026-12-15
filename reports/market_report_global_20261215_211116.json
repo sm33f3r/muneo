@@ -1,0 +1,441 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-12-15T21:10:07 UTC",
+    "report_type": "global",
+    "script_version": "2.0.0",
+    "schema_version": "3.0.0"
+  },
+  "market_structure": {
+    "total_market_cap_usd": 1696253253213.96,
+    "total_market_cap_change_24h_pct": -4.5998,
+    "total_volume_24h_usd": 85871142469.48,
+    "btc_dominance_pct": 53.6346,
+    "eth_dominance_pct": 10.0827,
+    "total2_usd": 786475412970.12,
+    "total3_usd": 615446544419.47,
+    "active_cryptocurrencies": 20806,
+    "altcoin_season_index": 70,
+    "altcoin_season_label": "neutral",
+    "altcoin_season_lean": "neutral",
+    "altcoin_season_data_note": "Computed from 7d returns (CoinGecko free tier does not support 90d window)",
+    "top_gainers": [
+      {
+        "symbol": "TRAC",
+        "name": "OriginTrail",
+        "price_change_24h_pct": 15.8328,
+        "price_usd": 0.231733,
+        "market_cap_usd": 103645158
+      },
+      {
+        "symbol": "USELESS",
+        "name": "Useless Coin",
+        "price_change_24h_pct": 10.4565,
+        "price_usd": 0.086315,
+        "market_cap_usd": 86309020
+      },
+      {
+        "symbol": "LIT",
+        "name": "Lighter",
+        "price_change_24h_pct": 10.3648,
+        "price_usd": 2.25,
+        "market_cap_usd": 561564879
+      },
+      {
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price_change_24h_pct": 8.6859,
+        "price_usd": 0.04448714,
+        "market_cap_usd": 351863073
+      },
+      {
+        "symbol": "PREDICT",
+        "name": "Predict.fun",
+        "price_change_24h_pct": 7.3679,
+        "price_usd": 0.712262,
+        "market_cap_usd": 113989099
+      }
+    ],
+    "top_losers": [
+      {
+        "symbol": "KCS",
+        "name": "KuCoin",
+        "price_change_24h_pct": -28.3261,
+        "price_usd": 2.71,
+        "market_cap_usd": 377706901
+      },
+      {
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price_change_24h_pct": -18.3397,
+        "price_usd": 3.43,
+        "market_cap_usd": 2455664893
+      },
+      {
+        "symbol": "BR",
+        "name": "Bedrock",
+        "price_change_24h_pct": -16.5685,
+        "price_usd": 0.317736,
+        "market_cap_usd": 94238483
+      },
+      {
+        "symbol": "KITE",
+        "name": "Kite",
+        "price_change_24h_pct": -11.1606,
+        "price_usd": 0.059849,
+        "market_cap_usd": 143136690
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price_change_24h_pct": -10.3562,
+        "price_usd": 4.41,
+        "market_cap_usd": 1211343732
+      }
+    ]
+  },
+  "btc": {
+    "price_usd": 45378,
+    "price_change_24h_pct": -2.1691,
+    "price_change_7d_pct": -4.859,
+    "market_cap_usd": 913122460373,
+    "volume_24h_usd": 40679402180,
+    "direction": "bearish",
+    "oi_usd": 4994191140.88,
+    "funding_rate_latest": 7.269e-05,
+    "funding_rate_7d_avg": 1.9374285714285714e-05,
+    "funding_lean": "neutral",
+    "long_short_ratio": 2.4554,
+    "long_account_pct": 71.06,
+    "short_account_pct": 28.94,
+    "btc_ls_lean": "bearish"
+  },
+  "eth": {
+    "price_usd": 1403.93,
+    "price_change_24h_pct": -1.2845,
+    "price_change_7d_pct": -2.2015,
+    "market_cap_usd": 171703157250,
+    "volume_24h_usd": 11794638858,
+    "eth_btc_ratio": 0.030939,
+    "eth_btc_lean": "bullish"
+  },
+  "defi": {
+    "total_defi_tvl_usd": 58062141736.88,
+    "stablecoin_market_cap_usd": 282154526544.11,
+    "stablecoin_dominance_pct": 16.634
+  },
+  "macro_news": {
+    "source": "finnhub",
+    "article_count_24h": 37,
+    "headlines": [
+      {
+        "headline": "Oil prices fall to four-month low as demand worries outweigh shipping threats - Reuters",
+        "summary": "Oil prices fall to four-month low as demand worries outweigh shipping threats\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQThWa2w2VEJsZ1RtUHE5SzY1cGdTMlJvZXJXUDJUVlltYWg0RV9wajJNTG1LV2NUWXUwQ0hXRk80blJucko4bUNaVUdxZ3d1ckd3RUR2Ty1QUjN1TE1QbkFEWGNtcnppcnVOMVZ6dnBBSlhvaHhNSDYtTWFnRWhPOU1aMlNFcWpCaEVfSFNNSW04SmtMQ25MQm9BaU41RGJWMU9BSEp4b2ZITkli?oc=5",
+        "published_at": "2026-12-15T20:27:43Z"
+      },
+      {
+        "headline": "How falling oil prices can take pressure off the Fed and help stocks",
+        "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html",
+        "published_at": "2026-12-15T19:55:58Z"
+      },
+      {
+        "headline": "World leaders chart independent course at Trump's G20 summit - Reuters",
+        "summary": "World leaders chart independent course at Trump's G20 summit\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
+        "published_at": "2026-12-15T19:32:09Z"
+      },
+      {
+        "headline": "People from all walks of life are using AI more than ever before, CNBC survey finds",
+        "summary": "Every single demographic has increased its use of artificial intelligence in the past year, a new CNBC survey finds",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/15/ai-usage-survey.html",
+        "published_at": "2026-12-15T19:21:47Z"
+      },
+      {
+        "headline": "Gold rises on bargain hunting; inflation fears keep Fed hike bets alive - Reuters",
+        "summary": "Gold rises on bargain hunting; inflation fears keep Fed hike bets alive\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5",
+        "published_at": "2026-12-15T19:19:22Z"
+      },
+      {
+        "headline": "Principal's 401(k) outage shows how retirement savers are 'at the mercy' of their providers\u2014here's what you can do",
+        "summary": "There's little you can do to prevent a 401(k) outage like the one at Principal, but experts say you can take steps to limit the financial fallout.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/make-it/2026/12/15/principal-401k-outage-what-to-do.html",
+        "published_at": "2026-12-15T19:10:30Z"
+      },
+      {
+        "headline": "Bodies of four miners found from at least 50 trapped in Indian coal mine - Reuters",
+        "summary": "Bodies of four miners found from at least 50 trapped in Indian coal mine\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOXVBZnVaRXBhNzFlWHlhc01GQy15LVdRX2tEdDhEZERBM0w2Vm5ENlFNNTY4OHlTWlFEWXhXOTcwSm93WlRNZWhnUVIxTU1hT2hzUXNfSkR2WEhuZzUzYTEteWJTaVVUZmNrRlNqU2sxdURqcjUwOFRYdkFBWDhGanVOSE1oWkxwMVJBYXlBdWRHMTFvaFRENkxQUDNWRmQ4XzAyeG85YlhSZW9rOVB1SA?oc=5",
+        "published_at": "2026-12-15T19:05:28Z"
+      },
+      {
+        "headline": "US monthly producer prices ease; underlying trend firmer - Reuters",
+        "summary": "US monthly producer prices ease; underlying trend firmer\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZDBXM09LSE5KNmtFLXVoOE55N08zcmFqRW1jVTh5eTl2bUZiZkFrZzZiVmJhdWNZRkp0NDVHWnJVdTdlMEhObVhXNFJXWlVMQkt6cTh5T0dqQUhqMEFQSDIxTElRX1N3bEZvSkdlUTZUbllfLWZoLXctYWozMFZKeTVjZ0NxVmdtY1EtbEF4YUV1QmVPdlpWTThpR3FsSkVwaHlINXBhUQ?oc=5",
+        "published_at": "2026-12-15T18:06:42Z"
+      },
+      {
+        "headline": "Trump says Turkey qualifies for F-35 jets after S-400 pledge - Reuters",
+        "summary": "Trump says Turkey qualifies for F-35 jets after S-400 pledge\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeXM0b25zazJxb0ZxUl8zZmYxS0tZMWFMMDJUS0ZSM0xueVYxdzlMbFgtQWZyTDlqNEpiRnhNaVNQWDdjN2VDZXVYeWE5cnk3RlBERURseFc3UVZ5XzdyZFdGRTI5UnptSE1rdGRNYzBWb2tvRzY2MEVMWXJHUFI5SkdhN09lNjVFSE5TZ2owaHNmSE93eDN2cHk3cmdPZw?oc=5",
+        "published_at": "2026-12-15T17:41:20Z"
+      },
+      {
+        "headline": "Nigeria's Tinubu says NNPC, Chinese partners sign deal to revive state oil refineries - Reuters",
+        "summary": "Nigeria's Tinubu says NNPC, Chinese partners sign deal to revive state oil refineries\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPLUlONURYTzhPZUtGcnVQb1JyRTlHeVlmN2VXbDRrMGNpMWUzenVmNUJiN3E2TEFZRzNMb0JaWmx3dGItYXFOWnFLLWxxQ0VPdnVLV2REczZWRU9VSEtkU1BHMkRBUDZyVHo2TTJ1NjFXUGZoZW01WUVra2QwQzd3YVQ1NlJrWEk5MVZySXdFOVpyUUxicFlZZFZhZktnR0JUM3dGNEY2blpOTlN5Q2pSamI4MXE4bVhXdW1LMHN0NktTSzItYm5QUVpSMWY?oc=5",
+        "published_at": "2026-12-15T17:29:57Z"
+      }
+    ]
+  },
+  "macro": {
+    "dxy": 105.9258,
+    "dxy_lean": "bearish",
+    "dxy_source": "computed_ice_formula",
+    "dxy_calculation_note": "Computed from Alpha Vantage FX_DAILY closes (EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF) using ICE's published DXY formula. Null if any of the six FX pairs failed to fetch.",
+    "broad_dollar_index": 125.1602,
+    "broad_dollar_index_lean": "neutral",
+    "broad_dollar_index_note": "FRED DTWEXBGS (Nominal Broad U.S. Dollar Index, base Jan 2006=100) \u2014 a different, broader basket than ICE DXY. Not comparable in scale to dxy above.",
+    "spy_close": 697.43,
+    "spy_change_pct": -1.1144,
+    "spy_lean": "bearish",
+    "vix_close": 24.61,
+    "vix_lean": "neutral",
+    "coinbase_btc_price_usd": 45299.65,
+    "coinbase_premium_pct": -0.172661,
+    "coinbase_premium_lean": "bearish"
+  },
+  "tech_equities": {
+    "fetched_at": "2026-12-15T21:10:07 UTC",
+    "stocks": {
+      "NVDA": {
+        "close": 119.178,
+        "change_pct": -3.5933,
+        "prev_close": 123.62
+      },
+      "AMD": {
+        "close": 415.79,
+        "change_pct": 1.7846,
+        "prev_close": 408.5
+      },
+      "TSM": {
+        "close": 317.41,
+        "change_pct": -1.7915,
+        "prev_close": 323.2
+      },
+      "SMCI": {
+        "close": 21.09,
+        "change_pct": -0.5189,
+        "prev_close": 21.2
+      },
+      "005930.KS": {
+        "close": null,
+        "change_pct": null,
+        "prev_close": null
+      },
+      "QQQ": {
+        "close": 626.53,
+        "change_pct": -0.8341,
+        "prev_close": 631.8
+      },
+      "SOXX": {
+        "close": 128.4,
+        "change_pct": -0.7421,
+        "prev_close": 129.36
+      }
+    },
+    "tech_sector_lean": "bearish"
+  },
+  "etf_flows": {
+    "source": "sosovalue",
+    "data_date": "2026-12-14",
+    "total_net_inflow_usd": -293098053.76,
+    "total_net_assets_usd": 54255003881.71,
+    "total_value_traded_usd": 1723945747.6,
+    "cum_net_inflow_usd": 49678898630.1,
+    "flow_lean": "bearish",
+    "fetch_note": null
+  },
+  "liquidation_map": {
+    "source": "binance_futures",
+    "window_hours": 24,
+    "band_pct": 5.0,
+    "btc_reference_price": 45378,
+    "liq_clusters_above_usd": null,
+    "liq_clusters_below_usd": null,
+    "liq_pressure_lean": null,
+    "liq_count_above": 0,
+    "liq_count_below": 0,
+    "fetch_note": null
+  },
+  "sentiment": {
+    "fear_greed_value": 5,
+    "fear_greed_label": "Extreme fear",
+    "fear_greed_lean": "bullish"
+  },
+  "news": {
+    "source": "rss",
+    "article_count_24h": 57,
+    "positive_count": 8,
+    "negative_count": 13,
+    "neutral_count": 36,
+    "sentiment_ratio": 0.1404,
+    "news_volume_lean": "bearish",
+    "news_spike": true,
+    "top_headlines": [
+      {
+        "title": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
+        "url": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
+        "published_at": "2026-12-15T20:46:03+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Bank of England lays out final terms for sterling stablecoins",
+        "url": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-15T20:44:48+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
+        "url": "https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips",
+        "published_at": "2026-12-15T20:26:28+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Senators press OCC over World Liberty Financial bank charter after WLFI token fall",
+        "url": "https://www.theblock.co/news/regulation/2026-12-15-senators-press-occ-over-world-liberty-financial-bank-charter-after-wlfi-token-fall-455693",
+        "published_at": "2026-12-15T20:21:25+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
+        "url": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
+        "published_at": "2026-12-15T19:16:03+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
+        "url": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-15T19:10:43+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
+        "url": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
+        "published_at": "2026-12-15T18:46:03+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "US stablecoin rules could push Circle and SoFi toward Treasurys",
+        "url": "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-15T18:19:39+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
+        "url": "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying",
+        "published_at": "2026-12-15T18:16:03+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "US producer prices fall less than expected as Bitcoin slides to $44K",
+        "url": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-15T18:03:32+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      }
+    ]
+  },
+  "signal_summary": {
+    "signals_evaluated": 17,
+    "signals_available": 16,
+    "signals_null": 1,
+    "bullish_count": 2,
+    "bearish_count": 9,
+    "neutral_count": 5,
+    "overall_lean": "slight_bearish",
+    "signals": {
+      "market_cap_direction_lean": "bearish",
+      "btc_dominance_lean": "neutral",
+      "altcoin_season_lean": "neutral",
+      "btc_direction_lean": "bearish",
+      "btc_funding_lean": "neutral",
+      "btc_ls_lean": "bearish",
+      "eth_btc_lean": "bullish",
+      "dxy_lean": "bearish",
+      "broad_dollar_index_lean": "neutral",
+      "spy_lean": "bearish",
+      "vix_lean": "neutral",
+      "fear_greed_lean": "bullish",
+      "news_volume_lean": "bearish",
+      "tech_sector_lean": "bearish",
+      "coinbase_premium_lean": "bearish",
+      "etf_flow_lean": "bearish",
+      "liq_pressure_lean": null
+    }
+  },
+  "fetch_errors": [
+    "Finnhub 005930.KS quote \u2014 HTTP 403",
+    "Binance BTC liquidation clusters \u2014 HTTP 404"
+  ]
+}
