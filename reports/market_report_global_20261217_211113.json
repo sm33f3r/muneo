@@ -1,0 +1,441 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-12-17T21:10:08 UTC",
+    "report_type": "global",
+    "script_version": "2.0.0",
+    "schema_version": "3.0.0"
+  },
+  "market_structure": {
+    "total_market_cap_usd": 1738784596982.42,
+    "total_market_cap_change_24h_pct": 1.8491,
+    "total_volume_24h_usd": 72486682059.39,
+    "btc_dominance_pct": 53.3309,
+    "eth_dominance_pct": 10.4869,
+    "total2_usd": 811474673186.04,
+    "total3_usd": 629129508829.36,
+    "active_cryptocurrencies": 20763,
+    "altcoin_season_index": 87,
+    "altcoin_season_label": "altcoin_season",
+    "altcoin_season_lean": "bullish",
+    "altcoin_season_data_note": "Computed from 7d returns (CoinGecko free tier does not support 90d window)",
+    "top_gainers": [
+      {
+        "symbol": "WLD",
+        "name": "Worldcoin",
+        "price_change_24h_pct": 19.749,
+        "price_usd": 0.228483,
+        "market_cap_usd": 876473865
+      },
+      {
+        "symbol": "ENA",
+        "name": "Ethena",
+        "price_change_24h_pct": 17.6171,
+        "price_usd": 0.118958,
+        "market_cap_usd": 1617081763
+      },
+      {
+        "symbol": "FET",
+        "name": "Artificial Superintelligence Alliance",
+        "price_change_24h_pct": 17.3371,
+        "price_usd": 0.093032,
+        "market_cap_usd": 215044598
+      },
+      {
+        "symbol": "SKY",
+        "name": "Sky",
+        "price_change_24h_pct": 17.1564,
+        "price_usd": 0.04852797,
+        "market_cap_usd": 1127910984
+      },
+      {
+        "symbol": "USELESS",
+        "name": "Useless Coin",
+        "price_change_24h_pct": 16.4936,
+        "price_usd": 0.097408,
+        "market_cap_usd": 97402428
+      }
+    ],
+    "top_losers": [
+      {
+        "symbol": "CAP",
+        "name": "Cap",
+        "price_change_24h_pct": -24.3802,
+        "price_usd": 0.09068,
+        "market_cap_usd": 141461522
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price_change_24h_pct": -13.1032,
+        "price_usd": 4.07,
+        "market_cap_usd": 1118749404
+      },
+      {
+        "symbol": "SOSO",
+        "name": "SoSoValue",
+        "price_change_24h_pct": -5.702,
+        "price_usd": 0.245162,
+        "market_cap_usd": 90015748
+      },
+      {
+        "symbol": "LEO",
+        "name": "LEO Token",
+        "price_change_24h_pct": -4.331,
+        "price_usd": 9.01,
+        "market_cap_usd": 8288557779
+      },
+      {
+        "symbol": "DBR",
+        "name": "deBridge",
+        "price_change_24h_pct": -3.0337,
+        "price_usd": 0.01387458,
+        "market_cap_usd": 90633433
+      }
+    ]
+  },
+  "btc": {
+    "price_usd": 46119,
+    "price_change_24h_pct": 5.3532,
+    "price_change_7d_pct": -2.9416,
+    "market_cap_usd": 928111015459,
+    "volume_24h_usd": 30479150137,
+    "direction": "bullish",
+    "oi_usd": 5222423690.95,
+    "funding_rate_latest": 6.037e-05,
+    "funding_rate_7d_avg": 3.4166190476190475e-05,
+    "funding_lean": "neutral",
+    "long_short_ratio": 2.23,
+    "long_account_pct": 69.04,
+    "short_account_pct": 30.96,
+    "btc_ls_lean": "bearish"
+  },
+  "eth": {
+    "price_usd": 1490.4,
+    "price_change_24h_pct": 10.3378,
+    "price_change_7d_pct": 1.1864,
+    "market_cap_usd": 182293371932,
+    "volume_24h_usd": 13010977033,
+    "eth_btc_ratio": 0.032316,
+    "eth_btc_lean": "bullish"
+  },
+  "defi": {
+    "total_defi_tvl_usd": 59640971451.66,
+    "stablecoin_market_cap_usd": 282068940224.66,
+    "stablecoin_dominance_pct": 16.2222
+  },
+  "macro_news": {
+    "source": "finnhub",
+    "article_count_24h": 68,
+    "headlines": [
+      {
+        "headline": "Cramer's Kimberly-Clark buy level \u2014 plus, Amazon's trillion-dollar ambitions",
+        "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/17/cramers-kimberly-clark-buy-level-plus-amazons-trillion-dollar-ambitions.html",
+        "published_at": "2026-12-17T20:37:04Z"
+      },
+      {
+        "headline": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns - Reuters",
+        "summary": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
+        "published_at": "2026-12-17T20:01:35Z"
+      },
+      {
+        "headline": "Iran hits at least eight oil tankers in a day, sources say - Reuters",
+        "summary": "Iran hits at least eight oil tankers in a day, sources say\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbFU5VDMxWFU4aXgwaUR4QlhqRjFBdkU5THZGSjVhdWh3RlZfNmpOdTFhQVQtYmowR3FGODVXR200ZTdkTG5rdEVSdE9sUDdhU0RmbW90Q1FoZTQxc2RnbHgyVWF1TGdLbUtwTDk2ODVHcEl3SDZMZjZDbWU5a1lPU3BSb0VOeE5qYUg0Q0xnSDVqbE9RaWFBdU9jWkRhSGFPQ2xn?oc=5",
+        "published_at": "2026-12-17T18:40:11Z"
+      },
+      {
+        "headline": "Iran says two tankers hit mines during oil transfers as part of new Hormuz management phase - Reuters",
+        "summary": "Iran says two tankers hit mines during oil transfers as part of new Hormuz management phase\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZjdGYVFpeTZ4SEptWGdFM2c3MldXVGhwQk5Vc3dTbXE3WTRqbGtEWTVxZkZlQkRUNVhrU1p3eU1RTmRsRGVCQ05IUVdEUnNZZG1iRkxKcENyUEd6RHZuMzVfbUF0bFlWNHJENXVIODlOd2FwVTZzQ09zX2RtajhBNEVWd1JzZ0VlWkF3X2MwbC04Z0lENlhycV9idktCUFBYMXZ0aEtyaDRIMnRibG11R29aYUZZaWdEako4aUxn?oc=5",
+        "published_at": "2026-12-17T18:39:28Z"
+      },
+      {
+        "headline": "US Justice Dept may challenge new Epstein bill, Blanche says - Reuters",
+        "summary": "US Justice Dept may challenge new Epstein bill, Blanche says\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMGpyWGRGbmo5cGNoeWZDdEhUcElUMUoydjVoWl9OWVA4MXhJM25UbUFqT2lNT2Z0RFF4WklIOFg1bERXRVg5eHB1d3BMNGZTUHYxUkltRHNKXzlfNllIZmZ5SUJuei0zelk1QkgzVGdVYU5iTFAxdFBEa2dJQ2VZeXI4TXVQem85UEJlOS1uaHBuem5rc0preDc1Y0RWbEdOcTMw?oc=5",
+        "published_at": "2026-12-17T18:27:32Z"
+      },
+      {
+        "headline": "Trump fires deputy UN envoy after reports of friction at US mission - Reuters",
+        "summary": "Trump fires deputy UN envoy after reports of friction at US mission\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcnNBUVp3dUdNX1F2X2ZsQkVhZEJiUG5SY29TNTNnMnQyQUpSS3hkYmFKS3NGVlhoUGxqMkhUQzFUZmNaWVJIV0xJT0VxNkxJUmhva2NoWTRyLWpMY1JlZ0R2WFJ0UXBVZGE2cGN3ckk3N3VaX3puQnNtV1hKeHFVbU90NEYtN1J2ckFzNGxHWFIyXzJZLTI5MmFaaHJGRVR1ZkYwbXBn?oc=5",
+        "published_at": "2026-12-17T18:21:05Z"
+      },
+      {
+        "headline": "FTSE 100 snaps five-day losing streak as BoE holds rates steady - Reuters",
+        "summary": "FTSE 100 snaps five-day losing streak as BoE holds rates steady\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQnpOci1teE9mdXRWc3I4eUxtUXFEeXJlNUpZZzg5SERkQzJNc2YzZWN2Nk9NaHFKcWlvaVlzREFOZnBlSmJYREl3d2NrNHlVWkNGTEF6a3NtZWhSNVRBdkg1ZlRCZ05DQ1JabTdzRFU4Ym4zbzRpd2JKWDRiaEZkanVqSzRucW14dHI0dWxhRjBwcTFGYXNFSGdB?oc=5",
+        "published_at": "2026-12-17T18:17:56Z"
+      },
+      {
+        "headline": "Volkswagen to build new Audi vehicle at EV startup Scout Motors' U.S. plant",
+        "summary": "Both brands are owned by Volkswagen Group, which has plans to grow its U.S. presence in the years ahead as part of a turnaround plan for the German automaker.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html",
+        "published_at": "2026-12-17T18:10:00Z"
+      },
+      {
+        "headline": "US set to ban Chinese cars despite fears it will backfire - Reuters",
+        "summary": "US set to ban Chinese cars despite fears it will backfire\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmhUZGZpa0ZtZDF5QkNKY04yTW1EWUxPRWVhMGdfYzVZOVMwQ195eU0za2poOVRRSXFSWUg3QmNwd004RkdkZl95dnlsUS14dkRBUVlWN0Y3V2ZvdnZIcGdlZ2ROVzhQTmtXRWhpUkZKWElNNXZzMjQwWjZxLVNjOEw4TmUzSDZaVllESFlJN3V2eDZyRHlkZg?oc=5",
+        "published_at": "2026-12-17T18:02:45Z"
+      },
+      {
+        "headline": "Micron reports after the closing bell. What Jim Cramer sees happening with the stock",
+        "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-reports-after-the-closing-bell-what-jim-cramer-sees-happening-with-the-stock.html",
+        "published_at": "2026-12-17T17:44:46Z"
+      }
+    ]
+  },
+  "macro": {
+    "dxy": 106.6005,
+    "dxy_lean": "bearish",
+    "dxy_source": "computed_ice_formula",
+    "dxy_calculation_note": "Computed from Alpha Vantage FX_DAILY closes (EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF) using ICE's published DXY formula. Null if any of the six FX pairs failed to fetch.",
+    "broad_dollar_index": 125.1602,
+    "broad_dollar_index_lean": "neutral",
+    "broad_dollar_index_note": "FRED DTWEXBGS (Nominal Broad U.S. Dollar Index, base Jan 2006=100) \u2014 a different, broader basket than ICE DXY. Not comparable in scale to dxy above.",
+    "spy_close": 696.15,
+    "spy_change_pct": 1.1008,
+    "spy_lean": "bullish",
+    "vix_close": 23.77,
+    "vix_lean": "neutral",
+    "coinbase_btc_price_usd": 45952.31,
+    "coinbase_premium_pct": -0.361435,
+    "coinbase_premium_lean": "bearish"
+  },
+  "tech_equities": {
+    "fetched_at": "2026-12-17T21:10:08 UTC",
+    "stocks": {
+      "NVDA": {
+        "close": 137.945,
+        "change_pct": 11.8957,
+        "prev_close": 123.28
+      },
+      "AMD": {
+        "close": 507.18,
+        "change_pct": 11.603,
+        "prev_close": 454.45
+      },
+      "TSM": {
+        "close": 357.07,
+        "change_pct": 7.0996,
+        "prev_close": 333.4
+      },
+      "SMCI": {
+        "close": 25.44,
+        "change_pct": 10.4167,
+        "prev_close": 23.04
+      },
+      "005930.KS": {
+        "close": null,
+        "change_pct": null,
+        "prev_close": null
+      },
+      "QQQ": {
+        "close": 667.39,
+        "change_pct": 4.4527,
+        "prev_close": 638.94
+      },
+      "SOXX": {
+        "close": 148.78,
+        "change_pct": 8.7255,
+        "prev_close": 136.84
+      }
+    },
+    "tech_sector_lean": "bullish"
+  },
+  "etf_flows": {
+    "source": "sosovalue",
+    "data_date": "2026-12-16",
+    "total_net_inflow_usd": -281630563.62,
+    "total_net_assets_usd": 50469016527.55,
+    "total_value_traded_usd": 2305958445.6,
+    "cum_net_inflow_usd": 49146463858.78,
+    "flow_lean": "bearish",
+    "fetch_note": null
+  },
+  "liquidation_map": {
+    "source": "binance_futures",
+    "window_hours": 24,
+    "band_pct": 5.0,
+    "btc_reference_price": 46119,
+    "liq_clusters_above_usd": null,
+    "liq_clusters_below_usd": null,
+    "liq_pressure_lean": null,
+    "liq_count_above": 0,
+    "liq_count_below": 0,
+    "fetch_note": null
+  },
+  "sentiment": {
+    "fear_greed_value": 6,
+    "fear_greed_label": "Extreme fear",
+    "fear_greed_lean": "bullish"
+  },
+  "news": {
+    "source": "rss",
+    "article_count_24h": 49,
+    "positive_count": 9,
+    "negative_count": 10,
+    "neutral_count": 30,
+    "sentiment_ratio": 0.1837,
+    "news_volume_lean": "bearish",
+    "news_spike": true,
+    "top_headlines": [
+      {
+        "title": "Japan\u2019s megabanks near stablecoin trading approval: Report",
+        "url": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-17T20:55:43+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "JPMorgan says bitcoin positioning turns \u2018extremely bearish\u2019 amid quantum fears",
+        "url": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
+        "published_at": "2026-12-17T20:22:00+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Brazil\u2019s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+        "url": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+        "published_at": "2026-12-17T20:05:41+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+        "url": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-17T20:05:06+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding",
+        "url": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
+        "published_at": "2026-12-17T19:08:48+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "The SEC Just Blessed DeFi Lending\u2014Without Writing a Rule",
+        "url": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
+        "published_at": "2026-12-17T18:46:03+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Russia, Brazil move to close gaps in crypto regulation",
+        "url": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-17T18:45:33+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla",
+        "url": "https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969",
+        "published_at": "2026-12-17T18:05:02+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+        "url": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
+        "published_at": "2026-12-17T18:01:58+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+        "url": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-17T17:35:38+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      }
+    ]
+  },
+  "signal_summary": {
+    "signals_evaluated": 17,
+    "signals_available": 16,
+    "signals_null": 1,
+    "bullish_count": 6,
+    "bearish_count": 5,
+    "neutral_count": 5,
+    "overall_lean": "neutral",
+    "signals": {
+      "market_cap_direction_lean": "neutral",
+      "btc_dominance_lean": "neutral",
+      "altcoin_season_lean": "bullish",
+      "btc_direction_lean": "bullish",
+      "btc_funding_lean": "neutral",
+      "btc_ls_lean": "bearish",
+      "eth_btc_lean": "bullish",
+      "dxy_lean": "bearish",
+      "broad_dollar_index_lean": "neutral",
+      "spy_lean": "bullish",
+      "vix_lean": "neutral",
+      "fear_greed_lean": "bullish",
+      "news_volume_lean": "bearish",
+      "tech_sector_lean": "bullish",
+      "coinbase_premium_lean": "bearish",
+      "etf_flow_lean": "bearish",
+      "liq_pressure_lean": null
+    }
+  },
+  "fetch_errors": [
+    "Finnhub 005930.KS quote \u2014 HTTP 403",
+    "Binance BTC liquidation clusters \u2014 HTTP 404"
+  ]
+}
