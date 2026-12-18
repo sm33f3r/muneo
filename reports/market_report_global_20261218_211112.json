@@ -1,0 +1,441 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-12-18T21:10:07 UTC",
+    "report_type": "global",
+    "script_version": "2.0.0",
+    "schema_version": "3.0.0"
+  },
+  "market_structure": {
+    "total_market_cap_usd": 1728198646770.58,
+    "total_market_cap_change_24h_pct": -3.4903,
+    "total_volume_24h_usd": 69322146066.21,
+    "btc_dominance_pct": 53.118,
+    "eth_dominance_pct": 10.5975,
+    "total2_usd": 810214078328.61,
+    "total3_usd": 627067580508.66,
+    "active_cryptocurrencies": 20737,
+    "altcoin_season_index": 82,
+    "altcoin_season_label": "altcoin_season",
+    "altcoin_season_lean": "bullish",
+    "altcoin_season_data_note": "Computed from 7d returns (CoinGecko free tier does not support 90d window)",
+    "top_gainers": [
+      {
+        "symbol": "FF",
+        "name": "Falcon Finance",
+        "price_change_24h_pct": 12.6118,
+        "price_usd": 0.051298,
+        "market_cap_usd": 192324436
+      },
+      {
+        "symbol": "ICNT",
+        "name": "Impossible Cloud Network Token",
+        "price_change_24h_pct": 12.1161,
+        "price_usd": 0.518111,
+        "market_cap_usd": 131085200
+      },
+      {
+        "symbol": "FLUID",
+        "name": "Fluid",
+        "price_change_24h_pct": 10.9115,
+        "price_usd": 1.22,
+        "market_cap_usd": 102063141
+      },
+      {
+        "symbol": "STX",
+        "name": "Stacks",
+        "price_change_24h_pct": 9.8293,
+        "price_usd": 0.195364,
+        "market_cap_usd": 369471176
+      },
+      {
+        "symbol": "SHFL",
+        "name": "Shuffle",
+        "price_change_24h_pct": 8.4681,
+        "price_usd": 0.308617,
+        "market_cap_usd": 160087315
+      }
+    ],
+    "top_losers": [
+      {
+        "symbol": "O",
+        "name": "o1.exchange",
+        "price_change_24h_pct": -28.4594,
+        "price_usd": 0.790117,
+        "market_cap_usd": 126418790
+      },
+      {
+        "symbol": "HASH",
+        "name": "Provenance Blockchain",
+        "price_change_24h_pct": -14.5454,
+        "price_usd": 0.00560025,
+        "market_cap_usd": 344352153
+      },
+      {
+        "symbol": "DCR",
+        "name": "Decred",
+        "price_change_24h_pct": -13.928,
+        "price_usd": 7.51,
+        "market_cap_usd": 133226305
+      },
+      {
+        "symbol": "BR",
+        "name": "Bedrock",
+        "price_change_24h_pct": -8.3708,
+        "price_usd": 0.345395,
+        "market_cap_usd": 102467290
+      },
+      {
+        "symbol": "USELESS",
+        "name": "Useless Coin",
+        "price_change_24h_pct": -6.7782,
+        "price_usd": 0.090922,
+        "market_cap_usd": 90916519
+      }
+    ]
+  },
+  "btc": {
+    "price_usd": 45517,
+    "price_change_24h_pct": -1.185,
+    "price_change_7d_pct": -2.2949,
+    "market_cap_usd": 916004372749,
+    "volume_24h_usd": 27537305948,
+    "direction": "bearish",
+    "oi_usd": 5195015247.77,
+    "funding_rate_latest": 6.071e-05,
+    "funding_rate_7d_avg": 3.348047619047619e-05,
+    "funding_lean": "neutral",
+    "long_short_ratio": 2.3367,
+    "long_account_pct": 70.03,
+    "short_account_pct": 29.97,
+    "btc_ls_lean": "bearish"
+  },
+  "eth": {
+    "price_usd": 1493.69,
+    "price_change_24h_pct": 0.1985,
+    "price_change_7d_pct": 3.6728,
+    "market_cap_usd": 182699173506,
+    "volume_24h_usd": 10970898196,
+    "eth_btc_ratio": 0.032816,
+    "eth_btc_lean": "bullish"
+  },
+  "defi": {
+    "total_defi_tvl_usd": 59625826594.53,
+    "stablecoin_market_cap_usd": 281461670035.26,
+    "stablecoin_dominance_pct": 16.2864
+  },
+  "macro_news": {
+    "source": "finnhub",
+    "article_count_24h": 42,
+    "headlines": [
+      {
+        "headline": "Oil set for weekly gain on Middle East tanker attacks - Reuters",
+        "summary": "Oil set for weekly gain on Middle East tanker attacks\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5",
+        "published_at": "2026-12-18T20:23:40Z"
+      },
+      {
+        "headline": "Another hot IPO is fast-tracked into the Nasdaq 100 \u2014 plus, Micron moves up the AI food chain",
+        "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
+        "published_at": "2026-12-18T19:31:31Z"
+      },
+      {
+        "headline": "Bank stocks show signs off life after a bruising sell-off. What happened \u2014 and what's next",
+        "summary": "Is the bottom in for bank stocks? One can only hope.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/18/bank-stocks-show-signs-of-life-after-a-bruising-sell-off-what-happened-and-whats-next.html",
+        "published_at": "2026-12-18T18:57:20Z"
+      },
+      {
+        "headline": "Iran's economy is under siege, but resisting collapse - Reuters",
+        "summary": "Iran's economy is under siege, but resisting collapse\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHJCZkhaOTl3eGE0YVoyX0ZwLXhqd1UzaTcyblJnaFdiRFpuZVNkbEczRGtoWlNkaW1hS1JWMlk5aS1heDBpR3NtdHNPMEZSMllWZkt6MGg2UThrZkRWUk9zOGgxNDNncVJUVEFDUFk5YWoxXzZDcE5FdV9xaHlWdGU2YnQyMmt0a0lIT1VTMVlmMHRwRXBLU0UzRkRKY1NGRmpv?oc=5",
+        "published_at": "2026-12-18T18:22:31Z"
+      },
+      {
+        "headline": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
+        "summary": "Financials have gone nowhere for a year. Pollyanna would see that glass as half full.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/18/bank-stocks-appear-to-be-pricing-in-a-recession-setting-up-a-potentially-lucrative-trade.html",
+        "published_at": "2026-12-18T18:15:23Z"
+      },
+      {
+        "headline": "US issues Iran-related sanctions targeting petroleum and petrochemical products trade - Reuters",
+        "summary": "US issues Iran-related sanctions targeting petroleum and petrochemical products trade\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbmJPTjIxWmU2dDI3VzJOV2JURGM1TzZmdWJJVnZPZ1NMWWwxaGYzZm9sb3dDbHNHdTZHTWhhbXpYZmpFVHRMN0lsMXZxTWNRYUQ5NTYwNjdnSlNlOVo0cHBFMjNrNkt5bnQxZDZIbl9JUzFwSjE5NU1lWkJaSWJ1VE9sdmZ1aGZYVUtJNUFHaElrenFITDE1Y0VaeWE3UlBWb0F4Uncta2FXSkQ3RlNDYjdSRTl2MV9ScEQ1WVg2eVJSQ1R3ZjMwUA?oc=5",
+        "published_at": "2026-12-18T18:11:49Z"
+      },
+      {
+        "headline": "\u2018Avengers: Doomsday\u2019 is getting rough reviews. Here\u2019s why it's not hurting opening weekend",
+        "summary": "Disney's and Marvel's \"Avengers: Doomsday\" has been panned by critics, but that won't impact a record-breaking opening weekend, box office analysts say.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
+        "published_at": "2026-12-18T17:34:21Z"
+      },
+      {
+        "headline": "Eight nations call for end to attacks on commercial shipping after talks in Berlin - Reuters",
+        "summary": "Eight nations call for end to attacks on commercial shipping after talks in Berlin\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0tkWDgwcWFjV29qMDIyclZCM0RhQWt4MEZuV2lRZGxrOUp5YmlwYndPVWswaV9lUGl3Njc2U3NCTUZENTVvdXdad1FkQzYtZ1BITWhuLUZHd01FOWx6VFZTQ1BxYjkxSVlQazA4VERORExLNE01T0t6M0NhSnVCcUtVQ0I4a1BVYW5KS2tZSFNRWElreGhKRnoyeU1tV21RTjlhWDRR?oc=5",
+        "published_at": "2026-12-18T17:33:43Z"
+      },
+      {
+        "headline": "Notable deaths of 2026 - Reuters",
+        "summary": "Notable deaths of 2026\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0yUW5xcVV3THY0dG9xLVZwR0ZQaXBlV0U1Mm1wY2VVaHBYQktNU2xHdzhWRWpKZ0I3dXFNMHFFX3UtRDBDTmhJc1dTM1VwTFRsLU1OelFKcElpbjAzdXhJZndNSC1OZmxMc3J6SHkta29nZw?oc=5",
+        "published_at": "2026-12-18T17:15:41Z"
+      },
+      {
+        "headline": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+        "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+        "published_at": "2026-12-18T17:09:50Z"
+      }
+    ]
+  },
+  "macro": {
+    "dxy": 106.0793,
+    "dxy_lean": "bullish",
+    "dxy_source": "computed_ice_formula",
+    "dxy_calculation_note": "Computed from Alpha Vantage FX_DAILY closes (EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF) using ICE's published DXY formula. Null if any of the six FX pairs failed to fetch.",
+    "broad_dollar_index": 125.1602,
+    "broad_dollar_index_lean": "neutral",
+    "broad_dollar_index_note": "FRED DTWEXBGS (Nominal Broad U.S. Dollar Index, base Jan 2006=100) \u2014 a different, broader basket than ICE DXY. Not comparable in scale to dxy above.",
+    "spy_close": 719.14,
+    "spy_change_pct": 3.3024,
+    "spy_lean": "bullish",
+    "vix_close": 20.38,
+    "vix_lean": "neutral",
+    "coinbase_btc_price_usd": 45511.5,
+    "coinbase_premium_pct": -0.012083,
+    "coinbase_premium_lean": "neutral"
+  },
+  "tech_equities": {
+    "fetched_at": "2026-12-18T21:10:07 UTC",
+    "stocks": {
+      "NVDA": {
+        "close": 141.22,
+        "change_pct": 2.5042,
+        "prev_close": 137.77
+      },
+      "AMD": {
+        "close": 512.84,
+        "change_pct": 1.116,
+        "prev_close": 507.18
+      },
+      "TSM": {
+        "close": 355.06,
+        "change_pct": -0.5629,
+        "prev_close": 357.07
+      },
+      "SMCI": {
+        "close": 26.06,
+        "change_pct": 2.4371,
+        "prev_close": 25.44
+      },
+      "005930.KS": {
+        "close": null,
+        "change_pct": null,
+        "prev_close": null
+      },
+      "QQQ": {
+        "close": 677.9,
+        "change_pct": 1.5748,
+        "prev_close": 667.39
+      },
+      "SOXX": {
+        "close": 148.74,
+        "change_pct": -0.0269,
+        "prev_close": 148.78
+      }
+    },
+    "tech_sector_lean": "bullish"
+  },
+  "etf_flows": {
+    "source": "sosovalue",
+    "data_date": "2026-12-17",
+    "total_net_inflow_usd": -89352004.25,
+    "total_net_assets_usd": 52968532847.6,
+    "total_value_traded_usd": 2212769628.0,
+    "cum_net_inflow_usd": 49057111854.53,
+    "flow_lean": "bearish",
+    "fetch_note": null
+  },
+  "liquidation_map": {
+    "source": "binance_futures",
+    "window_hours": 24,
+    "band_pct": 5.0,
+    "btc_reference_price": 45517,
+    "liq_clusters_above_usd": null,
+    "liq_clusters_below_usd": null,
+    "liq_pressure_lean": null,
+    "liq_count_above": 0,
+    "liq_count_below": 0,
+    "fetch_note": null
+  },
+  "sentiment": {
+    "fear_greed_value": 6,
+    "fear_greed_label": "Extreme fear",
+    "fear_greed_lean": "bullish"
+  },
+  "news": {
+    "source": "rss",
+    "article_count_24h": 42,
+    "positive_count": 7,
+    "negative_count": 4,
+    "neutral_count": 31,
+    "sentiment_ratio": 0.1667,
+    "news_volume_lean": "bearish",
+    "news_spike": true,
+    "top_headlines": [
+      {
+        "title": "French Parliament passes 2027 budget without stablecoin swap tax",
+        "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-18T20:49:01+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Kalshi and five Native American tribes launch prediction-markets consortium",
+        "url": "https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187",
+        "published_at": "2026-12-18T20:48:09+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
+        "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-18T20:42:03+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
+        "url": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
+        "published_at": "2026-12-18T19:36:02+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "\u2018Serial liar\u2019: Witkoff and Justin Sun continue to clash over World Liberty\u2019s USD1 stablecoin",
+        "url": "https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171",
+        "published_at": "2026-12-18T18:06:12+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
+        "url": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
+        "published_at": "2026-12-18T17:52:03+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+        "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-18T17:40:44+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
+        "url": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
+        "published_at": "2026-12-18T17:08:44+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
+        "published_at": "2026-12-18T16:53:55+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "BNB Chain Wants Hong Kong\u2019s Tokenized Gold to Trade 24/7",
+        "url": "https://bitcoinist.com/bnb-chain-tokenized-gold-hong-kong/",
+        "published_at": "2026-12-18T15:17:50+00:00",
+        "source": "Bitcoinist.com",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      }
+    ]
+  },
+  "signal_summary": {
+    "signals_evaluated": 17,
+    "signals_available": 16,
+    "signals_null": 1,
+    "bullish_count": 6,
+    "bearish_count": 5,
+    "neutral_count": 5,
+    "overall_lean": "neutral",
+    "signals": {
+      "market_cap_direction_lean": "bearish",
+      "btc_dominance_lean": "neutral",
+      "altcoin_season_lean": "bullish",
+      "btc_direction_lean": "bearish",
+      "btc_funding_lean": "neutral",
+      "btc_ls_lean": "bearish",
+      "eth_btc_lean": "bullish",
+      "dxy_lean": "bullish",
+      "broad_dollar_index_lean": "neutral",
+      "spy_lean": "bullish",
+      "vix_lean": "neutral",
+      "fear_greed_lean": "bullish",
+      "news_volume_lean": "bearish",
+      "tech_sector_lean": "bullish",
+      "coinbase_premium_lean": "neutral",
+      "etf_flow_lean": "bearish",
+      "liq_pressure_lean": null
+    }
+  },
+  "fetch_errors": [
+    "Finnhub 005930.KS quote \u2014 HTTP 403",
+    "Binance BTC liquidation clusters \u2014 HTTP 404"
+  ]
+}
