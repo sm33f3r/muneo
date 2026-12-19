@@ -1,0 +1,430 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-12-19T21:10:09 UTC",
+    "report_type": "global",
+    "script_version": "2.0.0",
+    "schema_version": "3.0.0"
+  },
+  "market_structure": {
+    "total_market_cap_usd": 1769555794633.51,
+    "total_market_cap_change_24h_pct": -0.6039,
+    "total_volume_24h_usd": 52125154868.13,
+    "btc_dominance_pct": 53.4249,
+    "eth_dominance_pct": 10.7134,
+    "total2_usd": 824171798223.35,
+    "total3_usd": 634591848820.0,
+    "active_cryptocurrencies": 20702,
+    "altcoin_season_index": 79,
+    "altcoin_season_label": "altcoin_season",
+    "altcoin_season_lean": "bullish",
+    "altcoin_season_data_note": "Computed from 7d returns (CoinGecko free tier does not support 90d window)",
+    "top_gainers": [
+      {
+        "symbol": "USELESS",
+        "name": "Useless Coin",
+        "price_change_24h_pct": 22.171,
+        "price_usd": 0.111096,
+        "market_cap_usd": 111100219
+      },
+      {
+        "symbol": "GNO",
+        "name": "Gnosis",
+        "price_change_24h_pct": 21.2585,
+        "price_usd": 80.79,
+        "market_cap_usd": 213248779
+      },
+      {
+        "symbol": "MORPHO",
+        "name": "Morpho",
+        "price_change_24h_pct": 14.9968,
+        "price_usd": 1.72,
+        "market_cap_usd": 1221894050
+      },
+      {
+        "symbol": "HASH",
+        "name": "Provenance Blockchain",
+        "price_change_24h_pct": 13.9116,
+        "price_usd": 0.00637942,
+        "market_cap_usd": 392355646
+      },
+      {
+        "symbol": "ENA",
+        "name": "Ethena",
+        "price_change_24h_pct": 12.0423,
+        "price_usd": 0.132381,
+        "market_cap_usd": 1800117371
+      }
+    ],
+    "top_losers": [
+      {
+        "symbol": "O",
+        "name": "o1.exchange",
+        "price_change_24h_pct": -28.6676,
+        "price_usd": 0.564105,
+        "market_cap_usd": 90127986
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price_change_24h_pct": -11.4615,
+        "price_usd": 3.67,
+        "market_cap_usd": 1008605242
+      },
+      {
+        "symbol": "QRL",
+        "name": "Quantum Resistant Ledger",
+        "price_change_24h_pct": -11.2464,
+        "price_usd": 1.46,
+        "market_cap_usd": 114101994
+      },
+      {
+        "symbol": "PEARL",
+        "name": "Pearl",
+        "price_change_24h_pct": -7.5886,
+        "price_usd": 1.48,
+        "market_cap_usd": 610823518
+      },
+      {
+        "symbol": "DGAI",
+        "name": "DGrid AI",
+        "price_change_24h_pct": -5.1198,
+        "price_usd": 0.737592,
+        "market_cap_usd": 122600322
+      }
+    ]
+  },
+  "btc": {
+    "price_usd": 47015,
+    "price_change_24h_pct": 3.2993,
+    "price_change_7d_pct": -1.6634,
+    "market_cap_usd": 946137776215,
+    "volume_24h_usd": 21436035129,
+    "direction": "bullish",
+    "oi_usd": 5389312994.75,
+    "funding_rate_latest": 3.939e-05,
+    "funding_rate_7d_avg": 4.262809523809524e-05,
+    "funding_lean": "neutral",
+    "long_short_ratio": 1.8514,
+    "long_account_pct": 64.93,
+    "short_account_pct": 35.07,
+    "btc_ls_lean": "bearish"
+  },
+  "eth": {
+    "price_usd": 1556.24,
+    "price_change_24h_pct": 4.1035,
+    "price_change_7d_pct": 5.7988,
+    "market_cap_usd": 190258477277,
+    "volume_24h_usd": 9435047024,
+    "eth_btc_ratio": 0.033101,
+    "eth_btc_lean": "bullish"
+  },
+  "defi": {
+    "total_defi_tvl_usd": 60627312663.92,
+    "stablecoin_market_cap_usd": 280959471069.1,
+    "stablecoin_dominance_pct": 15.8774
+  },
+  "macro_news": {
+    "source": "finnhub",
+    "article_count_24h": 21,
+    "headlines": [
+      {
+        "headline": "Yemen's Houthis threaten Saudi ports after Ras Isa operation - Reuters",
+        "summary": "Yemen's Houthis threaten Saudi ports after Ras Isa operation\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZU1FZEtDTUFXOXFQR0JmN2d2aFpITTBtLTNrWTVQQ01ncld2WlhCSTF1NU91cGFGb3QyQnFlb0tIdzREY0lkSFVfNjlOdVFsOEtGQS13T1RJVEsxNEE1ekMyYl9uT2dmN1pwMFJiRlF0Q2k0V1prNHpVR0hhM1VGUUlRNnhwNG05Q2JiWWJtRXk5X2sxdzZGQVBPMXFDNS1hM1BoUl9BalM0ZkNQT29XOFJGZw?oc=5",
+        "published_at": "2026-12-19T19:47:32Z"
+      },
+      {
+        "headline": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+        "summary": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+        "published_at": "2026-12-19T18:19:58Z"
+      },
+      {
+        "headline": "Nvidia board consulted US national security officials before Huang's return - Reuters",
+        "summary": "Nvidia board consulted US national security officials before Huang's return\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5",
+        "published_at": "2026-12-19T15:58:27Z"
+      },
+      {
+        "headline": "Trump administration moves to send Israel nearly $7 billion in arms, officials say - Reuters",
+        "summary": "Trump administration moves to send Israel nearly $7 billion in arms, officials say\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWRvRlhkeXZvWVA0aWNmRmpuMXZsQ1RoM08yQmhWZFBoQXE4UGZaTjlsWHk0NWJhMWEwNWFmVWpob0pYbFg1TEFYN2Jla2ZMeWpTNGlWR0tySnJwdy1mUWo3ZHBFbVdvcHk4MkpHUGlDcHhKWkoyY3FfMU1XVzdRMGZTUThLY1J1TTJrTVVsbno4NG41dlBiZFpseXVTc1I0WW51MFFLZmtMZk9HRFlGalhYNy1GYk9DRkxydzI3Z3I?oc=5",
+        "published_at": "2026-12-19T15:53:20Z"
+      },
+      {
+        "headline": "You're not a bad person if you feel weird about a friend's big work win, says expert\u2014here's how to handle it",
+        "summary": "Friendship expert Anna Goldfarb shares her best advice for how to navigate complicated feelings about your friend's successes.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html",
+        "published_at": "2026-12-19T15:30:01Z"
+      },
+      {
+        "headline": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Reuters",
+        "summary": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
+        "published_at": "2026-12-19T15:26:28Z"
+      },
+      {
+        "headline": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region - Reuters",
+        "summary": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmdDTllhcWMwanVZY2xmUlF1OC1Nbm41WS05QTc3NVIzOTBXam5WbzNpanBwbElScHpySXZDNFB5R243QnduNTRXUzVBUm5DWUhLRjIwYTVwUXFZNy1TZS1POU43Y0Rfd1FoSjQzUmFUUjlZN3piU0dmY0JUYi1IWUZjdlVyWjV0d3NHWVQ2eUN6a3VfTHhxNUU4bTFNbFN2VTVqUjBJMk5aZkdCRENtVzdhdGRvUThfTFY4RE9saVh6VTFIZFBUSldtZ3o?oc=5",
+        "published_at": "2026-12-19T14:17:35Z"
+      },
+      {
+        "headline": "UN Security Council backs phased UNIFIL exit from Lebanon - Reuters",
+        "summary": "UN Security Council backs phased UNIFIL exit from Lebanon\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOGhDZnQ5SnRfSEVWRVA4ekhtXy1RWmNpMGxSbGt1aWp5dzZ6NFBsSWJUX05pWTNMZEY3NjFKQXlWTkVSVVMtXzhMcUlsY2pBMFp2SGt3WE9NRzRCc0dQQTZzOEE5M2c1VzZVMzJQMTBfQU12al9pYV81eHVXRTlvZUFEaWt2Qm91c3hQamlIa0hWX1MyZjYzdkpTNXVGU282NDc0NGlCcU5xdw?oc=5",
+        "published_at": "2026-12-19T14:02:39Z"
+      },
+      {
+        "headline": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
+        "summary": "CNBC Make It asked over 500 Gen Zers on the verge of turning 30 about whether \u201cadulthood\u201d looks anything like they thought it would.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/make-it/oldest-gen-zers-are-turning-30/",
+        "published_at": "2026-12-19T13:10:02Z"
+      },
+      {
+        "headline": "The mail carrier earning $44K a year who wants to be a TikTok star: 'If I have a shot at creating a fulfilling life, then I want to give it my all'",
+        "summary": "Katrina Richardson works as a USPS mail carrier and makes money creating content on the side.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/make-it/2026/12/19/the-mail-carrier-earning-44k-a-year-who-wants-to-be-a-tiktok-star.html",
+        "published_at": "2026-12-19T13:00:01Z"
+      }
+    ]
+  },
+  "macro": {
+    "dxy": 106.4441,
+    "dxy_lean": "bearish",
+    "dxy_source": "computed_ice_formula",
+    "dxy_calculation_note": "Computed from Alpha Vantage FX_DAILY closes (EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF) using ICE's published DXY formula. Null if any of the six FX pairs failed to fetch.",
+    "broad_dollar_index": 125.1602,
+    "broad_dollar_index_lean": "neutral",
+    "broad_dollar_index_note": "FRED DTWEXBGS (Nominal Broad U.S. Dollar Index, base Jan 2006=100) \u2014 a different, broader basket than ICE DXY. Not comparable in scale to dxy above.",
+    "spy_close": 727.39,
+    "spy_change_pct": 1.1472,
+    "spy_lean": "bullish",
+    "vix_close": 20.38,
+    "vix_lean": "neutral",
+    "coinbase_btc_price_usd": 47183.5,
+    "coinbase_premium_pct": 0.358396,
+    "coinbase_premium_lean": "bullish"
+  },
+  "tech_equities": {
+    "fetched_at": "2026-12-19T21:10:09 UTC",
+    "stocks": {
+      "NVDA": {
+        "close": 141.22,
+        "change_pct": 2.5042,
+        "prev_close": 137.77
+      },
+      "AMD": {
+        "close": 512.84,
+        "change_pct": 1.116,
+        "prev_close": 507.18
+      },
+      "TSM": {
+        "close": 355.06,
+        "change_pct": -0.5629,
+        "prev_close": 357.07
+      },
+      "SMCI": {
+        "close": 26.06,
+        "change_pct": 2.4371,
+        "prev_close": 25.44
+      },
+      "005930.KS": {
+        "close": null,
+        "change_pct": null,
+        "prev_close": null
+      },
+      "QQQ": {
+        "close": 677.9,
+        "change_pct": 1.5748,
+        "prev_close": 667.39
+      },
+      "SOXX": {
+        "close": 148.74,
+        "change_pct": -0.0269,
+        "prev_close": 148.78
+      }
+    },
+    "tech_sector_lean": "bullish"
+  },
+  "etf_flows": {
+    "source": "sosovalue",
+    "data_date": "2026-12-18",
+    "total_net_inflow_usd": 12551830.03,
+    "total_net_assets_usd": 52509380692.22,
+    "total_value_traded_usd": 1900215193.0,
+    "cum_net_inflow_usd": 49069663684.55,
+    "flow_lean": "bullish",
+    "fetch_note": null
+  },
+  "liquidation_map": {
+    "source": "binance_futures",
+    "window_hours": 24,
+    "band_pct": 5.0,
+    "btc_reference_price": 47015,
+    "liq_clusters_above_usd": null,
+    "liq_clusters_below_usd": null,
+    "liq_pressure_lean": null,
+    "liq_count_above": 0,
+    "liq_count_below": 0,
+    "fetch_note": null
+  },
+  "sentiment": {
+    "fear_greed_value": 7,
+    "fear_greed_label": "Extreme fear",
+    "fear_greed_lean": "bullish"
+  },
+  "news": {
+    "source": "rss",
+    "article_count_24h": 9,
+    "positive_count": 3,
+    "negative_count": 2,
+    "neutral_count": 4,
+    "sentiment_ratio": 0.3333,
+    "news_volume_lean": "bearish",
+    "news_spike": false,
+    "top_headlines": [
+      {
+        "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
+        "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+        "published_at": "2026-12-19T18:32:21+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+        "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+        "published_at": "2026-12-19T15:01:03+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Bitcoin\u2019s \u2018Waystone\u2019 quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
+        "url": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
+        "published_at": "2026-12-19T05:30:00+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
+        "url": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
+        "published_at": "2026-12-18T22:09:09+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Binance restricts KuCoin transactions following EU sanctions",
+        "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-18T22:05:48+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Here\u2019s what happened in crypto today",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-18T21:58:56+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Crypto Thefts Topped a Record $10 Billion in 2026\u2014With North Korea Behind Most of It",
+        "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+        "published_at": "2026-12-18T21:36:02+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Bittensor upgrades to quantum-resistant signatures with emergency \u2018kill switch\u2019",
+        "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-18T21:31:21+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
+        "url": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
+        "published_at": "2026-12-18T21:16:29+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      }
+    ]
+  },
+  "signal_summary": {
+    "signals_evaluated": 17,
+    "signals_available": 16,
+    "signals_null": 1,
+    "bullish_count": 8,
+    "bearish_count": 3,
+    "neutral_count": 5,
+    "overall_lean": "slight_bullish",
+    "signals": {
+      "market_cap_direction_lean": "neutral",
+      "btc_dominance_lean": "neutral",
+      "altcoin_season_lean": "bullish",
+      "btc_direction_lean": "bullish",
+      "btc_funding_lean": "neutral",
+      "btc_ls_lean": "bearish",
+      "eth_btc_lean": "bullish",
+      "dxy_lean": "bearish",
+      "broad_dollar_index_lean": "neutral",
+      "spy_lean": "bullish",
+      "vix_lean": "neutral",
+      "fear_greed_lean": "bullish",
+      "news_volume_lean": "bearish",
+      "tech_sector_lean": "bullish",
+      "coinbase_premium_lean": "bullish",
+      "etf_flow_lean": "bullish",
+      "liq_pressure_lean": null
+    }
+  },
+  "fetch_errors": [
+    "Finnhub 005930.KS quote \u2014 HTTP 403",
+    "Binance BTC liquidation clusters \u2014 HTTP 404"
+  ]
+}
