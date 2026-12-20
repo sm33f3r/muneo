@@ -1,0 +1,441 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-12-20T21:10:07 UTC",
+    "report_type": "global",
+    "script_version": "2.0.0",
+    "schema_version": "3.0.0"
+  },
+  "market_structure": {
+    "total_market_cap_usd": 1726647846371.27,
+    "total_market_cap_change_24h_pct": -5.0916,
+    "total_volume_24h_usd": 39485187849.6,
+    "btc_dominance_pct": 54.2116,
+    "eth_dominance_pct": 10.9272,
+    "total2_usd": 790603923089.13,
+    "total3_usd": 601929244100.32,
+    "active_cryptocurrencies": 20676,
+    "altcoin_season_index": 81,
+    "altcoin_season_label": "altcoin_season",
+    "altcoin_season_lean": "bullish",
+    "altcoin_season_data_note": "Computed from 7d returns (CoinGecko free tier does not support 90d window)",
+    "top_gainers": [
+      {
+        "symbol": "WTIC",
+        "name": "Energy Substantiation WTI Crude Oil",
+        "price_change_24h_pct": 2292.2461,
+        "price_usd": 1933.53,
+        "market_cap_usd": 229275226
+      },
+      {
+        "symbol": "SKYAI",
+        "name": "SkyAI",
+        "price_change_24h_pct": 53.2593,
+        "price_usd": 0.110072,
+        "market_cap_usd": 109893976
+      },
+      {
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price_change_24h_pct": 20.6229,
+        "price_usd": 0.054294,
+        "market_cap_usd": 438461806
+      },
+      {
+        "symbol": "USELESS",
+        "name": "Useless Coin",
+        "price_change_24h_pct": 18.4899,
+        "price_usd": 0.133584,
+        "market_cap_usd": 133576522
+      },
+      {
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "price_change_24h_pct": 11.5359,
+        "price_usd": 32.02,
+        "market_cap_usd": 1590023834
+      }
+    ],
+    "top_losers": [
+      {
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price_change_24h_pct": -39.5385,
+        "price_usd": 2.05,
+        "market_cap_usd": 1475029291
+      },
+      {
+        "symbol": "GNO",
+        "name": "Gnosis",
+        "price_change_24h_pct": -14.7306,
+        "price_usd": 69.16,
+        "market_cap_usd": 182559746
+      },
+      {
+        "symbol": "ONDO",
+        "name": "Ondo",
+        "price_change_24h_pct": -13.161,
+        "price_usd": 0.192727,
+        "market_cap_usd": 938451114
+      },
+      {
+        "symbol": "ICNT",
+        "name": "Impossible Cloud Network Token",
+        "price_change_24h_pct": -10.5055,
+        "price_usd": 0.494221,
+        "market_cap_usd": 125040993
+      },
+      {
+        "symbol": "MWC",
+        "name": "MimbleWimbleCoin",
+        "price_change_24h_pct": -9.8271,
+        "price_usd": 9.35,
+        "market_cap_usd": 103093184
+      }
+    ]
+  },
+  "btc": {
+    "price_usd": 46654,
+    "price_change_24h_pct": -1.1548,
+    "price_change_7d_pct": -2.8423,
+    "market_cap_usd": 938852446985,
+    "volume_24h_usd": 16384184348,
+    "direction": "bearish",
+    "oi_usd": 5218645152.69,
+    "funding_rate_latest": -1.559e-05,
+    "funding_rate_7d_avg": 5.002761904761905e-05,
+    "funding_lean": "neutral",
+    "long_short_ratio": 2.2175,
+    "long_account_pct": 68.92,
+    "short_account_pct": 31.08,
+    "btc_ls_lean": "bearish"
+  },
+  "eth": {
+    "price_usd": 1548.11,
+    "price_change_24h_pct": -0.6031,
+    "price_change_7d_pct": 4.6118,
+    "market_cap_usd": 189361206896,
+    "volume_24h_usd": 6148497926,
+    "eth_btc_ratio": 0.033183,
+    "eth_btc_lean": "bullish"
+  },
+  "defi": {
+    "total_defi_tvl_usd": 60184976702.93,
+    "stablecoin_market_cap_usd": 281098130507.01,
+    "stablecoin_dominance_pct": 16.28
+  },
+  "macro_news": {
+    "source": "finnhub",
+    "article_count_24h": 30,
+    "headlines": [
+      {
+        "headline": "One killed after Hezbollah stages largest anti-government rally yet in Beirut - Reuters",
+        "summary": "One killed after Hezbollah stages largest anti-government rally yet in Beirut\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5",
+        "published_at": "2026-12-20T19:42:20Z"
+      },
+      {
+        "headline": "US defense spending bill stalls in Senate, leaving it for Democratic-controlled Congress - Reuters",
+        "summary": "US defense spending bill stalls in Senate, leaving it for Democratic-controlled Congress\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjZyX0xhaDlVaGpVVXJySktPcElnR3p4T09BMXluVEY0cUZsYm1QNkgzMDJlemFDUzFTMTdFVG5XenBGLXN5d1RHSVYyUG1WUDhJcV8tNXVrR1NwSU92dE5MMlFWNnZhNVkwUkRBMUdYSUltTV9uTFl2VnJuLVlaQlV2RjJWeXpEZ2ZfMjQ5RUtIME1KYWdITXZ6cV8tM0VWT0RGSFNB?oc=5",
+        "published_at": "2026-12-20T18:43:18Z"
+      },
+      {
+        "headline": "Yemen's Houthis hit Saudi gas company with drone - Reuters",
+        "summary": "Yemen's Houthis hit Saudi gas company with drone\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5",
+        "published_at": "2026-12-20T18:20:37Z"
+      },
+      {
+        "headline": "3 big things we're watching in the holiday-shortened trading week ahead",
+        "summary": "The Fed's preferred inflation gauge is due out. Plus, we'll get updates on the housing and labor markets.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html",
+        "published_at": "2026-12-20T18:18:35Z"
+      },
+      {
+        "headline": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+        "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+        "published_at": "2026-12-20T17:39:54Z"
+      },
+      {
+        "headline": "Iraqi, Kurdish authorities strike international borders deal after tensions - Reuters",
+        "summary": "Iraqi, Kurdish authorities strike international borders deal after tensions\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaUMzOXhEdVE3RE1jWERHZWNTRGFoM3VXZ0tYbkNPX3dKUmU2OXU4WjdfN0lTSUQtam1FNks3c1h4N1piU1FFQXpYNTJxMFZSQnBpNDk2eEhaUUtzWUJ1SkVOVDlEZ3lNZmRUZFh4aUVMdmFvOG0tTFQ4ODhhMmp5ZWVBR0xBTTUzUlJ6MmhfMVNpVHJtaGQzd0lRanVjRHZWbUNWQVItdktjSXJJdkNPdlhJVDBfNm84LTktbGpFb3VzNXFN?oc=5",
+        "published_at": "2026-12-20T17:30:12Z"
+      },
+      {
+        "headline": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent - Reuters",
+        "summary": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
+        "published_at": "2026-12-20T16:56:44Z"
+      },
+      {
+        "headline": "Two killed in vehicle explosion near Iran's capital - Reuters",
+        "summary": "Two killed in vehicle explosion near Iran's capital\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOemptMHBQTGRmbUQ2VUU0SE1Kb3lkbEtlTGJIUzlFRDNGVTJ5TWRXMTFYSlpKVTJtM0stb3RrUjFmV0RMRHBZaWJDSnNrV1Q5ejZyZ0l3UlVacTd1bjdmandBNU1tdUhGVlc4WW5vZjJvdFNnZ1B0bGhZeTNhdTQ2OWJ6QnlPU0JQXzAxUExkamE2bW9DWEEwalpOWVBPQ1RyTGFF?oc=5",
+        "published_at": "2026-12-20T16:08:03Z"
+      },
+      {
+        "headline": "Pakistan says four nationals killed in Iran - Reuters",
+        "summary": "Pakistan says four nationals killed in Iran\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOejJiM2ZJREVSaUJJN3FPZFlwVW5qLTREMWJTTTZqRlM1Si1kSXNFYmJLLUlkSVlFVG00c2NvQ0JHM19JNGZWTlA3Vk5BWVNLYzM2c0hTdnhHNVNUeVY4QjZGQWY2LTRRTnJrU1llUF9WMjRKclhHbEdMSlFjUjhqdkRaX25HQ2xTZlhiS3VDQUo1UHBEc0VyakRWZw?oc=5",
+        "published_at": "2026-12-20T15:47:30Z"
+      },
+      {
+        "headline": "Two oil tankers struck by drone at Iraq's Basra ports, say sources - Reuters",
+        "summary": "Two oil tankers struck by drone at Iraq's Basra ports, say sources\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlhmNk1pa1ZxNzlUQXlJaXNCQTNJZmJFODlkZ2twVFhQYzdSWG0xX3c3UkJHOWZ3cHhSWEJNU0M4TjZ6dFlhM056dVhKNlRvelZBMC05WVhVYkNSOVZWVkp0TmVrWEtCRFF5VS1RZUpWdW1BUWE0RUc2ZmhRX3RCZG5td0diWXdoWnpyOEhvV24xUm1lVnVwTWdyckR4cXVib3lmQ1Z0OC1oYnhKTk5JenU0Q01WZw?oc=5",
+        "published_at": "2026-12-20T15:02:52Z"
+      }
+    ]
+  },
+  "macro": {
+    "dxy": 106.4441,
+    "dxy_lean": "bearish",
+    "dxy_source": "computed_ice_formula",
+    "dxy_calculation_note": "Computed from Alpha Vantage FX_DAILY closes (EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF) using ICE's published DXY formula. Null if any of the six FX pairs failed to fetch.",
+    "broad_dollar_index": 125.1602,
+    "broad_dollar_index_lean": "neutral",
+    "broad_dollar_index_note": "FRED DTWEXBGS (Nominal Broad U.S. Dollar Index, base Jan 2006=100) \u2014 a different, broader basket than ICE DXY. Not comparable in scale to dxy above.",
+    "spy_close": 727.39,
+    "spy_change_pct": 1.1472,
+    "spy_lean": "bullish",
+    "vix_close": 20.38,
+    "vix_lean": "neutral",
+    "coinbase_btc_price_usd": 46649.59,
+    "coinbase_premium_pct": -0.009453,
+    "coinbase_premium_lean": "neutral"
+  },
+  "tech_equities": {
+    "fetched_at": "2026-12-20T21:10:07 UTC",
+    "stocks": {
+      "NVDA": {
+        "close": 141.22,
+        "change_pct": 2.5042,
+        "prev_close": 137.77
+      },
+      "AMD": {
+        "close": 512.84,
+        "change_pct": 1.116,
+        "prev_close": 507.18
+      },
+      "TSM": {
+        "close": 355.06,
+        "change_pct": -0.5629,
+        "prev_close": 357.07
+      },
+      "SMCI": {
+        "close": 26.06,
+        "change_pct": 2.4371,
+        "prev_close": 25.44
+      },
+      "005930.KS": {
+        "close": null,
+        "change_pct": null,
+        "prev_close": null
+      },
+      "QQQ": {
+        "close": 677.9,
+        "change_pct": 1.5748,
+        "prev_close": 667.39
+      },
+      "SOXX": {
+        "close": 148.74,
+        "change_pct": -0.0269,
+        "prev_close": 148.78
+      }
+    },
+    "tech_sector_lean": "bullish"
+  },
+  "etf_flows": {
+    "source": "sosovalue",
+    "data_date": "2026-12-18",
+    "total_net_inflow_usd": 12551830.03,
+    "total_net_assets_usd": 52509380692.22,
+    "total_value_traded_usd": 1900215193.0,
+    "cum_net_inflow_usd": 49069663684.55,
+    "flow_lean": "bullish",
+    "fetch_note": null
+  },
+  "liquidation_map": {
+    "source": "binance_futures",
+    "window_hours": 24,
+    "band_pct": 5.0,
+    "btc_reference_price": 46654,
+    "liq_clusters_above_usd": null,
+    "liq_clusters_below_usd": null,
+    "liq_pressure_lean": null,
+    "liq_count_above": 0,
+    "liq_count_below": 0,
+    "fetch_note": null
+  },
+  "sentiment": {
+    "fear_greed_value": 8,
+    "fear_greed_label": "Extreme fear",
+    "fear_greed_lean": "bullish"
+  },
+  "news": {
+    "source": "rss",
+    "article_count_24h": 16,
+    "positive_count": 3,
+    "negative_count": 2,
+    "neutral_count": 11,
+    "sentiment_ratio": 0.1875,
+    "news_volume_lean": "bearish",
+    "news_spike": false,
+    "top_headlines": [
+      {
+        "title": "Hodler\u2019s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+        "url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-20T19:00:00+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of \u2018systemic risk\u2019",
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
+        "published_at": "2026-12-20T18:12:08+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+        "url": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
+        "published_at": "2026-12-20T15:01:04+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
+        "url": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
+        "published_at": "2026-12-20T14:53:50+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Can Bitcoin Hit $50,000 Again? Why the 50% Odds Are Hard to Verify",
+        "url": "https://bitcoinist.com/bitcoin-price-50000-year-end-odds/",
+        "published_at": "2026-12-20T14:15:06+00:00",
+        "source": "Bitcoinist.com",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "How the fight against financial crime is helping criminals",
+        "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-20T14:00:00+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Bitcoin Lost 31% in 3 Days. Then Came the Bank Collapse Warning",
+        "url": "https://bitcoinist.com/bitcoin-bank-collapse-warning/",
+        "published_at": "2026-12-20T13:45:50+00:00",
+        "source": "Bitcoinist.com",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Here\u2019s what happened in crypto today",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-20T12:15:00+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Microsoft accelerates post-quantum encryption development: Reuters",
+        "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-20T11:53:00+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Tornado Cash\u2019s $118 Million Exodus Leaves $368 Million Exposed",
+        "url": "https://bitcoinist.com/tornado-cash-bn254-118-million-outflows/",
+        "published_at": "2026-12-20T09:08:38+00:00",
+        "source": "Bitcoinist.com",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      }
+    ]
+  },
+  "signal_summary": {
+    "signals_evaluated": 17,
+    "signals_available": 16,
+    "signals_null": 1,
+    "bullish_count": 6,
+    "bearish_count": 5,
+    "neutral_count": 5,
+    "overall_lean": "neutral",
+    "signals": {
+      "market_cap_direction_lean": "bearish",
+      "btc_dominance_lean": "neutral",
+      "altcoin_season_lean": "bullish",
+      "btc_direction_lean": "bearish",
+      "btc_funding_lean": "neutral",
+      "btc_ls_lean": "bearish",
+      "eth_btc_lean": "bullish",
+      "dxy_lean": "bearish",
+      "broad_dollar_index_lean": "neutral",
+      "spy_lean": "bullish",
+      "vix_lean": "neutral",
+      "fear_greed_lean": "bullish",
+      "news_volume_lean": "bearish",
+      "tech_sector_lean": "bullish",
+      "coinbase_premium_lean": "neutral",
+      "etf_flow_lean": "bullish",
+      "liq_pressure_lean": null
+    }
+  },
+  "fetch_errors": [
+    "Finnhub 005930.KS quote \u2014 HTTP 403",
+    "Binance BTC liquidation clusters \u2014 HTTP 404"
+  ]
+}
