@@ -1,0 +1,441 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-12-21T21:10:09 UTC",
+    "report_type": "global",
+    "script_version": "2.0.0",
+    "schema_version": "3.0.0"
+  },
+  "market_structure": {
+    "total_market_cap_usd": 1699861491767.45,
+    "total_market_cap_change_24h_pct": -4.5909,
+    "total_volume_24h_usd": 55854252656.7,
+    "btc_dominance_pct": 53.0037,
+    "eth_dominance_pct": 10.6154,
+    "total2_usd": 798871441421.13,
+    "total3_usd": 618424596428.04,
+    "active_cryptocurrencies": 20649,
+    "altcoin_season_index": 79,
+    "altcoin_season_label": "altcoin_season",
+    "altcoin_season_lean": "bullish",
+    "altcoin_season_data_note": "Computed from 7d returns (CoinGecko free tier does not support 90d window)",
+    "top_gainers": [
+      {
+        "symbol": "HASH",
+        "name": "Provenance Blockchain",
+        "price_change_24h_pct": 7.9005,
+        "price_usd": 0.00644137,
+        "market_cap_usd": 396808673
+      },
+      {
+        "symbol": "BTT",
+        "name": "BitTorrent",
+        "price_change_24h_pct": 4.0169,
+        "price_usd": 3.92422e-07,
+        "market_cap_usd": 379995587
+      },
+      {
+        "symbol": "APEPE",
+        "name": "Ape and Pepe",
+        "price_change_24h_pct": 3.933,
+        "price_usd": 1.69e-06,
+        "market_cap_usd": 354260212
+      },
+      {
+        "symbol": "STABLE",
+        "name": "\u200b\u200bStable",
+        "price_change_24h_pct": 3.7886,
+        "price_usd": 0.01201122,
+        "market_cap_usd": 216808214
+      },
+      {
+        "symbol": "STRCX",
+        "name": "Strategy PP Variable xStock",
+        "price_change_24h_pct": 3.7848,
+        "price_usd": 96.76,
+        "market_cap_usd": 96499190
+      }
+    ],
+    "top_losers": [
+      {
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price_change_24h_pct": -20.2202,
+        "price_usd": 1.65,
+        "market_cap_usd": 1181181254
+      },
+      {
+        "symbol": "ONDO",
+        "name": "Ondo",
+        "price_change_24h_pct": -18.9476,
+        "price_usd": 0.156021,
+        "market_cap_usd": 759843188
+      },
+      {
+        "symbol": "MWC",
+        "name": "MimbleWimbleCoin",
+        "price_change_24h_pct": -13.5905,
+        "price_usd": 8.08,
+        "market_cap_usd": 89080892
+      },
+      {
+        "symbol": "USELESS",
+        "name": "Useless Coin",
+        "price_change_24h_pct": -12.9622,
+        "price_usd": 0.116341,
+        "market_cap_usd": 116327310
+      },
+      {
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price_change_24h_pct": -12.7029,
+        "price_usd": 0.097453,
+        "market_cap_usd": 885519400
+      }
+    ]
+  },
+  "btc": {
+    "price_usd": 44858,
+    "price_change_24h_pct": -3.8486,
+    "price_change_7d_pct": -4.4534,
+    "market_cap_usd": 902934975642,
+    "volume_24h_usd": 22581889301,
+    "direction": "bearish",
+    "oi_usd": 5264877505.4,
+    "funding_rate_latest": 4.443e-05,
+    "funding_rate_7d_avg": 5.370285714285714e-05,
+    "funding_lean": "neutral",
+    "long_short_ratio": 3.0048,
+    "long_account_pct": 75.03,
+    "short_account_pct": 24.97,
+    "btc_ls_lean": "bearish"
+  },
+  "eth": {
+    "price_usd": 1474.8,
+    "price_change_24h_pct": -4.7305,
+    "price_change_7d_pct": 1.6078,
+    "market_cap_usd": 180424615814,
+    "volume_24h_usd": 8280413816,
+    "eth_btc_ratio": 0.032877,
+    "eth_btc_lean": "bullish"
+  },
+  "defi": {
+    "total_defi_tvl_usd": 58370480418.27,
+    "stablecoin_market_cap_usd": 280956320417.53,
+    "stablecoin_dominance_pct": 16.5282
+  },
+  "macro_news": {
+    "source": "finnhub",
+    "article_count_24h": 51,
+    "headlines": [
+      {
+        "headline": "US lender Capital One to buy Cars.com in $993 million auto-finance push - Reuters",
+        "summary": "US lender Capital One to buy Cars.com in $993 million auto-finance push\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc1VxZ0xxd0RsTkN4NERYQTBHUVhwRHRMRUFzcmhHSkRYQ3FHa2dyRVRCWDg0dVczbmxuSGhwTHJMN2tEcXlmMEFvLXZDRWt2LXJZNmhCLXBhZnY4SFlpSGI1UDJid3hkQmp3dC1jX3dOanMyNEl4TGlWc0hYZEtfdXZMelFGczh4cDIzcUpodWJodWVoMkFZaUNmWVppS21kcUotTDdNQkJKMklhd1gxaUwydngtNXA0RHhz?oc=5",
+        "published_at": "2026-12-21T20:19:03Z"
+      },
+      {
+        "headline": "The market looks to make it four in a row \u2014 plus, Amazon lets an outside AI agent in",
+        "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html",
+        "published_at": "2026-12-21T20:03:45Z"
+      },
+      {
+        "headline": "Macron suggests new multinational mission in Lebanon after UNIFIL withdrawal - Reuters",
+        "summary": "Macron suggests new multinational mission in Lebanon after UNIFIL withdrawal\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYkpUWW9OSTFvaWJnNHFGY3F3MGRMa0FfUFhmLUNxWEpwTlRrdEtPcm9takxqV2xjbWQ2LWVCTkNPMXVlM3pJTUN0ZEVGVHRRbmY4NTJFS1dBRjB2SHJkdW9Rc0JyRlBmMFJzMTVsTTRaRzZSNWxTS0JTVFcwbDRobGJHZTFmeGdnMjFQNWFVWkR6aGI2anVvR01QVW1EMUdoSFR3NzN6d2NzeFdUTDZuREFoQWw?oc=5",
+        "published_at": "2026-12-21T19:57:10Z"
+      },
+      {
+        "headline": "Anthropic launches Claude 5.6 models with tighter safeguards - Reuters",
+        "summary": "Anthropic launches Claude 5.6 models with tighter safeguards\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa1JwZjcybVR4enMxUXpNS0xrbExRbTdkUmpfOUotVWc2aXVFUFQ1U1RYUTMyREVBOTZORTFZSUZjbFRxOEVaYjM5aEwyZTF1NENQdHZ6MEo5LVhfYWw4TERId2dZc2JFM1VobGVHc0R3SVRpY05UdEhMeWRWYm5XYmF4ZDFyR3NoMzhfR3J5RUsyRS16QnBoOUF0bF9RTEFkd29LUWhYZmhWZw?oc=5",
+        "published_at": "2026-12-21T19:39:43Z"
+      },
+      {
+        "headline": "Wall Street higher as investors eye AI, inflation risks - Reuters",
+        "summary": "Wall Street higher as investors eye AI, inflation risks\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
+        "published_at": "2026-12-21T18:51:56Z"
+      },
+      {
+        "headline": "Oil prices choppy as market assesses Middle East attacks and supply expectations - Reuters",
+        "summary": "Oil prices choppy as market assesses Middle East attacks and supply expectations\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
+        "published_at": "2026-12-21T18:46:17Z"
+      },
+      {
+        "headline": "US defense spending bill stalls in Senate, leaving it for Democratic-controlled Congress - Reuters",
+        "summary": "US defense spending bill stalls in Senate, leaving it for Democratic-controlled Congress\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjZyX0xhaDlVaGpVVXJySktPcElnR3p4T09BMXluVEY0cUZsYm1QNkgzMDJlemFDUzFTMTdFVG5XenBGLXN5d1RHSVYyUG1WUDhJcV8tNXVrR1NwSU92dE5MMlFWNnZhNVkwUkRBMUdYSUltTV9uTFl2VnJuLVlaQlV2RjJWeXpEZ2ZfMjQ5RUtIME1KYWdITXZ6cV8tM0VWT0RGSFNB?oc=5",
+        "published_at": "2026-12-21T17:37:47Z"
+      },
+      {
+        "headline": "Ukraine's Zelenskiy could face new challenge from rival Zaluzhnyi - Reuters",
+        "summary": "Ukraine's Zelenskiy could face new challenge from rival Zaluzhnyi\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS0Q3b3FVZkVlWUdyV19SbmJZMHllWUt2ckswRlNTLTIwVmpOYllheEpJNUNVcjZwV1d3cXFCbUh1bGRnWHF1RHhBUUdaVjBsV3NrLVJQUEJBcUh4YnZKMG5NZGJrTWc4YTdNa3ZMUTRoNDdwUHNFY2x5UnV0dW4yZXlRNVlqb2lPX3VEVjc0NlRSb0JxMGNmZ0dUZlBxOVd3R2o5YVFRbS1UTHgz?oc=5",
+        "published_at": "2026-12-21T17:19:01Z"
+      },
+      {
+        "headline": "Investors sue Australian data centre developer NextDC over 42% share price crash - Reuters",
+        "summary": "Investors sue Australian data centre developer NextDC over 42% share price crash\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxON3JlaHVJczRJQldqczN2VkhHRXU5MXBnUEExTlNLdEF1dlpzaWtwS1hQdF9qNFIxTlZaZkJySXBfem9tUzhCOXdVRDJFeThzOG1TQnlmVXRxdU9hTU1YRkctQjltWkZ2anZiTFRqNGlKN2psMkxfOFVVeloxZkFoT2ZJM1ZYWHhHYjlmVnczdHJJZ0JaVS1SNXM1UFBmbXAyR3NEd2VXYTlxVlpsWkV3dHkxMEFFcGowNHVBM2w5dGh5dEh2c3MwUmIwTGo?oc=5",
+        "published_at": "2026-12-21T17:03:53Z"
+      },
+      {
+        "headline": "Another record wave of borrowing could shake global markets in 2027 - Reuters",
+        "summary": "Another record wave of borrowing could shake global markets in 2027\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTGZuNURSOF9IbFVuU3Y0bmZEZ3U2eXRrazJsdDBLNWJXRTZRWWFQdHZYVU1UWEVXSHAza08wUEVudTBYMkVTVW5mU2N3MmM0cVBlNFp4Q1ItSnlGNTlwVWxERFJaaURsMDYyTkxieF9HSEpHTFl2UGJWd0xwNHZNWXV5MURZV1hvVnpzOWZLWXBxcmptUHpCZDhYcWxfdHh5Rk01alp2RjFZd3hZTnFSekhYekM?oc=5",
+        "published_at": "2026-12-21T17:02:49Z"
+      }
+    ]
+  },
+  "macro": {
+    "dxy": 106.4441,
+    "dxy_lean": "bearish",
+    "dxy_source": "computed_ice_formula",
+    "dxy_calculation_note": "Computed from Alpha Vantage FX_DAILY closes (EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF) using ICE's published DXY formula. Null if any of the six FX pairs failed to fetch.",
+    "broad_dollar_index": 125.1602,
+    "broad_dollar_index_lean": "neutral",
+    "broad_dollar_index_note": "FRED DTWEXBGS (Nominal Broad U.S. Dollar Index, base Jan 2006=100) \u2014 a different, broader basket than ICE DXY. Not comparable in scale to dxy above.",
+    "spy_close": 727.39,
+    "spy_change_pct": 1.1472,
+    "spy_lean": "bullish",
+    "vix_close": 17.39,
+    "vix_lean": "bullish",
+    "coinbase_btc_price_usd": 44861.14,
+    "coinbase_premium_pct": 0.007,
+    "coinbase_premium_lean": "neutral"
+  },
+  "tech_equities": {
+    "fetched_at": "2026-12-21T21:10:09 UTC",
+    "stocks": {
+      "NVDA": {
+        "close": 141.4681,
+        "change_pct": 0.1757,
+        "prev_close": 141.22
+      },
+      "AMD": {
+        "close": 504.94,
+        "change_pct": -1.5404,
+        "prev_close": 512.84
+      },
+      "TSM": {
+        "close": 358.04,
+        "change_pct": 0.8393,
+        "prev_close": 355.06
+      },
+      "SMCI": {
+        "close": 26.45,
+        "change_pct": 1.4965,
+        "prev_close": 26.06
+      },
+      "005930.KS": {
+        "close": null,
+        "change_pct": null,
+        "prev_close": null
+      },
+      "QQQ": {
+        "close": 677.99,
+        "change_pct": 0.0133,
+        "prev_close": 677.9
+      },
+      "SOXX": {
+        "close": 147.52,
+        "change_pct": -0.8202,
+        "prev_close": 148.74
+      }
+    },
+    "tech_sector_lean": "neutral"
+  },
+  "etf_flows": {
+    "source": "sosovalue",
+    "data_date": "2026-12-18",
+    "total_net_inflow_usd": 12551830.03,
+    "total_net_assets_usd": 52509380692.22,
+    "total_value_traded_usd": 1900215193.0,
+    "cum_net_inflow_usd": 49069663684.55,
+    "flow_lean": "bullish",
+    "fetch_note": null
+  },
+  "liquidation_map": {
+    "source": "binance_futures",
+    "window_hours": 24,
+    "band_pct": 5.0,
+    "btc_reference_price": 44858,
+    "liq_clusters_above_usd": null,
+    "liq_clusters_below_usd": null,
+    "liq_pressure_lean": null,
+    "liq_count_above": 0,
+    "liq_count_below": 0,
+    "fetch_note": null
+  },
+  "sentiment": {
+    "fear_greed_value": 7,
+    "fear_greed_label": "Extreme fear",
+    "fear_greed_lean": "bullish"
+  },
+  "news": {
+    "source": "rss",
+    "article_count_24h": 44,
+    "positive_count": 5,
+    "negative_count": 8,
+    "neutral_count": 31,
+    "sentiment_ratio": 0.1136,
+    "news_volume_lean": "bearish",
+    "news_spike": true,
+    "top_headlines": [
+      {
+        "title": "AI models cast doubt on agentic payments gaining traction in 2027",
+        "url": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-21T21:00:29+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "JPMorgan extends blockchain deposit services to Japanese lenders",
+        "url": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-21T20:38:35+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "House passes bill banning prediction market bets on war and death, sending it to Trump\u2019s desk",
+        "url": "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425",
+        "published_at": "2026-12-21T20:33:31+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Sei Approves Quantum Upgrade Without Forcing Holders to Move Funds",
+        "url": "https://bitcoinist.com/sei-quantum-upgrade-wallet-addresses/",
+        "published_at": "2026-12-21T20:25:12+00:00",
+        "source": "Bitcoinist.com",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Coinbase Vendor Breach Exposes ID Numbers and Links to Customer Selfies",
+        "url": "https://bitcoinist.com/coinbase-vendor-breach-id-numbers-selfies/",
+        "published_at": "2026-12-21T20:02:03+00:00",
+        "source": "Bitcoinist.com",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
+        "url": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-21T19:25:26+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Stellar Has $6 Billion in Tokenized Assets but XLM Still Can\u2019t Hold $0.12",
+        "url": "https://bitcoinist.com/xlm-price-stellar-tokenized-assets/",
+        "published_at": "2026-12-21T19:05:10+00:00",
+        "source": "Bitcoinist.com",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Top 10 Best-Performing Crypto Assets of 2026",
+        "url": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
+        "published_at": "2026-12-21T19:01:03+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
+        "url": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-21T18:26:41+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Solana Has Lost $60 Three Times. Can SOL Hold It by Year End?",
+        "url": "https://bitcoinist.com/solana-price-prediction-60-december/",
+        "published_at": "2026-12-21T18:13:09+00:00",
+        "source": "Bitcoinist.com",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      }
+    ]
+  },
+  "signal_summary": {
+    "signals_evaluated": 17,
+    "signals_available": 16,
+    "signals_null": 1,
+    "bullish_count": 6,
+    "bearish_count": 5,
+    "neutral_count": 5,
+    "overall_lean": "neutral",
+    "signals": {
+      "market_cap_direction_lean": "bearish",
+      "btc_dominance_lean": "neutral",
+      "altcoin_season_lean": "bullish",
+      "btc_direction_lean": "bearish",
+      "btc_funding_lean": "neutral",
+      "btc_ls_lean": "bearish",
+      "eth_btc_lean": "bullish",
+      "dxy_lean": "bearish",
+      "broad_dollar_index_lean": "neutral",
+      "spy_lean": "bullish",
+      "vix_lean": "bullish",
+      "fear_greed_lean": "bullish",
+      "news_volume_lean": "bearish",
+      "tech_sector_lean": "neutral",
+      "coinbase_premium_lean": "neutral",
+      "etf_flow_lean": "bullish",
+      "liq_pressure_lean": null
+    }
+  },
+  "fetch_errors": [
+    "Finnhub 005930.KS quote \u2014 HTTP 403",
+    "Binance BTC liquidation clusters \u2014 HTTP 404"
+  ]
+}
