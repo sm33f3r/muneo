@@ -1,10 +1,10 @@
 {
   "token": "SOL",
-  "generated_at": "2026-12-21T09:00:37 UTC",
+  "generated_at": "2026-12-21T09:01:10 UTC",
   "schema_version": "1.0.0",
-  "total_periods": 16,
-  "weekly_count": 9,
-  "monthly_count": 4,
+  "total_periods": 14,
+  "weekly_count": 8,
+  "monthly_count": 3,
   "quarterly_count": 3,
   "most_recent_weekly": {
     "period_id": "2026-W51",
@@ -55,18 +55,6 @@
         "close_usd": 81.88,
         "price_change_pct": -11.0097,
         "filename": "weekly_2026_W13.json"
-      },
-      {
-        "period_id": "2026-W44",
-        "period_type": "weekly",
-        "start_date": "2026-10-26",
-        "end_date": "2026-11-01",
-        "data_quality": "complete",
-        "overall_lean": "neutral",
-        "signals_available": 14,
-        "close_usd": 94.42,
-        "price_change_pct": -6.1338,
-        "filename": "weekly_2026_W44.json"
       },
       {
         "period_id": "2026-W45",
@@ -154,18 +142,6 @@
       }
     ],
     "monthly": [
-      {
-        "period_id": "2026-M09",
-        "period_type": "monthly",
-        "start_date": "2026-08-31",
-        "end_date": "2026-09-27",
-        "data_quality": "complete",
-        "overall_lean": "neutral",
-        "signals_available": 14,
-        "close_usd": 122.83,
-        "price_change_pct": 18.2194,
-        "filename": "monthly_2026_M09.json"
-      },
       {
         "period_id": "2026-M10",
         "period_type": "monthly",
