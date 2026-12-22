@@ -1,0 +1,441 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-12-22T21:10:10 UTC",
+    "report_type": "global",
+    "script_version": "2.0.0",
+    "schema_version": "3.0.0"
+  },
+  "market_structure": {
+    "total_market_cap_usd": 1775887996946.58,
+    "total_market_cap_change_24h_pct": 1.144,
+    "total_volume_24h_usd": 62672162179.81,
+    "btc_dominance_pct": 53.828,
+    "eth_dominance_pct": 10.5781,
+    "total2_usd": 819962772262.07,
+    "total3_usd": 632107937945.52,
+    "active_cryptocurrencies": 20648,
+    "altcoin_season_index": 36,
+    "altcoin_season_label": "neutral",
+    "altcoin_season_lean": "neutral",
+    "altcoin_season_data_note": "Computed from 7d returns (CoinGecko free tier does not support 90d window)",
+    "top_gainers": [
+      {
+        "symbol": "SKYAI",
+        "name": "SkyAI",
+        "price_change_24h_pct": 113.4326,
+        "price_usd": 0.130922,
+        "market_cap_usd": 131084464
+      },
+      {
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "price_change_24h_pct": 17.9056,
+        "price_usd": 732.01,
+        "market_cap_usd": 12495947048
+      },
+      {
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price_change_24h_pct": 10.7699,
+        "price_usd": 0.053862,
+        "market_cap_usd": 434657912
+      },
+      {
+        "symbol": "APEPE",
+        "name": "Ape and Pepe",
+        "price_change_24h_pct": 10.4614,
+        "price_usd": 1.86e-06,
+        "market_cap_usd": 390880653
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price_change_24h_pct": 9.6074,
+        "price_usd": 4.15,
+        "market_cap_usd": 1148022315
+      }
+    ],
+    "top_losers": [
+      {
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price_change_24h_pct": -29.6626,
+        "price_usd": 1.15,
+        "market_cap_usd": 828083346
+      },
+      {
+        "symbol": "HASH",
+        "name": "Provenance Blockchain",
+        "price_change_24h_pct": -9.1379,
+        "price_usd": 0.00585309,
+        "market_cap_usd": 360774161
+      },
+      {
+        "symbol": "STABLE",
+        "name": "\u200b\u200bStable",
+        "price_change_24h_pct": -7.1364,
+        "price_usd": 0.01115406,
+        "market_cap_usd": 200758558
+      },
+      {
+        "symbol": "PONS",
+        "name": "Pons",
+        "price_change_24h_pct": -6.5794,
+        "price_usd": 0.131786,
+        "market_cap_usd": 87808450
+      },
+      {
+        "symbol": "FF",
+        "name": "Falcon Finance",
+        "price_change_24h_pct": -6.2513,
+        "price_usd": 0.04281905,
+        "market_cap_usd": 160463168
+      }
+    ]
+  },
+  "btc": {
+    "price_usd": 47260,
+    "price_change_24h_pct": 5.3298,
+    "price_change_7d_pct": 3.2467,
+    "market_cap_usd": 950746379319,
+    "volume_24h_usd": 23945366874,
+    "direction": "bullish",
+    "oi_usd": 5484603483.78,
+    "funding_rate_latest": 8.303e-05,
+    "funding_rate_7d_avg": 4.895238095238096e-05,
+    "funding_lean": "neutral",
+    "long_short_ratio": 2.5386,
+    "long_account_pct": 71.74,
+    "short_account_pct": 28.26,
+    "btc_ls_lean": "bearish"
+  },
+  "eth": {
+    "price_usd": 1528.93,
+    "price_change_24h_pct": 3.6505,
+    "price_change_7d_pct": 8.0491,
+    "market_cap_usd": 187027727291,
+    "volume_24h_usd": 9341434504,
+    "eth_btc_ratio": 0.032351,
+    "eth_btc_lean": "bullish"
+  },
+  "defi": {
+    "total_defi_tvl_usd": 58541404068.22,
+    "stablecoin_market_cap_usd": 280584685670.14,
+    "stablecoin_dominance_pct": 15.7997
+  },
+  "macro_news": {
+    "source": "finnhub",
+    "article_count_24h": 72,
+    "headlines": [
+      {
+        "headline": "Trump announces sale of Red Cross HQ in Washington to his presidential library foundation - Reuters",
+        "summary": "Trump announces sale of Red Cross HQ in Washington to his presidential library foundation\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdkd5cU5felJqejViclphWlRCd3RjM3p4VG11TXZ6X2lMNU01bktQeWFKZ0paSDYwZHJGaWZvdnpJMG5hYWUxblpJQ19pekU5bTlPUHRUVkV0MHg1RjcwRTMybnZDRWJZMkhrbmdlN0plQ1NKRnJCSkNUdmhlWERXalZZMEx2WmZEWW1vM2p1bEIwdkgtMnJQelZ2dlJlek9vN2JZRy14bmx1aGQtTXZwWXUySHgxVUZaOFc4?oc=5",
+        "published_at": "2026-12-22T20:44:46Z"
+      },
+      {
+        "headline": "Argentine court convicts members of Maradona's medical team in homicide trial - Reuters",
+        "summary": "Argentine court convicts members of Maradona's medical team in homicide trial\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONGF2X1E4RFF0NjZ4TWtmbU9OemduTHVjNm84M3hnYk9NTnMyODI0Y3FoT3g0NVoyNVRoQ09WMHJBUGxHMDR1LUdNWWlVU2x6OFgwQUNvdERKMnJ0MlJ0SlJ3MC13WFEybDVySkJBWGc1U2lRVmFWTlpodEZWSmlvbU5OMldmMGNRTGM1YlNxRkRIdjJiMEExV1hlMU1QaVBoQlNPdzlQZU9NWUI5aE5mcjNn?oc=5",
+        "published_at": "2026-12-22T20:03:40Z"
+      },
+      {
+        "headline": "Another setback for Nvidia \u2014 plus, what to make of Meta's latest move in AI",
+        "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/22/another-setback-for-nvidia-plus-what-to-make-of-metas-latest-move-in-ai.html",
+        "published_at": "2026-12-22T19:45:25Z"
+      },
+      {
+        "headline": "Oil prices up more than 3% on escalating Middle East attacks - Reuters",
+        "summary": "Oil prices up more than 3% on escalating Middle East attacks\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
+        "published_at": "2026-12-22T19:04:58Z"
+      },
+      {
+        "headline": "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters",
+        "summary": "Iran says attack that killed Iranians in Iraq will not go unanswered\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2RzdTZDWG50MlRZNURSSUQ1UlNuWWI4aEhjV0FJbFdnZ1pqSldJa3BxRHk0cGtuUV96WFY5T3pMOXFlTE1oYWxZMUFXRlBJZS1vNWpNUlJxOG13QXBWb2QxUzF6TEVrbldCN0N3VzRfSDJwb29jNmN0VlhHVjFWalBod0VDY3RJaE8tR21GMDNHNHZzRWdQM2g2RGJBOFlaNFRtUzRlUklqMW1KQlE?oc=5",
+        "published_at": "2026-12-22T19:01:37Z"
+      },
+      {
+        "headline": "Stocks slide as AI sentiment falters again, Middle East attacks push up oil prices - Reuters",
+        "summary": "Stocks slide as AI sentiment falters again, Middle East attacks push up oil prices\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5",
+        "published_at": "2026-12-22T18:40:48Z"
+      },
+      {
+        "headline": "US consumer confidence falls in December as midterm elections euphoria fizzles - Reuters",
+        "summary": "US consumer confidence falls in December as midterm elections euphoria fizzles\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd2FDNmw4X3o1dkozdkt3ZWczZDA0QzVUQ1FEX2dVLVVuaDVrZzdHSmZfQThkRFBFaGY3dXA3RUZwcFVzVnN0OFlxaWFJWlFPRjdKeXNSYU1zTENwTWtpRHdwN1FkbE1FMHloYVkxVFdCY3JJRmlSLWp3UF8yUjZ3aGdqZkV0V191c3IzbmpkaE9pUTNJQzV3NXpEczVsQzNOSG9ieUJTZ3RGXzR1QWw3c1FEODg?oc=5",
+        "published_at": "2026-12-22T18:03:08Z"
+      },
+      {
+        "headline": "Why Jim Cramer is warming up to the idea of owning Elon Musk\u2019s SpaceX",
+        "summary": "Jim finds SpaceX increasingly compelling because some of its once-speculative growth opportunities are becoming tangible businesses with earnings potential.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/22/why-jim-cramer-is-warming-up-to-the-idea-of-owning-elon-musks-spacex-.html",
+        "published_at": "2026-12-22T17:52:32Z"
+      },
+      {
+        "headline": "Op-ed: The part of the U.S. chip export controls bill most likely to trigger Chinese retaliation",
+        "summary": "Congress passed a bill to tighten chip export controls. Limits on chipmaking tools could spur China to retaliate beyond tech in 2027.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
+        "published_at": "2026-12-22T17:36:23Z"
+      },
+      {
+        "headline": "Israeli Arabs live in fear after attacks that followed pro-Netanyahu protests - Reuters",
+        "summary": "Israeli Arabs live in fear after attacks that followed pro-Netanyahu protests\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOWVXdHNybWVNejFTeVgyUFp3YVd4bThMV3JTb3B1WlNoOFRLLTZrSXlGdkV4NndrcFFyQWF4OHdoaWM4SGVxUGUySDFDaGd4Mmc2a2RJZmdJLXQxeXJXTFJtVHE5anFFaUxHZTlIdkhJZ3RRaWVhQlVZTVluWEpQdzF4cmRrbGVJTEJlYl9NSEhIZGw5em02dTYzYXFNNWNCM1FYN0RfUlJ2d1NLUzRiY1ZLZ1VpS2Z3MTJzRjVYNFdpQXZjUnRR?oc=5",
+        "published_at": "2026-12-22T17:20:03Z"
+      }
+    ]
+  },
+  "macro": {
+    "dxy": 106.1856,
+    "dxy_lean": "neutral",
+    "dxy_source": "computed_ice_formula",
+    "dxy_calculation_note": "Computed from Alpha Vantage FX_DAILY closes (EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF) using ICE's published DXY formula. Null if any of the six FX pairs failed to fetch.",
+    "broad_dollar_index": 125.8799,
+    "broad_dollar_index_lean": "neutral",
+    "broad_dollar_index_note": "FRED DTWEXBGS (Nominal Broad U.S. Dollar Index, base Jan 2006=100) \u2014 a different, broader basket than ICE DXY. Not comparable in scale to dxy above.",
+    "spy_close": 731.48,
+    "spy_change_pct": 0.5623,
+    "spy_lean": "bullish",
+    "vix_close": 17.0,
+    "vix_lean": "bullish",
+    "coinbase_btc_price_usd": 47217.2,
+    "coinbase_premium_pct": -0.090563,
+    "coinbase_premium_lean": "bearish"
+  },
+  "tech_equities": {
+    "fetched_at": "2026-12-22T21:10:10 UTC",
+    "stocks": {
+      "NVDA": {
+        "close": 134.93,
+        "change_pct": -4.6027,
+        "prev_close": 141.44
+      },
+      "AMD": {
+        "close": 475.64,
+        "change_pct": -5.8027,
+        "prev_close": 504.94
+      },
+      "TSM": {
+        "close": 347.09,
+        "change_pct": -3.0583,
+        "prev_close": 358.04
+      },
+      "SMCI": {
+        "close": 25.98,
+        "change_pct": -1.7769,
+        "prev_close": 26.45
+      },
+      "005930.KS": {
+        "close": null,
+        "change_pct": null,
+        "prev_close": null
+      },
+      "QQQ": {
+        "close": 669.19,
+        "change_pct": -1.298,
+        "prev_close": 677.99
+      },
+      "SOXX": {
+        "close": 140.61,
+        "change_pct": -4.6841,
+        "prev_close": 147.52
+      }
+    },
+    "tech_sector_lean": "bearish"
+  },
+  "etf_flows": {
+    "source": "sosovalue",
+    "data_date": "2026-12-21",
+    "total_net_inflow_usd": -216714055.46,
+    "total_net_assets_usd": 51191141902.81,
+    "total_value_traded_usd": 2211797033.8,
+    "cum_net_inflow_usd": 48852949629.09,
+    "flow_lean": "bearish",
+    "fetch_note": null
+  },
+  "liquidation_map": {
+    "source": "binance_futures",
+    "window_hours": 24,
+    "band_pct": 5.0,
+    "btc_reference_price": 47260,
+    "liq_clusters_above_usd": null,
+    "liq_clusters_below_usd": null,
+    "liq_pressure_lean": null,
+    "liq_count_above": 0,
+    "liq_count_below": 0,
+    "fetch_note": null
+  },
+  "sentiment": {
+    "fear_greed_value": 8,
+    "fear_greed_label": "Extreme fear",
+    "fear_greed_lean": "bullish"
+  },
+  "news": {
+    "source": "rss",
+    "article_count_24h": 41,
+    "positive_count": 7,
+    "negative_count": 7,
+    "neutral_count": 27,
+    "sentiment_ratio": 0.1707,
+    "news_volume_lean": "bearish",
+    "news_spike": true,
+    "top_headlines": [
+      {
+        "title": "Gemini expands prediction market business as crypto trading slows",
+        "url": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-22T20:29:20+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Nomura\u2019s crypto trading freeze sends staff to padel courts: Report",
+        "url": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-22T19:45:13+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Altcoins Are Beating Bitcoin for All the Wrong Reasons. Is Altseason Still Coming?",
+        "url": "https://bitcoinist.com/altcoin-season-bitcoin-rally/",
+        "published_at": "2026-12-22T19:40:09+00:00",
+        "source": "Bitcoinist.com",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
+        "url": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-22T19:22:24+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
+        "url": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-22T19:09:44+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Five of the Best-Performing Crypto Stocks of 2026",
+        "url": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
+        "published_at": "2026-12-22T19:01:02+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "XRP Price Prediction: Is $0.72 Next After Two Failed Runs at $0.80?",
+        "url": "https://bitcoinist.com/xrp-price-prediction-072-080/",
+        "published_at": "2026-12-22T18:45:57+00:00",
+        "source": "Bitcoinist.com",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
+        "url": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-22T17:15:35+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Decrypt\u2019s Emerging Tech Trend of the Year 2026: Agentic AI",
+        "url": "https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai",
+        "published_at": "2026-12-22T17:01:03+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "BNC Stock Jumps 12% on First Day YZi Labs Can Buy More Shares",
+        "url": "https://bitcoinist.com/bnc-stock-yzi-labs-share-purchases/",
+        "published_at": "2026-12-22T16:55:51+00:00",
+        "source": "Bitcoinist.com",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      }
+    ]
+  },
+  "signal_summary": {
+    "signals_evaluated": 17,
+    "signals_available": 16,
+    "signals_null": 1,
+    "bullish_count": 5,
+    "bearish_count": 5,
+    "neutral_count": 6,
+    "overall_lean": "neutral",
+    "signals": {
+      "market_cap_direction_lean": "neutral",
+      "btc_dominance_lean": "neutral",
+      "altcoin_season_lean": "neutral",
+      "btc_direction_lean": "bullish",
+      "btc_funding_lean": "neutral",
+      "btc_ls_lean": "bearish",
+      "eth_btc_lean": "bullish",
+      "dxy_lean": "neutral",
+      "broad_dollar_index_lean": "neutral",
+      "spy_lean": "bullish",
+      "vix_lean": "bullish",
+      "fear_greed_lean": "bullish",
+      "news_volume_lean": "bearish",
+      "tech_sector_lean": "bearish",
+      "coinbase_premium_lean": "bearish",
+      "etf_flow_lean": "bearish",
+      "liq_pressure_lean": null
+    }
+  },
+  "fetch_errors": [
+    "Finnhub 005930.KS quote \u2014 HTTP 403",
+    "Binance BTC liquidation clusters \u2014 HTTP 404"
+  ]
+}
