@@ -1,0 +1,441 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-12-23T21:10:15 UTC",
+    "report_type": "global",
+    "script_version": "2.0.0",
+    "schema_version": "3.0.0"
+  },
+  "market_structure": {
+    "total_market_cap_usd": 1759861481034.68,
+    "total_market_cap_change_24h_pct": -2.6522,
+    "total_volume_24h_usd": 73746954142.71,
+    "btc_dominance_pct": 53.7511,
+    "eth_dominance_pct": 10.5575,
+    "total2_usd": 813916278519.17,
+    "total3_usd": 628118717695.34,
+    "active_cryptocurrencies": 20630,
+    "altcoin_season_index": 26,
+    "altcoin_season_label": "neutral",
+    "altcoin_season_lean": "neutral",
+    "altcoin_season_data_note": "Computed from 7d returns (CoinGecko free tier does not support 90d window)",
+    "top_gainers": [
+      {
+        "symbol": "Q",
+        "name": "Quack AI",
+        "price_change_24h_pct": 45.9608,
+        "price_usd": 0.03414466,
+        "market_cap_usd": 175233123
+      },
+      {
+        "symbol": "JTO",
+        "name": "Jito",
+        "price_change_24h_pct": 10.8353,
+        "price_usd": 0.159403,
+        "market_cap_usd": 88048925
+      },
+      {
+        "symbol": "STABLE",
+        "name": "\u200b\u200bStable",
+        "price_change_24h_pct": 8.5688,
+        "price_usd": 0.01211387,
+        "market_cap_usd": 217953094
+      },
+      {
+        "symbol": "KMNO",
+        "name": "Kamino",
+        "price_change_24h_pct": 8.3465,
+        "price_usd": 0.01730524,
+        "market_cap_usd": 108822433
+      },
+      {
+        "symbol": "DRV",
+        "name": "Derive",
+        "price_change_24h_pct": 6.8167,
+        "price_usd": 0.338605,
+        "market_cap_usd": 360038562
+      }
+    ],
+    "top_losers": [
+      {
+        "symbol": "SKYAI",
+        "name": "SkyAI",
+        "price_change_24h_pct": -21.6978,
+        "price_usd": 0.10365,
+        "market_cap_usd": 103439560
+      },
+      {
+        "symbol": "APEPE",
+        "name": "Ape and Pepe",
+        "price_change_24h_pct": -14.5404,
+        "price_usd": 1.59e-06,
+        "market_cap_usd": 334042095
+      },
+      {
+        "symbol": "ICNT",
+        "name": "Impossible Cloud Network Token",
+        "price_change_24h_pct": -12.8955,
+        "price_usd": 0.37628,
+        "market_cap_usd": 95221851
+      },
+      {
+        "symbol": "GOMINING",
+        "name": "GoMining Token",
+        "price_change_24h_pct": -8.4472,
+        "price_usd": 0.293761,
+        "market_cap_usd": 118139452
+      },
+      {
+        "symbol": "RLB",
+        "name": "Rollbit Coin",
+        "price_change_24h_pct": -6.34,
+        "price_usd": 0.073716,
+        "market_cap_usd": 111177456
+      }
+    ]
+  },
+  "btc": {
+    "price_usd": 46996,
+    "price_change_24h_pct": -0.6283,
+    "price_change_7d_pct": 7.6793,
+    "market_cap_usd": 945881504722,
+    "volume_24h_usd": 31192462252,
+    "direction": "neutral",
+    "oi_usd": 5439653578.36,
+    "funding_rate_latest": 0.0001,
+    "funding_rate_7d_avg": 5.478952380952381e-05,
+    "funding_lean": "neutral",
+    "long_short_ratio": 2.574,
+    "long_account_pct": 72.02,
+    "short_account_pct": 27.98,
+    "btc_ls_lean": "bearish"
+  },
+  "eth": {
+    "price_usd": 1518.62,
+    "price_change_24h_pct": -0.6709,
+    "price_change_7d_pct": 12.614,
+    "market_cap_usd": 185754134113,
+    "volume_24h_usd": 10912120285,
+    "eth_btc_ratio": 0.032314,
+    "eth_btc_lean": "bullish"
+  },
+  "defi": {
+    "total_defi_tvl_usd": 59562413046.66,
+    "stablecoin_market_cap_usd": 280132878770.29,
+    "stablecoin_dominance_pct": 15.9179
+  },
+  "macro_news": {
+    "source": "finnhub",
+    "article_count_24h": 54,
+    "headlines": [
+      {
+        "headline": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
+        "summary": "Goldman's best days aren't necessarily behind it. Here's what the bank needs to do to reignite shares in the new year.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/23/goldman-sachs-once-hot-stock-has-cooled-off-what-could-drive-a-rebound-in-2027.html",
+        "published_at": "2026-12-23T20:23:56Z"
+      },
+      {
+        "headline": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+        "summary": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
+        "published_at": "2026-12-23T20:04:52Z"
+      },
+      {
+        "headline": "Palo Alto makes another acquisition to bolster its AI-era security toolkit",
+        "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/23/palo-alto-makes-another-buy-to-bolster-its-ai-era-security-toolkit-.html",
+        "published_at": "2026-12-23T19:04:58Z"
+      },
+      {
+        "headline": "Three oil tankers attacked off Iraq's Basra port - Reuters",
+        "summary": "Three oil tankers attacked off Iraq's Basra port\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb0x0bDNGN3hSY0Z4YlY4TmYxNUc5MUwxbXFDbTNscFF2RURyai1TQjg1WXhYdDdGQnJvenJZcmh6Z3hHUUViMG9Zdm9aTF9zQzNObWRRZjZTYjV2WWZlcllXbnFDX1BGc2ZoMVk3Qk1DLXZqLUVERG4wZGlvOVJHY2hGS0lSd1F0bzh4SHYxV3E3UWtPaE5UclJVdUVPQQ?oc=5",
+        "published_at": "2026-12-23T18:49:10Z"
+      },
+      {
+        "headline": "Wall Street, dollar higher after US inflation report - Reuters",
+        "summary": "Wall Street, dollar higher after US inflation report\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
+        "published_at": "2026-12-23T18:16:30Z"
+      },
+      {
+        "headline": "SpaceX says it found \u2018extensive\u2019 unauthorized drone use by Ukraine after Starlink speed limits",
+        "summary": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+        "published_at": "2026-12-23T17:56:32Z"
+      },
+      {
+        "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+        "summary": "Bitcoin\u2019s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+        "published_at": "2026-12-23T17:48:13Z"
+      },
+      {
+        "headline": "We're scooping up more of this consumer staples stock",
+        "summary": "The risk/reward profile is highly favorable at current levels.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/23/were-scooping-up-more-of-this-consumer-staples-stock-as-it-drifts-lower.html",
+        "published_at": "2026-12-23T17:40:38Z"
+      },
+      {
+        "headline": "Oil prices drop about 3% after Trump rules out immediate military action against Iran - Reuters",
+        "summary": "Oil prices drop about 3% after Trump rules out immediate military action against Iran\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
+        "published_at": "2026-12-23T17:28:21Z"
+      },
+      {
+        "headline": "Looking to 'cash-maxx' in the new year? Here's when financial planners say a higher rate is worth switching banks",
+        "summary": "You could be earning more interest in a higher-yielding savings account, but sometimes switching banks or opening a new account may not be worth the hassle.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/make-it/2026/12/23/when-to-switch-savings-accounts.html",
+        "published_at": "2026-12-23T16:30:04Z"
+      }
+    ]
+  },
+  "macro": {
+    "dxy": 106.1477,
+    "dxy_lean": "neutral",
+    "dxy_source": "computed_ice_formula",
+    "dxy_calculation_note": "Computed from Alpha Vantage FX_DAILY closes (EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF) using ICE's published DXY formula. Null if any of the six FX pairs failed to fetch.",
+    "broad_dollar_index": 125.8799,
+    "broad_dollar_index_lean": "neutral",
+    "broad_dollar_index_note": "FRED DTWEXBGS (Nominal Broad U.S. Dollar Index, base Jan 2006=100) \u2014 a different, broader basket than ICE DXY. Not comparable in scale to dxy above.",
+    "spy_close": 728.7,
+    "spy_change_pct": -0.3801,
+    "spy_lean": "neutral",
+    "vix_close": 17.35,
+    "vix_lean": "neutral",
+    "coinbase_btc_price_usd": 46798.24,
+    "coinbase_premium_pct": -0.420802,
+    "coinbase_premium_lean": "bearish"
+  },
+  "tech_equities": {
+    "fetched_at": "2026-12-23T21:10:15 UTC",
+    "stocks": {
+      "NVDA": {
+        "close": 140.81,
+        "change_pct": 4.3578,
+        "prev_close": 134.93
+      },
+      "AMD": {
+        "close": 487.62,
+        "change_pct": 2.5187,
+        "prev_close": 475.64
+      },
+      "TSM": {
+        "close": 349.85,
+        "change_pct": 0.7952,
+        "prev_close": 347.09
+      },
+      "SMCI": {
+        "close": 27.4,
+        "change_pct": 5.4657,
+        "prev_close": 25.98
+      },
+      "005930.KS": {
+        "close": null,
+        "change_pct": null,
+        "prev_close": null
+      },
+      "QQQ": {
+        "close": 677.26,
+        "change_pct": 1.2059,
+        "prev_close": 669.19
+      },
+      "SOXX": {
+        "close": 143.13,
+        "change_pct": 1.7922,
+        "prev_close": 140.61
+      }
+    },
+    "tech_sector_lean": "bullish"
+  },
+  "etf_flows": {
+    "source": "sosovalue",
+    "data_date": "2026-12-22",
+    "total_net_inflow_usd": -77383930.04,
+    "total_net_assets_usd": 53009223980.25,
+    "total_value_traded_usd": 2905960000.4,
+    "cum_net_inflow_usd": 48775565699.05,
+    "flow_lean": "bearish",
+    "fetch_note": null
+  },
+  "liquidation_map": {
+    "source": "binance_futures",
+    "window_hours": 24,
+    "band_pct": 5.0,
+    "btc_reference_price": 46996,
+    "liq_clusters_above_usd": null,
+    "liq_clusters_below_usd": null,
+    "liq_pressure_lean": null,
+    "liq_count_above": 0,
+    "liq_count_below": 0,
+    "fetch_note": null
+  },
+  "sentiment": {
+    "fear_greed_value": 9,
+    "fear_greed_label": "Extreme fear",
+    "fear_greed_lean": "bullish"
+  },
+  "news": {
+    "source": "rss",
+    "article_count_24h": 35,
+    "positive_count": 6,
+    "negative_count": 4,
+    "neutral_count": 25,
+    "sentiment_ratio": 0.1714,
+    "news_volume_lean": "bearish",
+    "news_spike": true,
+    "top_headlines": [
+      {
+        "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
+        "url": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
+        "published_at": "2026-12-23T21:01:03+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
+        "url": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
+        "published_at": "2026-12-23T20:01:02+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
+        "url": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
+        "published_at": "2026-12-23T19:31:02+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
+        "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-23T19:00:13+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "TRON Loses 1.9 Billion USDT and Still Collects $4.3 Million in Fees",
+        "url": "https://bitcoinist.com/tron-trx-price-usdt-network-fees/",
+        "published_at": "2026-12-23T18:36:33+00:00",
+        "source": "Bitcoinist.com",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Zelenskyy signs law regulating Ukraine\u2019s crypto market, taxing profits",
+        "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-23T18:08:28+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+        "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-23T17:40:18+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Bitcoin\u2019s Attention Vacuum",
+        "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563",
+        "published_at": "2026-12-23T17:27:00+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
+        "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-23T17:14:51+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Zcash Price Crashes Through $700. Are We About to Lose $600 Too?",
+        "url": "https://bitcoinist.com/zcash-price-reversal-open-interest/",
+        "published_at": "2026-12-23T16:06:03+00:00",
+        "source": "Bitcoinist.com",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      }
+    ]
+  },
+  "signal_summary": {
+    "signals_evaluated": 17,
+    "signals_available": 16,
+    "signals_null": 1,
+    "bullish_count": 3,
+    "bearish_count": 5,
+    "neutral_count": 8,
+    "overall_lean": "neutral",
+    "signals": {
+      "market_cap_direction_lean": "bearish",
+      "btc_dominance_lean": "neutral",
+      "altcoin_season_lean": "neutral",
+      "btc_direction_lean": "neutral",
+      "btc_funding_lean": "neutral",
+      "btc_ls_lean": "bearish",
+      "eth_btc_lean": "bullish",
+      "dxy_lean": "neutral",
+      "broad_dollar_index_lean": "neutral",
+      "spy_lean": "neutral",
+      "vix_lean": "neutral",
+      "fear_greed_lean": "bullish",
+      "news_volume_lean": "bearish",
+      "tech_sector_lean": "bullish",
+      "coinbase_premium_lean": "bearish",
+      "etf_flow_lean": "bearish",
+      "liq_pressure_lean": null
+    }
+  },
+  "fetch_errors": [
+    "Finnhub 005930.KS quote \u2014 HTTP 403",
+    "Binance BTC liquidation clusters \u2014 HTTP 404"
+  ]
+}
