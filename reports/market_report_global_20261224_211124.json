@@ -1,0 +1,441 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-12-24T21:10:16 UTC",
+    "report_type": "global",
+    "script_version": "2.0.0",
+    "schema_version": "3.0.0"
+  },
+  "market_structure": {
+    "total_market_cap_usd": 1795685857197.62,
+    "total_market_cap_change_24h_pct": -0.9632,
+    "total_volume_24h_usd": 74448253322.88,
+    "btc_dominance_pct": 54.254,
+    "eth_dominance_pct": 10.4946,
+    "total2_usd": 821454196761.75,
+    "total3_usd": 633005014661.11,
+    "active_cryptocurrencies": 20609,
+    "altcoin_season_index": 13,
+    "altcoin_season_label": "bitcoin_season",
+    "altcoin_season_lean": "bearish",
+    "altcoin_season_data_note": "Computed from 7d returns (CoinGecko free tier does not support 90d window)",
+    "top_gainers": [
+      {
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price_change_24h_pct": 16.5202,
+        "price_usd": 0.06436,
+        "market_cap_usd": 519504231
+      },
+      {
+        "symbol": "HASH",
+        "name": "Provenance Blockchain",
+        "price_change_24h_pct": 14.4424,
+        "price_usd": 0.00649684,
+        "market_cap_usd": 400958311
+      },
+      {
+        "symbol": "APEPE",
+        "name": "Ape and Pepe",
+        "price_change_24h_pct": 12.5527,
+        "price_usd": 1.79e-06,
+        "market_cap_usd": 375895433
+      },
+      {
+        "symbol": "BR",
+        "name": "Bedrock",
+        "price_change_24h_pct": 11.4165,
+        "price_usd": 0.36249,
+        "market_cap_usd": 107539193
+      },
+      {
+        "symbol": "PUMP",
+        "name": "Pump.fun",
+        "price_change_24h_pct": 10.5177,
+        "price_usd": 0.0030262,
+        "market_cap_usd": 1051523656
+      }
+    ],
+    "top_losers": [
+      {
+        "symbol": "Q",
+        "name": "Quack AI",
+        "price_change_24h_pct": -27.5903,
+        "price_usd": 0.0247693,
+        "market_cap_usd": 126902524
+      },
+      {
+        "symbol": "DGAI",
+        "name": "DGrid AI",
+        "price_change_24h_pct": -12.109,
+        "price_usd": 0.646507,
+        "market_cap_usd": 107415136
+      },
+      {
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price_change_24h_pct": -6.7491,
+        "price_usd": 1.023,
+        "market_cap_usd": 734631883
+      },
+      {
+        "symbol": "QRL",
+        "name": "Quantum Resistant Ledger",
+        "price_change_24h_pct": -6.4952,
+        "price_usd": 1.27,
+        "market_cap_usd": 99382201
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price_change_24h_pct": -4.9112,
+        "price_usd": 3.83,
+        "market_cap_usd": 1058712025
+      }
+    ]
+  },
+  "btc": {
+    "price_usd": 48465,
+    "price_change_24h_pct": 3.1525,
+    "price_change_7d_pct": 5.9162,
+    "market_cap_usd": 975322172089,
+    "volume_24h_usd": 34167791667,
+    "direction": "bullish",
+    "oi_usd": 5580556899.66,
+    "funding_rate_latest": 0.0001,
+    "funding_rate_7d_avg": 5.980285714285715e-05,
+    "funding_lean": "neutral",
+    "long_short_ratio": 1.5974,
+    "long_account_pct": 61.5,
+    "short_account_pct": 38.5,
+    "btc_ls_lean": "bearish"
+  },
+  "eth": {
+    "price_usd": 1543.35,
+    "price_change_24h_pct": 1.6419,
+    "price_change_7d_pct": 3.92,
+    "market_cap_usd": 188813921036,
+    "volume_24h_usd": 11618910877,
+    "eth_btc_ratio": 0.031845,
+    "eth_btc_lean": "neutral"
+  },
+  "defi": {
+    "total_defi_tvl_usd": 60260590315.76,
+    "stablecoin_market_cap_usd": 280641896090.65,
+    "stablecoin_dominance_pct": 15.6287
+  },
+  "macro_news": {
+    "source": "finnhub",
+    "article_count_24h": 19,
+    "headlines": [
+      {
+        "headline": "Oil steady as Iran fears ease; crude set for 40% annual gain - Reuters",
+        "summary": "Oil steady as Iran fears ease; crude set for 40% annual gain\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+        "published_at": "2026-12-24T20:01:53Z"
+      },
+      {
+        "headline": "US Energy Department proposes rule to restrict foreign equipment on power grid - Reuters",
+        "summary": "US Energy Department proposes rule to restrict foreign equipment on power grid\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYm94OWx4aUkyMmxzbHpWRk84WHd2ZkRaR2FTVWhtaUZqLTYwM0xBNlFYODV5VktUQUdIeGhJT184Q2hjMHNYQWNwUVJMbDdzUmtpUl9JU3NIZVdEc0c0QW5fY3pJUU42dmZYNjJaRGl5ZkxXcWdzRUk2cG9iNTFKOU84Y1ZvMTVWLWluSG9fd3NWengyZ2c3QzRNTi15dG1QVVJ0MnlBclFKLVl0bjROemwzcU5Ic3VOVmd5bjlBUThoZUU?oc=5",
+        "published_at": "2026-12-24T19:27:56Z"
+      },
+      {
+        "headline": "US Senators press EPA to reallocate biofuel volumes lost to refinery waivers - Reuters",
+        "summary": "US Senators press EPA to reallocate biofuel volumes lost to refinery waivers\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR0l4YmxFWlE1QUxSMWp1UUtYaGpoVWlrb0M5RTFLUi12M05vbVRmV3FQU0lQTG5WVWMwTG5IaUNNck5SMmVHNWVWYXI3dkZTM2MySm81VnFReFpuTXJyRVBLV2FCWUN4TkR1ZE90U1duUXdUWFVoeXlrM3h0TTgzbVNsRHJkbDhGWFR3emxnMVI3WDNxa1N0dGVLV21EbHFMc0xoal9CSE1lZS05Z05tSC1TZU1nek9NenpiZmozYkM?oc=5",
+        "published_at": "2026-12-24T19:27:35Z"
+      },
+      {
+        "headline": "House Democrats hire new top lawyer to take on Trump's 'abuse of power' - Reuters",
+        "summary": "House Democrats hire new top lawyer to take on Trump's 'abuse of power'\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOGMzUDJCVE1zWjRlRkE0RTlGRG5hNmlSeFVaNDRSSVdDeVMyTnFZTzJlYjI1NXpHc2NEd0FkTzdnZ205TzFOSE5DdG5LVFNYcFd0bHNxbUtfQVJ3ZWt3ZDU0cW1NZ3NDeXJYQWstY1E2el9wQlYwSjRPUkFIdUlpcERWN1ZUUTRhQXhqZklCSjdyVDY1VlpoZWtoNmRyRHpRWVR2WE9CZU1uU0NPb1VNTTBRS0pCdw?oc=5",
+        "published_at": "2026-12-24T16:55:01Z"
+      },
+      {
+        "headline": "Christmas Eve rally lifts our stocks \u2014 and why we\u2019re not sweating Meta\u2019s glasses setback",
+        "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
+        "published_at": "2026-12-24T16:44:04Z"
+      },
+      {
+        "headline": "Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters",
+        "summary": "Stocks get Christmas boost from US-China trade truce, dollar firm\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
+        "published_at": "2026-12-24T15:31:26Z"
+      },
+      {
+        "headline": "Our top 10 things to watch in the stock market Thursday",
+        "summary": "Wall Street looks to keep its December rebound going.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/24/our-top-10-things-to-watch-in-the-stock-market-thursday.html",
+        "published_at": "2026-12-24T14:27:06Z"
+      },
+      {
+        "headline": "Business is booming in the year-round Christmas town",
+        "summary": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
+        "published_at": "2026-12-24T13:00:02Z"
+      },
+      {
+        "headline": "Trump signs first US farm bill since 2018 as growers struggle with high costs - Reuters",
+        "summary": "Trump signs first US farm bill since 2018 as growers struggle with high costs\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDVZVVBzbW5oZmR1d0RLVExBSDlhQ0ZESXlMYm1fMzQ3QWZKdWFSb3RaNjV2VWhMZnJ0a1o5Sjc4S0xhdnZob2RTYTkwNUYxdGx5cUdKeElUVjNhaVFRYUgyTEY4YzFqMmt1N3hyRWVsR3pJbnpHVWZTQXFGb1V3MzU5LXZZbEtEcWdlS3Q4a0w4UGFMR2ZNNkRnb0xtd1B3WnlF?oc=5",
+        "published_at": "2026-12-24T12:17:02Z"
+      },
+      {
+        "headline": "12 anonymous executives predict the events that will shake up sports and media in 2027",
+        "summary": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
+        "published_at": "2026-12-24T11:12:14Z"
+      }
+    ]
+  },
+  "macro": {
+    "dxy": 106.3448,
+    "dxy_lean": "neutral",
+    "dxy_source": "computed_ice_formula",
+    "dxy_calculation_note": "Computed from Alpha Vantage FX_DAILY closes (EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF) using ICE's published DXY formula. Null if any of the six FX pairs failed to fetch.",
+    "broad_dollar_index": 125.8799,
+    "broad_dollar_index_lean": "neutral",
+    "broad_dollar_index_note": "FRED DTWEXBGS (Nominal Broad U.S. Dollar Index, base Jan 2006=100) \u2014 a different, broader basket than ICE DXY. Not comparable in scale to dxy above.",
+    "spy_close": 734.44,
+    "spy_change_pct": 0.7877,
+    "spy_lean": "bullish",
+    "vix_close": 15.68,
+    "vix_lean": "bullish",
+    "coinbase_btc_price_usd": 48477.44,
+    "coinbase_premium_pct": 0.025668,
+    "coinbase_premium_lean": "neutral"
+  },
+  "tech_equities": {
+    "fetched_at": "2026-12-24T21:10:16 UTC",
+    "stocks": {
+      "NVDA": {
+        "close": 141.83,
+        "change_pct": 0.7244,
+        "prev_close": 140.81
+      },
+      "AMD": {
+        "close": 481.1,
+        "change_pct": -1.3371,
+        "prev_close": 487.62
+      },
+      "TSM": {
+        "close": 348.11,
+        "change_pct": -0.4974,
+        "prev_close": 349.85
+      },
+      "SMCI": {
+        "close": 27.68,
+        "change_pct": 1.0219,
+        "prev_close": 27.4
+      },
+      "005930.KS": {
+        "close": null,
+        "change_pct": null,
+        "prev_close": null
+      },
+      "QQQ": {
+        "close": 680.84,
+        "change_pct": 0.5286,
+        "prev_close": 677.26
+      },
+      "SOXX": {
+        "close": 141.76,
+        "change_pct": -0.9572,
+        "prev_close": 143.13
+      }
+    },
+    "tech_sector_lean": "bullish"
+  },
+  "etf_flows": {
+    "source": "sosovalue",
+    "data_date": "2026-12-23",
+    "total_net_inflow_usd": 19824230.63,
+    "total_net_assets_usd": 53984058128.46,
+    "total_value_traded_usd": 2112643043.0,
+    "cum_net_inflow_usd": 48795389929.68,
+    "flow_lean": "bullish",
+    "fetch_note": null
+  },
+  "liquidation_map": {
+    "source": "binance_futures",
+    "window_hours": 24,
+    "band_pct": 5.0,
+    "btc_reference_price": 48465,
+    "liq_clusters_above_usd": null,
+    "liq_clusters_below_usd": null,
+    "liq_pressure_lean": null,
+    "liq_count_above": 0,
+    "liq_count_below": 0,
+    "fetch_note": null
+  },
+  "sentiment": {
+    "fear_greed_value": 10,
+    "fear_greed_label": "Extreme fear",
+    "fear_greed_lean": "bullish"
+  },
+  "news": {
+    "source": "rss",
+    "article_count_24h": 29,
+    "positive_count": 8,
+    "negative_count": 3,
+    "neutral_count": 18,
+    "sentiment_ratio": 0.2759,
+    "news_volume_lean": "bearish",
+    "news_spike": true,
+    "top_headlines": [
+      {
+        "title": "Ethereum Price Gains 15%. The Road Back to $2,200 Is Longer Than It Looks",
+        "url": "https://bitcoinist.com/ethereum-price-binance-withdrawals-2200/",
+        "published_at": "2026-12-24T20:21:00+00:00",
+        "source": "Bitcoinist.com",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "The year in data: 5 charts that show how crypto changed in 2026",
+        "url": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
+        "published_at": "2026-12-24T20:01:02+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Monero Price Surges 11% Toward the $390 Wall That Stopped XMR Twice",
+        "url": "https://bitcoinist.com/monero-price-rebound-xmr-392/",
+        "published_at": "2026-12-24T18:23:09+00:00",
+        "source": "Bitcoinist.com",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "The Best AI Large Language Models of 2026",
+        "url": "https://decrypt.co/385403/best-ai-large-language-models-2026",
+        "published_at": "2026-12-24T18:01:03+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "AI advances put banks\u2019 quantum security plans on a 2027 fast track: Danny Ryan",
+        "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-24T18:00:00+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+        "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-24T17:31:54+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+        "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+        "published_at": "2026-12-24T17:01:02+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "One Token Is a Third of Tokenized Commodities",
+        "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
+        "published_at": "2026-12-24T17:00:00+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+        "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-24T16:26:00+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
+        "url": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
+        "published_at": "2026-12-24T16:01:02+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      }
+    ]
+  },
+  "signal_summary": {
+    "signals_evaluated": 17,
+    "signals_available": 16,
+    "signals_null": 1,
+    "bullish_count": 6,
+    "bearish_count": 3,
+    "neutral_count": 7,
+    "overall_lean": "neutral",
+    "signals": {
+      "market_cap_direction_lean": "neutral",
+      "btc_dominance_lean": "neutral",
+      "altcoin_season_lean": "bearish",
+      "btc_direction_lean": "bullish",
+      "btc_funding_lean": "neutral",
+      "btc_ls_lean": "bearish",
+      "eth_btc_lean": "neutral",
+      "dxy_lean": "neutral",
+      "broad_dollar_index_lean": "neutral",
+      "spy_lean": "bullish",
+      "vix_lean": "bullish",
+      "fear_greed_lean": "bullish",
+      "news_volume_lean": "bearish",
+      "tech_sector_lean": "bullish",
+      "coinbase_premium_lean": "neutral",
+      "etf_flow_lean": "bullish",
+      "liq_pressure_lean": null
+    }
+  },
+  "fetch_errors": [
+    "Finnhub 005930.KS quote \u2014 HTTP 403",
+    "Binance BTC liquidation clusters \u2014 HTTP 404"
+  ]
+}
