@@ -1,0 +1,443 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-12-25T21:10:09 UTC",
+    "report_type": "global",
+    "script_version": "2.0.0",
+    "schema_version": "3.0.0"
+  },
+  "market_structure": {
+    "total_market_cap_usd": 1824975030094.93,
+    "total_market_cap_change_24h_pct": -1.4722,
+    "total_volume_24h_usd": 58886142429.2,
+    "btc_dominance_pct": 54.4216,
+    "eth_dominance_pct": 10.541,
+    "total2_usd": 831794976463.34,
+    "total3_usd": 639424469254.25,
+    "active_cryptocurrencies": 20592,
+    "altcoin_season_index": 11,
+    "altcoin_season_label": "bitcoin_season",
+    "altcoin_season_lean": "bearish",
+    "altcoin_season_data_note": "Computed from 7d returns (CoinGecko free tier does not support 90d window)",
+    "top_gainers": [
+      {
+        "symbol": "CAP",
+        "name": "Cap",
+        "price_change_24h_pct": 15.972,
+        "price_usd": 0.106688,
+        "market_cap_usd": 133406015
+      },
+      {
+        "symbol": "BAT",
+        "name": "Basic Attention",
+        "price_change_24h_pct": 15.1553,
+        "price_usd": 0.070404,
+        "market_cap_usd": 105311888
+      },
+      {
+        "symbol": "USELESS",
+        "name": "Useless Coin",
+        "price_change_24h_pct": 12.7974,
+        "price_usd": 0.127897,
+        "market_cap_usd": 127889523
+      },
+      {
+        "symbol": "DGAI",
+        "name": "DGrid AI",
+        "price_change_24h_pct": 8.7943,
+        "price_usd": 0.704137,
+        "market_cap_usd": 116977664
+      },
+      {
+        "symbol": "TRAC",
+        "name": "OriginTrail",
+        "price_change_24h_pct": 7.2892,
+        "price_usd": 0.233845,
+        "market_cap_usd": 104592910
+      }
+    ],
+    "top_losers": [
+      {
+        "symbol": "BR",
+        "name": "Bedrock",
+        "price_change_24h_pct": -10.9698,
+        "price_usd": 0.321456,
+        "market_cap_usd": 95365402
+      },
+      {
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price_change_24h_pct": -10.889,
+        "price_usd": 0.907284,
+        "market_cap_usd": 652001164
+      },
+      {
+        "symbol": "APEPE",
+        "name": "Ape and Pepe",
+        "price_change_24h_pct": -5.239,
+        "price_usd": 1.7e-06,
+        "market_cap_usd": 356183911
+      },
+      {
+        "symbol": "WLFI",
+        "name": "World Liberty Financial",
+        "price_change_24h_pct": -4.191,
+        "price_usd": 0.00664997,
+        "market_cap_usd": 177315640
+      },
+      {
+        "symbol": "HASH",
+        "name": "Provenance Blockchain",
+        "price_change_24h_pct": -3.6938,
+        "price_usd": 0.0062536,
+        "market_cap_usd": 386183303
+      }
+    ]
+  },
+  "btc": {
+    "price_usd": 49407,
+    "price_change_24h_pct": 1.966,
+    "price_change_7d_pct": 7.9228,
+    "market_cap_usd": 994277581851,
+    "volume_24h_usd": 28276790280,
+    "direction": "bullish",
+    "oi_usd": 5717478237.4,
+    "funding_rate_latest": 0.0001,
+    "funding_rate_7d_avg": 6.817904761904762e-05,
+    "funding_lean": "neutral",
+    "long_short_ratio": 1.3804,
+    "long_account_pct": 57.99,
+    "short_account_pct": 42.01,
+    "btc_ls_lean": "neutral"
+  },
+  "eth": {
+    "price_usd": 1574.3,
+    "price_change_24h_pct": 2.0047,
+    "price_change_7d_pct": 4.9939,
+    "market_cap_usd": 192591008833,
+    "volume_24h_usd": 8811510265,
+    "eth_btc_ratio": 0.031864,
+    "eth_btc_lean": "bearish"
+  },
+  "defi": {
+    "total_defi_tvl_usd": 61166361423.72,
+    "stablecoin_market_cap_usd": 280852351375.82,
+    "stablecoin_dominance_pct": 15.3894
+  },
+  "macro_news": {
+    "source": "finnhub",
+    "article_count_24h": 18,
+    "headlines": [
+      {
+        "headline": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
+        "summary": "Iran-backed Iraq militia says it attacked US base in Kuwait\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
+        "published_at": "2026-12-25T20:32:24Z"
+      },
+      {
+        "headline": "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say - Reuters",
+        "summary": "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhIMTRiSnZ1OW9yWFpsVWhCQTBqU3NJRHRMVnc2U0c2RVVVWVdySHViQVhDek53Mi1kRHkzX1QxTGV0cXp1cFB3cG1PcTJCVzdfUjRsQUM3dFNDM0RRbTIzRkd5aEtmR01tMHFMc2NVMlhUQ0ZBb3JNM0VzdnAxcUU3Yl9JMVZDeWxYV2otSFFNMW9QZDIwMjVyX3hYLU5DdDlORWNuSXR3MjNN?oc=5",
+        "published_at": "2026-12-25T19:19:51Z"
+      },
+      {
+        "headline": "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks - Reuters",
+        "summary": "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1ZUaHRtT01fZl9XUXdtWmx4QllRTXNaanNlSXZJYUZIRlBjQUF3X1JVcEYzOW5lWGVJaFo1WEQyNVdrV1JMWjNPQUlHSGJNa01VUjFHYnlKU1ctMFpobWFYTzZVR2REVUVLMFdxbkxmUHpRMVJJb0Y0R2RqM0xIWF83djJGWE9uZWtGSVd5WE1MVGVpSWJMR1dtMWJKOG5ia3hDeHJ1di02UlltQ29QWTBNZw?oc=5",
+        "published_at": "2026-12-25T15:55:06Z"
+      },
+      {
+        "headline": "King Charles warns AI must not eclipse humanity in Christmas message - Reuters",
+        "summary": "King Charles warns AI must not eclipse humanity in Christmas message\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5",
+        "published_at": "2026-12-25T15:42:49Z"
+      },
+      {
+        "headline": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence - Reuters",
+        "summary": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS0pCdVdtM1hrTW1rdVpaeFczSjZQSTZVclBvbGMzVnpRZ1JjZzdhcldKMGZaS1cxblI4aDdZWVAxODhZbmJoUWFNTUZjNHlZRF9POUNoTTZ3T2hYdlRRRDF3N0pTOEtEMTgtTHNWZHBTeWpiSFFOVXp3clFIdzJjbEhkS2lfZWVZaGtDc2NpOXZoRl9zdjBGeUhiR2diM2ZsX1A3UlNpa2hjR0Y1elNNNXJfUU5BNndiM2d3R1pJX1pmaG4yU1FNSVFpRQ?oc=5",
+        "published_at": "2026-12-25T14:45:09Z"
+      },
+      {
+        "headline": "Why is Sheikh Hasina's planned return to Bangladesh contentious? - Reuters",
+        "summary": "Why is Sheikh Hasina's planned return to Bangladesh contentious?\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNam9zTlNfWHExZy1HODQyR2Q4OGJVMThjRHVxeUp5Zk1xTGs4X21wbFdSSWoxVnhabU5ZNVdsTkxvLV9uT2FkMW9zaGRjbmktZ3VzNUV2enNQc1ZXeHRRYzFnR3pfblo2MXEzUFVhTVlMRjF4RnFqekY3cVlMOXJ0dUFHMXlfbWdUdVhaVEVPYmEtdXJBZlE3NzF2ZkJ4Nkh0eXdjQnFMMUpjMDZubnlIYUR0ako?oc=5",
+        "published_at": "2026-12-25T14:31:36Z"
+      },
+      {
+        "headline": "Russian government says new equipment at oil plants will boost fuel supply - Reuters",
+        "summary": "Russian government says new equipment at oil plants will boost fuel supply\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjFCcnJKaE1qcHoyOWdIRFczUDJQb09mNjdidTJ5d1lkaUt0YXp5RnlUdDl5eDNWcXdaUTdLWkhDYWdxczFLbmY4YW1DOHgwbjVQQlNiT2RmcE50c2xNdjhuNDJkeTBQSnF6SEFxRDBlSXA3eURBekprQmk4bVhBWk5HODZiM0x5a0hLNVBtSjUtMV9DZ0V2bVhtR1ZqWGVjVkZ6R1NKYVFhMEFTMGR1Y2EzdG5TbkFQVXlHUWVGc2E?oc=5",
+        "published_at": "2026-12-25T13:41:43Z"
+      },
+      {
+        "headline": "China's central bank vows to maintain financial market stability - Reuters",
+        "summary": "China's central bank vows to maintain financial market stability\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPclh6eXhEMjI4eUl0NWZWUktpUVN0akdhNjhiTnA0RVhPYXZlWURZUHlSSkI4NGdvMDhYbngxb1pMSVdqMl9MWFl1NmppdHQycnJzMFp3dkNrZHhoZXFYTE5WbDdrNlVsTkhhUzdsSUdrZkFGUUZZZ1cyUzRILXFRSXdaeWlOMzFmbkJnWVBRa2tGaFpPa1pRVlgzMmtMdmRlUVdOVA?oc=5",
+        "published_at": "2026-12-25T11:06:20Z"
+      },
+      {
+        "headline": "Japan agrees record $10 bln in US troop hosting payment - Reuters",
+        "summary": "Japan agrees record $10 bln in US troop hosting payment\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdFFvcXM4Y1ZrZC1Cc3hENkF2bktLNjl6amN3bTBZNktZODRUS2tkZjN1UVdGM3BCVDBRNGVkZDctcFNCUTZHX2o0Z0l1dENXTkZGa3M4bEhTMmttMUF6LTJtT1NadVhCMzE1RTBNS2g3WDJDOUNGSUxJN2pnRXZudFlpSW5ZbjNjQTUzQWNfcF9yWXdabzJ3dA?oc=5",
+        "published_at": "2026-12-25T10:00:59Z"
+      },
+      {
+        "headline": "Kyrgyzstan curbs economic activity and power use to tackle fuel 'crisis' - Reuters",
+        "summary": "Kyrgyzstan curbs economic activity and power use to tackle fuel 'crisis'\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaUVMUVZ1WTZTbEt2c2k4QlFiRFhfNG9yVENPdkJ5V09JNk9xNmNBM1ktN254a0ZrdV9iWDJ2TUtHQjFPS3ZWRDNyRmNDLW9iTHpXUVYzNks0cm5NNjlZTDZNY2VUMzRRemYyWmw3cmNsN2c0UEc5a2tLSGpuYjRyVVRiWWNLNmZJS3J3YXZHN3dHVXRRWkNVYVlzNU5zVV9YaWtic1JzWWZXQWNXSEpDXzVUVm4zUQ?oc=5",
+        "published_at": "2026-12-25T08:40:47Z"
+      }
+    ]
+  },
+  "macro": {
+    "dxy": null,
+    "dxy_lean": null,
+    "dxy_source": "computed_ice_formula",
+    "dxy_calculation_note": "Computed from Alpha Vantage FX_DAILY closes (EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF) using ICE's published DXY formula. Null if any of the six FX pairs failed to fetch.",
+    "broad_dollar_index": 125.8799,
+    "broad_dollar_index_lean": "neutral",
+    "broad_dollar_index_note": "FRED DTWEXBGS (Nominal Broad U.S. Dollar Index, base Jan 2006=100) \u2014 a different, broader basket than ICE DXY. Not comparable in scale to dxy above.",
+    "spy_close": 740.23,
+    "spy_change_pct": 0.7884,
+    "spy_lean": "bullish",
+    "vix_close": 15.68,
+    "vix_lean": "bullish",
+    "coinbase_btc_price_usd": 49467.26,
+    "coinbase_premium_pct": 0.121967,
+    "coinbase_premium_lean": "bullish"
+  },
+  "tech_equities": {
+    "fetched_at": "2026-12-25T21:10:09 UTC",
+    "stocks": {
+      "NVDA": {
+        "close": 141.83,
+        "change_pct": 0.7244,
+        "prev_close": 140.81
+      },
+      "AMD": {
+        "close": 481.1,
+        "change_pct": -1.3371,
+        "prev_close": 487.62
+      },
+      "TSM": {
+        "close": 348.11,
+        "change_pct": -0.4974,
+        "prev_close": 349.85
+      },
+      "SMCI": {
+        "close": 27.68,
+        "change_pct": 1.0219,
+        "prev_close": 27.4
+      },
+      "005930.KS": {
+        "close": null,
+        "change_pct": null,
+        "prev_close": null
+      },
+      "QQQ": {
+        "close": 680.84,
+        "change_pct": 0.5286,
+        "prev_close": 677.26
+      },
+      "SOXX": {
+        "close": 141.76,
+        "change_pct": -0.9572,
+        "prev_close": 143.13
+      }
+    },
+    "tech_sector_lean": "bullish"
+  },
+  "etf_flows": {
+    "source": "sosovalue",
+    "data_date": "2026-12-24",
+    "total_net_inflow_usd": 281710395.5,
+    "total_net_assets_usd": 55703178935.74,
+    "total_value_traded_usd": 2512010032.1,
+    "cum_net_inflow_usd": 49077100325.18,
+    "flow_lean": "bullish",
+    "fetch_note": null
+  },
+  "liquidation_map": {
+    "source": "binance_futures",
+    "window_hours": 24,
+    "band_pct": 5.0,
+    "btc_reference_price": 49407,
+    "liq_clusters_above_usd": null,
+    "liq_clusters_below_usd": null,
+    "liq_pressure_lean": null,
+    "liq_count_above": 0,
+    "liq_count_below": 0,
+    "fetch_note": null
+  },
+  "sentiment": {
+    "fear_greed_value": 12,
+    "fear_greed_label": "Extreme fear",
+    "fear_greed_lean": "bullish"
+  },
+  "news": {
+    "source": "rss",
+    "article_count_24h": 18,
+    "positive_count": 4,
+    "negative_count": 4,
+    "neutral_count": 10,
+    "sentiment_ratio": 0.2222,
+    "news_volume_lean": "bearish",
+    "news_spike": false,
+    "top_headlines": [
+      {
+        "title": "Crypto\u2019s 12 biggest stories of 2026: From bitcoin\u2019s bear market to Strategy\u2019s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+        "url": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+        "published_at": "2026-12-25T19:01:02+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "The 10 Most-Hyped Crypto Projects of 2026",
+        "url": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
+        "published_at": "2026-12-25T18:01:02+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+        "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-25T18:00:00+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+        "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-25T16:04:58+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+        "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+        "published_at": "2026-12-25T16:01:04+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Crypto DATs in 2026: A year of reckoning and changing business models",
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765",
+        "published_at": "2026-12-25T15:01:03+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp\u2014And a Cold Shoulder",
+        "url": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
+        "published_at": "2026-12-25T14:01:03+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Here\u2019s what happened in crypto today",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-25T13:33:38+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+        "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-25T13:31:41+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Bitcoin Price Breaks $50,000. Did Whales Really Spend $4 Billion?",
+        "url": "https://bitcoinist.com/bitcoin-price-50000-whale-accumulation/",
+        "published_at": "2026-12-25T12:37:12+00:00",
+        "source": "Bitcoinist.com",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      }
+    ]
+  },
+  "signal_summary": {
+    "signals_evaluated": 17,
+    "signals_available": 15,
+    "signals_null": 2,
+    "bullish_count": 7,
+    "bearish_count": 3,
+    "neutral_count": 5,
+    "overall_lean": "neutral",
+    "signals": {
+      "market_cap_direction_lean": "neutral",
+      "btc_dominance_lean": "neutral",
+      "altcoin_season_lean": "bearish",
+      "btc_direction_lean": "bullish",
+      "btc_funding_lean": "neutral",
+      "btc_ls_lean": "neutral",
+      "eth_btc_lean": "bearish",
+      "dxy_lean": null,
+      "broad_dollar_index_lean": "neutral",
+      "spy_lean": "bullish",
+      "vix_lean": "bullish",
+      "fear_greed_lean": "bullish",
+      "news_volume_lean": "bearish",
+      "tech_sector_lean": "bullish",
+      "coinbase_premium_lean": "bullish",
+      "etf_flow_lean": "bullish",
+      "liq_pressure_lean": null
+    }
+  },
+  "fetch_errors": [
+    "Alpha Vantage USDSEK \u2014 No time series data in Alpha Vantage response",
+    "Alpha Vantage USDCHF \u2014 No time series data in Alpha Vantage response",
+    "Finnhub 005930.KS quote \u2014 HTTP 403",
+    "Binance BTC liquidation clusters \u2014 HTTP 404"
+  ]
+}
