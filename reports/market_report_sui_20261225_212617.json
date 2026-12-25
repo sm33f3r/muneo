@@ -1,0 +1,159 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-12-25T21:25:18 UTC",
+    "token": "SUI",
+    "config_file": "configs/sui.json",
+    "script_version": "3.0.0",
+    "schema_version": "3.0.0"
+  },
+  "price_data": {
+    "price_usd": 0.581142,
+    "price_change_24h_pct": 1.3544,
+    "price_change_7d_pct": -0.5875,
+    "volume_24h_usd": 181249478,
+    "market_cap_usd": 2417343279,
+    "volume_to_mcap_ratio": 0.074979,
+    "ath_usd": 5.35,
+    "ath_drawdown_pct": -89.1305,
+    "cex_price_usd": 0.5818,
+    "cex_24h_high": 0.6053,
+    "cex_24h_low": 0.5736,
+    "cex_dex_spread_pct": 0.113225,
+    "volume_on_up_days_usd": 233885072.39842752,
+    "volume_on_down_days_usd": 275067151.29053056,
+    "volume_lean": "bearish"
+  },
+  "technical_indicators": {
+    "rsi_14": 38.509,
+    "rsi_lean": "neutral",
+    "macd": {
+      "macd_line": -0.086266,
+      "signal_line": -0.062652,
+      "histogram": -0.023614
+    },
+    "macd_lean": "bearish",
+    "sma_50": 0.778431,
+    "price_vs_sma50_pct": -25.3444,
+    "ema_200": null,
+    "price_vs_ema200_pct": null,
+    "ema200_lean": "neutral",
+    "bollinger_bands": {
+      "upper": 1.124369,
+      "mid": 0.765159,
+      "lower": 0.40595,
+      "width_pct": 93.8915,
+      "position": 0.2475
+    },
+    "bb_lean": "neutral"
+  },
+  "derivatives": {
+    "oi_usd": 52307410.6,
+    "oi_lean": null,
+    "funding_rate_latest": 8.144e-05,
+    "funding_rate_7d_avg": 3.54147619047619e-05,
+    "funding_lean": "neutral",
+    "btc_long_short_ratio": 1.3804,
+    "btc_long_account_pct": 57.99,
+    "btc_short_account_pct": 42.01,
+    "btc_ls_lean": "neutral"
+  },
+  "on_chain": {
+    "tvl_usd": 388715667.0,
+    "tvl_7d_change_pct": 11.0987,
+    "tvl_lean": "bullish",
+    "chain_fees_24h_usd": 89532.59,
+    "chain_fees_7d_avg_usd": 83205.37,
+    "chain_fees_lean": "neutral"
+  },
+  "news": {
+    "source": "rss",
+    "article_count_24h": 0,
+    "positive_count": 0,
+    "negative_count": 0,
+    "neutral_count": 0,
+    "sentiment_ratio": null,
+    "news_volume_lean": "neutral",
+    "news_spike": false,
+    "top_headlines": []
+  },
+  "macro": {
+    "btc_price_usd": 49458.0,
+    "btc_24h_change_pct": 2.1063,
+    "btc_direction": "bullish",
+    "btc_dominance_pct": 55.5193,
+    "btc_dominance_lean": "neutral",
+    "total_crypto_mcap_usd": 1792996986973.131,
+    "eth_btc_ratio": 0.031845,
+    "eth_btc_lean": "neutral",
+    "dxy": 106.1101,
+    "dxy_lean": "neutral",
+    "dxy_source": "computed_ice_formula",
+    "dxy_calculation_note": "Computed from Alpha Vantage FX_DAILY closes (EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF) using ICE's published DXY formula. Null if any of the six FX pairs failed to fetch.",
+    "broad_dollar_index": 125.8799,
+    "broad_dollar_index_lean": "neutral",
+    "broad_dollar_index_note": "FRED DTWEXBGS (Nominal Broad U.S. Dollar Index, base Jan 2006=100) \u2014 a different, broader basket than ICE DXY. Not comparable in scale to dxy above.",
+    "spy_close": 740.23,
+    "spy_change_pct": 0.7884,
+    "spy_lean": "bullish",
+    "vix_close": 15.68,
+    "vix_lean": "bullish",
+    "tech_sector_lean": "bullish",
+    "tech_sector_source": "global_report"
+  },
+  "sentiment": {
+    "fear_greed_value": 12,
+    "fear_greed_label": "Extreme fear",
+    "fear_greed_lean": "bullish",
+    "cg_sentiment_votes_up_pct": 80.0,
+    "cg_sentiment_votes_down_pct": 20.0,
+    "sentiment_lean": "bullish",
+    "cg_twitter_followers": null,
+    "cg_reddit_subscribers": null,
+    "cg_reddit_active_48h": null,
+    "cg_telegram_users": null,
+    "cg_github_forks": null,
+    "cg_github_stars": null,
+    "cg_github_commits_4w": null,
+    "cp_reddit_subscribers": null,
+    "cp_github_contributors": null,
+    "cp_github_stars": null
+  },
+  "upcoming_events": {
+    "unlocks_next_30d": [],
+    "unlock_lean": "bullish"
+  },
+  "signal_summary": {
+    "signals_evaluated": 20,
+    "signals_available": 19,
+    "signals_null": 1,
+    "bullish_count": 6,
+    "bearish_count": 2,
+    "neutral_count": 11,
+    "overall_lean": "neutral",
+    "signals": {
+      "rsi_lean": "neutral",
+      "macd_lean": "bearish",
+      "ema200_lean": "neutral",
+      "bb_lean": "neutral",
+      "volume_lean": "bearish",
+      "oi_lean": null,
+      "funding_lean": "neutral",
+      "btc_ls_lean": "neutral",
+      "tvl_lean": "bullish",
+      "chain_fees_lean": "neutral",
+      "btc_dominance_lean": "neutral",
+      "eth_btc_lean": "neutral",
+      "dxy_lean": "neutral",
+      "broad_dollar_index_lean": "neutral",
+      "spy_lean": "bullish",
+      "vix_lean": "bullish",
+      "fear_greed_lean": "bullish",
+      "news_volume_lean": "neutral",
+      "sentiment_lean": "bullish",
+      "tech_sector_lean": "bullish"
+    }
+  },
+  "fetch_errors": [
+    "CoinPaprika coin detail \u2014 HTTP 403"
+  ]
+}
