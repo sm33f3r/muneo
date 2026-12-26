@@ -1,0 +1,430 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-12-26T21:10:09 UTC",
+    "report_type": "global",
+    "script_version": "2.0.0",
+    "schema_version": "3.0.0"
+  },
+  "market_structure": {
+    "total_market_cap_usd": 1793298327169.01,
+    "total_market_cap_change_24h_pct": -4.4144,
+    "total_volume_24h_usd": 41383940186.78,
+    "btc_dominance_pct": 55.3441,
+    "eth_dominance_pct": 10.7443,
+    "total2_usd": 800813923508.03,
+    "total3_usd": 608137105863.04,
+    "active_cryptocurrencies": 20558,
+    "altcoin_season_index": 12,
+    "altcoin_season_label": "bitcoin_season",
+    "altcoin_season_lean": "bearish",
+    "altcoin_season_data_note": "Computed from 7d returns (CoinGecko free tier does not support 90d window)",
+    "top_gainers": [
+      {
+        "symbol": "SKYAI",
+        "name": "SkyAI",
+        "price_change_24h_pct": 42.4999,
+        "price_usd": 0.11518,
+        "market_cap_usd": 114792415
+      },
+      {
+        "symbol": "SN51",
+        "name": "lium",
+        "price_change_24h_pct": 17.6291,
+        "price_usd": 22.45,
+        "market_cap_usd": 119923831
+      },
+      {
+        "symbol": "TAO",
+        "name": "Bittensor",
+        "price_change_24h_pct": 10.2273,
+        "price_usd": 186.84,
+        "market_cap_usd": 2192205170
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price_change_24h_pct": 8.4997,
+        "price_usd": 4.4,
+        "market_cap_usd": 1221152436
+      },
+      {
+        "symbol": "CC",
+        "name": "Canton",
+        "price_change_24h_pct": 4.3677,
+        "price_usd": 0.089881,
+        "market_cap_usd": 3621064573
+      }
+    ],
+    "top_losers": [
+      {
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price_change_24h_pct": -12.5437,
+        "price_usd": 0.794813,
+        "market_cap_usd": 570280576
+      },
+      {
+        "symbol": "KAG",
+        "name": "Kinesis Silver",
+        "price_change_24h_pct": -7.9894,
+        "price_usd": 40.74,
+        "market_cap_usd": 149190198
+      },
+      {
+        "symbol": "XPL",
+        "name": "Plasma",
+        "price_change_24h_pct": -5.8758,
+        "price_usd": 0.0239591,
+        "market_cap_usd": 124964200
+      },
+      {
+        "symbol": "XCN",
+        "name": "Onyxcoin",
+        "price_change_24h_pct": -5.21,
+        "price_usd": 0.00261157,
+        "market_cap_usd": 103356089
+      },
+      {
+        "symbol": "CARDS",
+        "name": "Collector Crypt",
+        "price_change_24h_pct": -4.7059,
+        "price_usd": 0.144515,
+        "market_cap_usd": 129525471
+      }
+    ]
+  },
+  "btc": {
+    "price_usd": 49364,
+    "price_change_24h_pct": -0.139,
+    "price_change_7d_pct": 5.3194,
+    "market_cap_usd": 993453166481,
+    "volume_24h_usd": 17970821325,
+    "direction": "neutral",
+    "oi_usd": 5765979248.04,
+    "funding_rate_latest": 1.9e-05,
+    "funding_rate_7d_avg": 6.491047619047618e-05,
+    "funding_lean": "neutral",
+    "long_short_ratio": 1.4015,
+    "long_account_pct": 58.36,
+    "short_account_pct": 41.64,
+    "btc_ls_lean": "neutral"
+  },
+  "eth": {
+    "price_usd": 1576.55,
+    "price_change_24h_pct": 0.1234,
+    "price_change_7d_pct": 2.288,
+    "market_cap_usd": 192871531477,
+    "volume_24h_usd": 5866580774,
+    "eth_btc_ratio": 0.031937,
+    "eth_btc_lean": "bearish"
+  },
+  "defi": {
+    "total_defi_tvl_usd": 61218935532.07,
+    "stablecoin_market_cap_usd": 281047570920.94,
+    "stablecoin_dominance_pct": 15.6721
+  },
+  "macro_news": {
+    "source": "finnhub",
+    "article_count_24h": 13,
+    "headlines": [
+      {
+        "headline": "Israeli military says it struck senior Hezbollah member - Reuters",
+        "summary": "Israeli military says it struck senior Hezbollah member\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
+        "published_at": "2026-12-26T20:19:13Z"
+      },
+      {
+        "headline": "Iraq puts security forces on highest alert after militia threat - Reuters",
+        "summary": "Iraq puts security forces on highest alert after militia threat\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5",
+        "published_at": "2026-12-26T19:41:40Z"
+      },
+      {
+        "headline": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting travelers\u2019 access - Reuters",
+        "summary": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting travelers\u2019 access\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQnFvMmpRWjNLUmZYMlVJWmZ4YmVuSXgwSV9fdkZ4VWI1UmJ5aTVYRkpSN0NNS0hQQnV0T2QwNEN1WmFnMHRtVjFFb29ydmpNRldxWWFHWEF4SFlTOXBPUklEX2RobjdsOGRNMUx4UjREeVNwQXdGbDVlejZRdzd2dXA5Mm5TRDRtV1ZUR254LUFtSURyc1M0RUhYREV6SGRmaVNHV1VDb2VRbVZoWTlmOUdpX3VPRTBuaTJZYnFSMktVMEFndWJCdzNvekhPZw?oc=5",
+        "published_at": "2026-12-26T17:16:45Z"
+      },
+      {
+        "headline": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile - Reuters",
+        "summary": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5",
+        "published_at": "2026-12-26T17:11:21Z"
+      },
+      {
+        "headline": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says - Reuters",
+        "summary": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOTlmcDVXV2YzVHdBQmptLWxnUUl1R3hGNEpBMW9wVG5aRTlXSXVvbHh1eTRYZjRvNXk3bG5tcE5xSUpjY0QyYm9kc04yN2ZXNWlUeDI4TVZXWDdaSEhCWVN0aldyeTdCeWp4SFRxZDhlNFppM2RkX3hvaURhM0Y0dFhDZUNaYkZ2QWVDWF90MVdoaXVyM2pfS3Fnal9id3gyUk5DelpvTU4ycVg0bERPN1B3?oc=5",
+        "published_at": "2026-12-26T15:16:36Z"
+      },
+      {
+        "headline": "Iraq puts security forces on highest alert nationwide after Kataib Hezbollah threats - Reuters",
+        "summary": "Iraq puts security forces on highest alert nationwide after Kataib Hezbollah threats\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaWg5RkZ5b0hKQnZaYUtNeE0zSHR1WTVDRElMWGltNkVscUtxaW5mYlRTTEFXcjJpOXFFTk9UNjdINUlDbENRY2ZYZFFhdEVTdUFzR3lLZVI0Zkt6UmNpWW5rd3BRdmdDSnpjYk40OE8wdzI4bk44dmZwSzhpWTlnbGZBdTVzanZJOXludU1oZTdDVFRHVHR0UXkwY3p5SEdMd2Myb0Z2Z1o4a2U3bjBzbXFjTkV6ZTV3SWs5RGE2T1BGQ1lKT2c?oc=5",
+        "published_at": "2026-12-26T14:06:09Z"
+      },
+      {
+        "headline": "From desert skies to Gulf buyers, Libya's falcons offer lifeline to hard-up workers - Reuters",
+        "summary": "From desert skies to Gulf buyers, Libya's falcons offer lifeline to hard-up workers\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQjVBdTU3OVZtT25seW9ReFEzRnA5OTFwb1RFVklPc05oUC1RekRkZXhiY2thUkg1VHc4SlpScXNsOWJsZ3Rja1Z6R0pHVnY2UUNtMlZyalppNDd3N2E3LUE1NEhrcnFIS1ZHakJhUFRSZ3dVZ2IyWEowTDlUdGFaS19YUWV1a0plaVRnMnBjWHlNNGN6S280c24tYTZmbS1pZTBmN3VTRFh4R2tNODlGV01fZVR2eE93TXk4d1B5Z3N4Zw?oc=5",
+        "published_at": "2026-12-26T11:35:15Z"
+      },
+      {
+        "headline": "Boko Haram attack kills 56 Chadian soldiers, army statement says - Reuters",
+        "summary": "Boko Haram attack kills 56 Chadian soldiers, army statement says\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5",
+        "published_at": "2026-12-26T09:04:52Z"
+      },
+      {
+        "headline": "South Korea says suspected AI hack exposes data of 860,000 travellers - Reuters",
+        "summary": "South Korea says suspected AI hack exposes data of 860,000 travellers\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5",
+        "published_at": "2026-12-26T05:01:53Z"
+      },
+      {
+        "headline": "Myanmar's military-backed leader to visit China ahead of peace conference - Reuters",
+        "summary": "Myanmar's military-backed leader to visit China ahead of peace conference\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNEI0VHI1VEJ1YzBoRXJYdDVyUTQ3MXh5NTVyQ2tTM1FjdmtXdHFUSU94V2N5bkdGeUhxX082VEh3NFp0YzdjUEl0WGRsMVdIMkkyN3d5bkF1WTFUcWJkQXJRSVc0RnFtaEpaY0RaVTVKV0xHcmI5c0RuY3FnOGktX193S0Vad044Y2tiem9MSV9Oc3A5WU9RbnNfZ1hjanhmOG1BTU45bFdtRXd0MXZrSTFHakg?oc=5",
+        "published_at": "2026-12-26T02:04:58Z"
+      }
+    ]
+  },
+  "macro": {
+    "dxy": 106.1502,
+    "dxy_lean": "neutral",
+    "dxy_source": "computed_ice_formula",
+    "dxy_calculation_note": "Computed from Alpha Vantage FX_DAILY closes (EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF) using ICE's published DXY formula. Null if any of the six FX pairs failed to fetch.",
+    "broad_dollar_index": 125.8799,
+    "broad_dollar_index_lean": "neutral",
+    "broad_dollar_index_note": "FRED DTWEXBGS (Nominal Broad U.S. Dollar Index, base Jan 2006=100) \u2014 a different, broader basket than ICE DXY. Not comparable in scale to dxy above.",
+    "spy_close": 740.23,
+    "spy_change_pct": 0.0,
+    "spy_lean": "neutral",
+    "vix_close": 15.68,
+    "vix_lean": "bullish",
+    "coinbase_btc_price_usd": 49360.28,
+    "coinbase_premium_pct": -0.007536,
+    "coinbase_premium_lean": "neutral"
+  },
+  "tech_equities": {
+    "fetched_at": "2026-12-26T21:10:09 UTC",
+    "stocks": {
+      "NVDA": {
+        "close": 141.83,
+        "change_pct": 0.7244,
+        "prev_close": 140.81
+      },
+      "AMD": {
+        "close": 481.1,
+        "change_pct": -1.3371,
+        "prev_close": 487.62
+      },
+      "TSM": {
+        "close": 348.11,
+        "change_pct": -0.4974,
+        "prev_close": 349.85
+      },
+      "SMCI": {
+        "close": 27.68,
+        "change_pct": 1.0219,
+        "prev_close": 27.4
+      },
+      "005930.KS": {
+        "close": null,
+        "change_pct": null,
+        "prev_close": null
+      },
+      "QQQ": {
+        "close": 680.84,
+        "change_pct": 0.5286,
+        "prev_close": 677.26
+      },
+      "SOXX": {
+        "close": 141.76,
+        "change_pct": -0.9572,
+        "prev_close": 143.13
+      }
+    },
+    "tech_sector_lean": "bullish"
+  },
+  "etf_flows": {
+    "source": "sosovalue",
+    "data_date": "2026-12-24",
+    "total_net_inflow_usd": 281710395.5,
+    "total_net_assets_usd": 55703178935.74,
+    "total_value_traded_usd": 2512010032.1,
+    "cum_net_inflow_usd": 49077100325.18,
+    "flow_lean": "bullish",
+    "fetch_note": null
+  },
+  "liquidation_map": {
+    "source": "binance_futures",
+    "window_hours": 24,
+    "band_pct": 5.0,
+    "btc_reference_price": 49364,
+    "liq_clusters_above_usd": null,
+    "liq_clusters_below_usd": null,
+    "liq_pressure_lean": null,
+    "liq_count_above": 0,
+    "liq_count_below": 0,
+    "fetch_note": null
+  },
+  "sentiment": {
+    "fear_greed_value": 13,
+    "fear_greed_label": "Extreme fear",
+    "fear_greed_lean": "bullish"
+  },
+  "news": {
+    "source": "rss",
+    "article_count_24h": 9,
+    "positive_count": 2,
+    "negative_count": 3,
+    "neutral_count": 4,
+    "sentiment_ratio": 0.2222,
+    "news_volume_lean": "bearish",
+    "news_spike": false,
+    "top_headlines": [
+      {
+        "title": "North Korean hackers breached two Binance executives\u2019 computers before separate group stole $6.3 billion: WSJ",
+        "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+        "published_at": "2026-12-26T19:09:56+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Coinbase loses $86 million, more than last quarter\u2019s operating income, to Christmas Day hack: onchain data",
+        "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+        "published_at": "2026-12-26T18:12:39+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "US crypto regulation: The year in review and what\u2019s at stake in 2027",
+        "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-26T18:00:00+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Solana Price Tests $60. What Are 2.2 Million VPN Users Worth to SOL?",
+        "url": "https://bitcoinist.com/solana-price-sentinel-vpn/",
+        "published_at": "2026-12-26T17:29:39+00:00",
+        "source": "Bitcoinist.com",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+        "url": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+        "published_at": "2026-12-26T17:01:03+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Bitcoin Halving Returns Flip From a 143% Gain to a 23% Loss",
+        "url": "https://bitcoinist.com/bitcoin-halving-returns/",
+        "published_at": "2026-12-26T15:28:36+00:00",
+        "source": "Bitcoinist.com",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Every AI Tool You Need in 2027",
+        "url": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
+        "published_at": "2026-12-26T15:01:03+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "EU\u2019s MiCA crypto register shows cracks 2 years after rollout",
+        "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-26T12:00:00+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+        "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-25T21:50:46+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      }
+    ]
+  },
+  "signal_summary": {
+    "signals_evaluated": 17,
+    "signals_available": 16,
+    "signals_null": 1,
+    "bullish_count": 4,
+    "bearish_count": 4,
+    "neutral_count": 8,
+    "overall_lean": "neutral",
+    "signals": {
+      "market_cap_direction_lean": "bearish",
+      "btc_dominance_lean": "neutral",
+      "altcoin_season_lean": "bearish",
+      "btc_direction_lean": "neutral",
+      "btc_funding_lean": "neutral",
+      "btc_ls_lean": "neutral",
+      "eth_btc_lean": "bearish",
+      "dxy_lean": "neutral",
+      "broad_dollar_index_lean": "neutral",
+      "spy_lean": "neutral",
+      "vix_lean": "bullish",
+      "fear_greed_lean": "bullish",
+      "news_volume_lean": "bearish",
+      "tech_sector_lean": "bullish",
+      "coinbase_premium_lean": "neutral",
+      "etf_flow_lean": "bullish",
+      "liq_pressure_lean": null
+    }
+  },
+  "fetch_errors": [
+    "Finnhub 005930.KS quote \u2014 HTTP 403",
+    "Binance BTC liquidation clusters \u2014 HTTP 404"
+  ]
+}
