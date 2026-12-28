@@ -1,0 +1,441 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-12-28T21:10:09 UTC",
+    "report_type": "global",
+    "script_version": "2.0.0",
+    "schema_version": "3.0.0"
+  },
+  "market_structure": {
+    "total_market_cap_usd": 1798187927642.97,
+    "total_market_cap_change_24h_pct": -3.1027,
+    "total_volume_24h_usd": 55326114373.16,
+    "btc_dominance_pct": 54.4249,
+    "eth_dominance_pct": 10.5788,
+    "total2_usd": 819526486082.72,
+    "total3_usd": 629299613364.25,
+    "active_cryptocurrencies": 20508,
+    "altcoin_season_index": 7,
+    "altcoin_season_label": "bitcoin_season",
+    "altcoin_season_lean": "bearish",
+    "altcoin_season_data_note": "Computed from 7d returns (CoinGecko free tier does not support 90d window)",
+    "top_gainers": [
+      {
+        "symbol": "MAGMA",
+        "name": "Magma Finance",
+        "price_change_24h_pct": 146.1818,
+        "price_usd": 1.15,
+        "market_cap_usd": 219267784
+      },
+      {
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "price_change_24h_pct": 11.5936,
+        "price_usd": 36.27,
+        "market_cap_usd": 1808955014
+      },
+      {
+        "symbol": "DIEM",
+        "name": "Diem",
+        "price_change_24h_pct": 10.604,
+        "price_usd": 2614.62,
+        "market_cap_usd": 98746086
+      },
+      {
+        "symbol": "PREDICT",
+        "name": "Predict.fun",
+        "price_change_24h_pct": 7.7599,
+        "price_usd": 0.750617,
+        "market_cap_usd": 120098789
+      },
+      {
+        "symbol": "SOSO",
+        "name": "SoSoValue",
+        "price_change_24h_pct": 4.6118,
+        "price_usd": 0.250331,
+        "market_cap_usd": 91913652
+      }
+    ],
+    "top_losers": [
+      {
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price_change_24h_pct": -18.7231,
+        "price_usd": 0.463989,
+        "market_cap_usd": 333436411
+      },
+      {
+        "symbol": "FF",
+        "name": "Falcon Finance",
+        "price_change_24h_pct": -17.2302,
+        "price_usd": 0.03042331,
+        "market_cap_usd": 114062055
+      },
+      {
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price_change_24h_pct": -11.5351,
+        "price_usd": 0.053026,
+        "market_cap_usd": 428223564
+      },
+      {
+        "symbol": "QRL",
+        "name": "Quantum Resistant Ledger",
+        "price_change_24h_pct": -9.4313,
+        "price_usd": 1.14,
+        "market_cap_usd": 89087874
+      },
+      {
+        "symbol": "BAT",
+        "name": "Basic Attention",
+        "price_change_24h_pct": -9.3552,
+        "price_usd": 0.06108,
+        "market_cap_usd": 91365296
+      }
+    ]
+  },
+  "btc": {
+    "price_usd": 48699,
+    "price_change_24h_pct": -2.0792,
+    "price_change_7d_pct": 8.4648,
+    "market_cap_usd": 980030727576,
+    "volume_24h_usd": 23311908360,
+    "direction": "bearish",
+    "oi_usd": 5728331006.12,
+    "funding_rate_latest": 3.993e-05,
+    "funding_rate_7d_avg": 6.111476190476191e-05,
+    "funding_lean": "neutral",
+    "long_short_ratio": 1.7375,
+    "long_account_pct": 63.47,
+    "short_account_pct": 36.53,
+    "btc_ls_lean": "bearish"
+  },
+  "eth": {
+    "price_usd": 1558.15,
+    "price_change_24h_pct": -1.8573,
+    "price_change_7d_pct": 5.0704,
+    "market_cap_usd": 190645778591,
+    "volume_24h_usd": 7386143710,
+    "eth_btc_ratio": 0.031996,
+    "eth_btc_lean": "bearish"
+  },
+  "defi": {
+    "total_defi_tvl_usd": 60274125846.46,
+    "stablecoin_market_cap_usd": 280360946436.23,
+    "stablecoin_dominance_pct": 15.5913
+  },
+  "macro_news": {
+    "source": "finnhub",
+    "article_count_24h": 64,
+    "headlines": [
+      {
+        "headline": "US prepared for Cuba retaliation that never came - Reuters",
+        "summary": "US prepared for Cuba retaliation that never came\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ3VYYlNkVmJEaXM5NU1wMzJlNVpMVzZ0anVKMVJ2SWRxS3NsVlpxdVdpRU5xWk5QT3Z4NjVyTjMybDVaS3JKNVBXRDdHSXhtLXpYbW96akpFdk10T2Z5Q1Q1YVlFbGxJLWgtbFltQjNsWW1RWVVIclRrMEZCdTNoNHV1OTVrOEt1MXp0MmdMNHUtaW9wOGI2Sk1Bcw?oc=5",
+        "published_at": "2026-12-28T19:38:08Z"
+      },
+      {
+        "headline": "Trump calls Cuba 'direct threat' to US after ordering overnight attacks on Havana - Reuters",
+        "summary": "Trump calls Cuba 'direct threat' to US after ordering overnight attacks on Havana\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
+        "published_at": "2026-12-28T19:32:19Z"
+      },
+      {
+        "headline": "Reuters | Breaking International News & Views - Reuters",
+        "summary": "Reuters | Breaking International News & Views\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE8tZ2hNa2FhcURvbGFUZGY4clA5d1FnWlJWbnIzV2dfOFVDdDRNQ25lY2s2dzFLV2ZYRHBldA?oc=5",
+        "published_at": "2026-12-28T18:59:17Z"
+      },
+      {
+        "headline": "The housing market is still struggling, but prices keep rising. Here's why",
+        "summary": "Home sales are falling, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
+        "published_at": "2026-12-28T18:35:11Z"
+      },
+      {
+        "headline": "US attack on Cuba pressures world stocks, lifts dollar - Reuters",
+        "summary": "US attack on Cuba pressures world stocks, lifts dollar\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
+        "published_at": "2026-12-28T18:35:06Z"
+      },
+      {
+        "headline": "Cuba strikes spur Democrats to seek limits on Trump's war powers - Reuters",
+        "summary": "Cuba strikes spur Democrats to seek limits on Trump's war powers\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWVhvZzkyWkJwallFSUVBUFBfeTJsR2R1MUxOcWZweGhEZi1vNFo0c0NUeFNVVWpPeUNjMjZSQTcxSmJOckstRTZlQU1pZWhvaHNEUGhNZDNRTGVIRTlZSU55d2ljVkpkcEx4RTFBRmFMaTFKOVlVZi1pNGdNM25HTS1qbkFGRnhnRFllekpEenktaGtuNE5SenU2REtsVjBsQl8xZ29rUkE0M3hCWWNJ?oc=5",
+        "published_at": "2026-12-28T18:30:05Z"
+      },
+      {
+        "headline": "Trump's Cuba strikes defy voters' midterm rebuke - Reuters",
+        "summary": "Trump's Cuba strikes defy voters' midterm rebuke\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWG53Nnd5c1M2V2IzdDRzVTQ2NFZGTlhrVnRzbWx4S1NETHEydlBPOVRGZ1RGWUhJUUdqQW1LY3YxeDFGMjg0a0RXTHJVUTNvczBJdWt3djRuLTgtYUJIT3lIMEtldmhJUXhwcDhPbkNzaTlrek0xTTBpdGZiZTRFeUZKS1FpQ3kyd29wc1l3T05YcFRDYWw1SHp5VFpPZw?oc=5",
+        "published_at": "2026-12-28T18:25:07Z"
+      },
+      {
+        "headline": "Oil prices edge lower, shaking off US strike on Cuba - Reuters",
+        "summary": "Oil prices edge lower, shaking off US strike on Cuba\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5",
+        "published_at": "2026-12-28T17:24:42Z"
+      },
+      {
+        "headline": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
+        "summary": "Nvidia could be the surprise 'contrarian' pick of 2027",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
+        "published_at": "2026-12-28T16:59:21Z"
+      },
+      {
+        "headline": "Six wounded in shooting at Sikh temple in California - Reuters",
+        "summary": "Six wounded in shooting at Sikh temple in California\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSE1aSEd5UFhXOE93dGdFSmpGYk1WRlpWZkFOQTVmdVJnbWFFWS1ic3JFcTBDb1VpVmttSzlhZUdrSUxGUDFxQ2NoNnVFNFQxUjlmMnRjVkRsV2dXa2k3ZWRsSC05NUdxUkRZd3RXZmhNaHV4VkZUcUV3ZU9qcGFEMFQ2TUs3bnI0Q0tpRU5pMnJ1NTRJSFVsY0QtYmVQS240SXZDXw?oc=5",
+        "published_at": "2026-12-28T16:58:39Z"
+      }
+    ]
+  },
+  "macro": {
+    "dxy": 106.1502,
+    "dxy_lean": "neutral",
+    "dxy_source": "computed_ice_formula",
+    "dxy_calculation_note": "Computed from Alpha Vantage FX_DAILY closes (EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF) using ICE's published DXY formula. Null if any of the six FX pairs failed to fetch.",
+    "broad_dollar_index": 125.8799,
+    "broad_dollar_index_lean": "neutral",
+    "broad_dollar_index_note": "FRED DTWEXBGS (Nominal Broad U.S. Dollar Index, base Jan 2006=100) \u2014 a different, broader basket than ICE DXY. Not comparable in scale to dxy above.",
+    "spy_close": 740.23,
+    "spy_change_pct": 0.7884,
+    "spy_lean": "bullish",
+    "vix_close": 14.82,
+    "vix_lean": "bullish",
+    "coinbase_btc_price_usd": 48640.08,
+    "coinbase_premium_pct": -0.120988,
+    "coinbase_premium_lean": "bearish"
+  },
+  "tech_equities": {
+    "fetched_at": "2026-12-28T21:10:09 UTC",
+    "stocks": {
+      "NVDA": {
+        "close": 141.85,
+        "change_pct": 0.0141,
+        "prev_close": 141.83
+      },
+      "AMD": {
+        "close": 484.13,
+        "change_pct": 0.6298,
+        "prev_close": 481.1
+      },
+      "TSM": {
+        "close": 348.03,
+        "change_pct": -0.023,
+        "prev_close": 348.11
+      },
+      "SMCI": {
+        "close": 26.73,
+        "change_pct": -3.4321,
+        "prev_close": 27.68
+      },
+      "005930.KS": {
+        "close": null,
+        "change_pct": null,
+        "prev_close": null
+      },
+      "QQQ": {
+        "close": 678.67,
+        "change_pct": -0.3187,
+        "prev_close": 680.84
+      },
+      "SOXX": {
+        "close": 142.61,
+        "change_pct": 0.5996,
+        "prev_close": 141.76
+      }
+    },
+    "tech_sector_lean": "bullish"
+  },
+  "etf_flows": {
+    "source": "sosovalue",
+    "data_date": "2026-12-24",
+    "total_net_inflow_usd": 281710395.5,
+    "total_net_assets_usd": 55703178935.74,
+    "total_value_traded_usd": 2512010032.1,
+    "cum_net_inflow_usd": 49077100325.18,
+    "flow_lean": "bullish",
+    "fetch_note": null
+  },
+  "liquidation_map": {
+    "source": "binance_futures",
+    "window_hours": 24,
+    "band_pct": 5.0,
+    "btc_reference_price": 48699,
+    "liq_clusters_above_usd": null,
+    "liq_clusters_below_usd": null,
+    "liq_pressure_lean": null,
+    "liq_count_above": 0,
+    "liq_count_below": 0,
+    "fetch_note": null
+  },
+  "sentiment": {
+    "fear_greed_value": 12,
+    "fear_greed_label": "Extreme fear",
+    "fear_greed_lean": "bullish"
+  },
+  "news": {
+    "source": "rss",
+    "article_count_24h": 40,
+    "positive_count": 4,
+    "negative_count": 6,
+    "neutral_count": 30,
+    "sentiment_ratio": 0.1,
+    "news_volume_lean": "bearish",
+    "news_spike": true,
+    "top_headlines": [
+      {
+        "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+        "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-28T20:56:12+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Strategy Raised $300 Million and Didn\u2019t Buy a Single Bitcoin",
+        "url": "https://bitcoinist.com/strategy-bitcoin-buying-streak/",
+        "published_at": "2026-12-28T20:35:29+00:00",
+        "source": "Bitcoinist.com",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules",
+        "url": "https://decrypt.co/385708/china-ai-law-safety-liability-rules",
+        "published_at": "2026-12-28T20:29:52+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Coinbase Calls Christmas Theft \u2018Small.\u2019 Trackers Flag $86M in 34 Minutes",
+        "url": "https://bitcoinist.com/coinbase-christmas-theft/",
+        "published_at": "2026-12-28T20:02:29+00:00",
+        "source": "Bitcoinist.com",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
+        "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-28T19:40:06+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+        "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-28T19:17:10+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
+        "url": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
+        "published_at": "2026-12-28T18:56:30+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
+        "url": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936",
+        "published_at": "2026-12-28T18:45:16+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
+        "url": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
+        "published_at": "2026-12-28T17:50:47+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
+        "url": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
+        "published_at": "2026-12-28T16:58:01+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      }
+    ]
+  },
+  "signal_summary": {
+    "signals_evaluated": 17,
+    "signals_available": 16,
+    "signals_null": 1,
+    "bullish_count": 5,
+    "bearish_count": 7,
+    "neutral_count": 4,
+    "overall_lean": "neutral",
+    "signals": {
+      "market_cap_direction_lean": "bearish",
+      "btc_dominance_lean": "neutral",
+      "altcoin_season_lean": "bearish",
+      "btc_direction_lean": "bearish",
+      "btc_funding_lean": "neutral",
+      "btc_ls_lean": "bearish",
+      "eth_btc_lean": "bearish",
+      "dxy_lean": "neutral",
+      "broad_dollar_index_lean": "neutral",
+      "spy_lean": "bullish",
+      "vix_lean": "bullish",
+      "fear_greed_lean": "bullish",
+      "news_volume_lean": "bearish",
+      "tech_sector_lean": "bullish",
+      "coinbase_premium_lean": "bearish",
+      "etf_flow_lean": "bullish",
+      "liq_pressure_lean": null
+    }
+  },
+  "fetch_errors": [
+    "Finnhub 005930.KS quote \u2014 HTTP 403",
+    "Binance BTC liquidation clusters \u2014 HTTP 404"
+  ]
+}
