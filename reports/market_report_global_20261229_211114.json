@@ -1,0 +1,441 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-12-29T21:10:10 UTC",
+    "report_type": "global",
+    "script_version": "2.0.0",
+    "schema_version": "3.0.0"
+  },
+  "market_structure": {
+    "total_market_cap_usd": 1782756195991.21,
+    "total_market_cap_change_24h_pct": -3.6619,
+    "total_volume_24h_usd": 52320368338.82,
+    "btc_dominance_pct": 54.2517,
+    "eth_dominance_pct": 10.5507,
+    "total2_usd": 815581085650.75,
+    "total3_usd": 627487248975.39,
+    "active_cryptocurrencies": 20520,
+    "altcoin_season_index": 17,
+    "altcoin_season_label": "bitcoin_season",
+    "altcoin_season_lean": "bearish",
+    "altcoin_season_data_note": "Computed from 7d returns (CoinGecko free tier does not support 90d window)",
+    "top_gainers": [
+      {
+        "symbol": "MAGMA",
+        "name": "Magma Finance",
+        "price_change_24h_pct": 200.5741,
+        "price_usd": 3.45,
+        "market_cap_usd": 655238337
+      },
+      {
+        "symbol": "ICNT",
+        "name": "Impossible Cloud Network Token",
+        "price_change_24h_pct": 29.2291,
+        "price_usd": 0.345299,
+        "market_cap_usd": 87443426
+      },
+      {
+        "symbol": "GRASS",
+        "name": "Grass",
+        "price_change_24h_pct": 16.5053,
+        "price_usd": 0.340626,
+        "market_cap_usd": 254217371
+      },
+      {
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price_change_24h_pct": 10.0737,
+        "price_usd": 0.058402,
+        "market_cap_usd": 471578896
+      },
+      {
+        "symbol": "\u5e01\u5b89\u4eba\u751f",
+        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+        "price_change_24h_pct": 7.5525,
+        "price_usd": 0.583217,
+        "market_cap_usd": 583204710
+      }
+    ],
+    "top_losers": [
+      {
+        "symbol": "LIT",
+        "name": "Lighter",
+        "price_change_24h_pct": -14.0035,
+        "price_usd": 2.18,
+        "market_cap_usd": 546449706
+      },
+      {
+        "symbol": "FF",
+        "name": "Falcon Finance",
+        "price_change_24h_pct": -13.5645,
+        "price_usd": 0.0263292,
+        "market_cap_usd": 104069622
+      },
+      {
+        "symbol": "BTSE",
+        "name": "BTSE Token",
+        "price_change_24h_pct": -13.0159,
+        "price_usd": 1.37,
+        "market_cap_usd": 221278617
+      },
+      {
+        "symbol": "RAIN",
+        "name": "Rain",
+        "price_change_24h_pct": -8.5935,
+        "price_usd": 0.0014898,
+        "market_cap_usd": 1232472157
+      },
+      {
+        "symbol": "HASH",
+        "name": "Provenance Blockchain",
+        "price_change_24h_pct": -7.1042,
+        "price_usd": 0.00578757,
+        "market_cap_usd": 358279292
+      }
+    ]
+  },
+  "btc": {
+    "price_usd": 48034,
+    "price_change_24h_pct": -1.361,
+    "price_change_7d_pct": 5.5413,
+    "market_cap_usd": 966653325038,
+    "volume_24h_usd": 21515076177,
+    "direction": "bearish",
+    "oi_usd": 5759988896.19,
+    "funding_rate_latest": 8.108e-05,
+    "funding_rate_7d_avg": 6.422761904761904e-05,
+    "funding_lean": "neutral",
+    "long_short_ratio": 1.918,
+    "long_account_pct": 65.73,
+    "short_account_pct": 34.27,
+    "btc_ls_lean": "bearish"
+  },
+  "eth": {
+    "price_usd": 1537.42,
+    "price_change_24h_pct": -1.3102,
+    "price_change_7d_pct": 3.5376,
+    "market_cap_usd": 188098434177,
+    "volume_24h_usd": 6909585526,
+    "eth_btc_ratio": 0.032007,
+    "eth_btc_lean": "bearish"
+  },
+  "defi": {
+    "total_defi_tvl_usd": 59832078049.9,
+    "stablecoin_market_cap_usd": 280492946715.87,
+    "stablecoin_dominance_pct": 15.7337
+  },
+  "macro_news": {
+    "source": "finnhub",
+    "article_count_24h": 72,
+    "headlines": [
+      {
+        "headline": "What new memory price forecasts mean for Micron \u2014 plus, Starbucks experiments",
+        "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/29/what-new-memory-price-forecasts-mean-for-micron-plus-starbucks-experiments.html",
+        "published_at": "2026-12-29T19:27:36Z"
+      },
+      {
+        "headline": "North Korea stole virtual assets worth $6.9 billion in 2026, Seoul says - Reuters",
+        "summary": "North Korea stole virtual assets worth $6.9 billion in 2026, Seoul says\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcWloTm95WVl5TC1UUV9xVVB1cHFIX3JJX08zbEVwZG5LYVRCWWt6MDVNSXE4aFlvZlh1eFVWM01abjFmbG5fNWg2WlplRkx0SGhLNXUxSkppU0VRTV9kRlFac1I4S2IxR3NzV3lxdVU3eTRJMktnd3otQjdpUmJFYU02d25ISkpkZzhtUFl5bWg1NkN4SE1ZQ0d4WmJNWmQtbnZBUTFyZXBBTjlYak9hOHE0c0dXTERJSUE?oc=5",
+        "published_at": "2026-12-29T19:27:18Z"
+      },
+      {
+        "headline": "Yemen's Houthis say Saudi airstrike kills 37 in Mocha - Reuters",
+        "summary": "Yemen's Houthis say Saudi airstrike kills 37 in Mocha\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV21raHNRM2VLTFpoX2h1MWhSc2FsdGRzc2lCMG5ra0JBM1lpMTk1Y3djNXBoVjNxeDVEVHVfeGg5bDR4elkyM29kamJMbHF5cVJIMUFOeVFYNC11aHE1S1gxcld6LXhJNjJ5cXd2UWwxY2U3ejJLb0xzNTdQelhjSlZreWpJS25WQ0M4Z1JaMjBoZXpsNUZZbURhUmdVeUd3MGV1dTd6WV9ZckpyWjZ1aThMQ1dNbGZqWWtibE9na3dXQmxheGtGcg?oc=5",
+        "published_at": "2026-12-29T19:10:08Z"
+      },
+      {
+        "headline": "Trump faces mounting questions over Cuba strikes as US considers next moves - Reuters",
+        "summary": "Trump faces mounting questions over Cuba strikes as US considers next moves\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZHBqYWV3SklKbU53TC10N1R2RU5pYldDVTRHUHpiVl9MSllwRWRSa0Roa190WVA5ZTROQUYySHE0TmxoemVadVhsQ19kWnFteDhmclNtX05mQ3h1a0Z6NUo5N3Y5ZkhJM1VubDZOMWpLR2dXSFowU0paQ3JSMDVFVzNjYmlybVEyX1JiUDRRcVhzOGppRWdzVnV0Sm9Pb1k2M0JKV0h1TlhsLXhrSEtsNHNYek56cEk0NnBoRGF1Zw?oc=5",
+        "published_at": "2026-12-29T18:57:52Z"
+      },
+      {
+        "headline": "At least five people killed in Russian strikes on Ukraine's Zaporizhzhia, governor says - Reuters",
+        "summary": "At least five people killed in Russian strikes on Ukraine's Zaporizhzhia, governor says\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMWhUb2ZmcnFxb2VyVFhlaU5JYk1EaGxtQ29IRGJicmltcUlHcm11SVhJQktrX2FqTUk3aENiZ2xSZm5UU3ZsdnA2b05sa0tBMTFyaHlPT0w1Tk0zX01VeWxJV3drSFRUZVlpY2h5VWoxdXJjM3hCMG44cXRXZ0EtWUlzd1JIY1BTeUl4eV9YVzRIUXljOGZYXzdsVmxVUDc2X3Y4anYzSWRuTXh4UnhmZHJUam5nUjV0Um9rdUFaZU12UlE?oc=5",
+        "published_at": "2026-12-29T18:33:24Z"
+      },
+      {
+        "headline": "If you trade on prediction markets, avoid these 4 types of wagers, experts say",
+        "summary": "Experts flag four prediction market risks, from unclear settlement rules to thin trading and parlays. Here\u2019s what to look for before you trade.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/make-it/2026/12/29/prediction-market-contracts-to-avoid.html",
+        "published_at": "2026-12-29T16:56:12Z"
+      },
+      {
+        "headline": "Amazon shares are doing something unusual",
+        "summary": "Amazon options are rich compared to how the underlying stock has moved. Here's how to profit.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html",
+        "published_at": "2026-12-29T16:55:33Z"
+      },
+      {
+        "headline": "Nissan to recall more than 196,000 US vehicles over rearview camera glitch, NHTSA says - Reuters",
+        "summary": "Nissan to recall more than 196,000 US vehicles over rearview camera glitch, NHTSA says\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNm4wUnJiWThVUXlzelNJaUgzUGJBbzZ5NUEzTjB0cHFoR2pHOXNNTmFTYXF3V0wyNEFhcjJqaF8wZzRLZEJSdGRIcld1c05iYUs5MDhvMnZjUWhNYmIxeWdtWGkySlVuNDNTSURyQ3pHQ3lIVE1QdmtpYi10Rk1abU1HdjhtNGI2LVhFVFk0eUNfQk0yWlBZV3M2NjFLdHp6YkhyVFh5VVBoajRQcEstSGZrR1dGR1Y3NHpN?oc=5",
+        "published_at": "2026-12-29T16:37:46Z"
+      },
+      {
+        "headline": "Trump\u2019s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
+        "summary": "Trump\u2019s Cuba allegations revive Cold War-era accusations against civil rights groups\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeDBIR3BzcDJpdlFiMHN0dHdPUlRXU2VhTE5fWjEtQUtlUjBycjNIRnVGdTBIMUxCQU9KLVU5ZmdmaXJnVDh4TmIzU2pWVENLN3l1Nm8wTjM3RHN5U0V1bExKc2E3dUc3TWFackZRQ0JUMzdOX1c3SGNfMlpSUk1pb3JldUpuUkxvZnE0VGdnNzJYX3J0QXdtX0NJOWF1clNoMmtDa1prZmVnMDJaUWF5LWhQTWRPS2I3WmVnV3I2aDVudjVxbVNtdQ?oc=5",
+        "published_at": "2026-12-29T16:33:22Z"
+      },
+      {
+        "headline": "German police suspect deliberate blast after deadly building collapse - Reuters",
+        "summary": "German police suspect deliberate blast after deadly building collapse\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbzNKWlVrSEpqZkFxcTB5QTdpR0hGX2Q3OUMtLTJISmF2dk42VU1NRjhuaVhkT2FDbEkzMWYtNC1hdVZSTWktekp6NWlpY0VDN1c5a1pFdlNWeTRpZjkybkhnZTNPVFlFQlZ4bm9fZ0JLcEdSUDlabkhsS0YyaTFHVjV5TGtFYTMwY05ZTm1vUlJvZG9uV0FGRUhjbW9URm0tZU83VThIZ3h3MmRFWVQ4QjlNSWk?oc=5",
+        "published_at": "2026-12-29T16:24:05Z"
+      }
+    ]
+  },
+  "macro": {
+    "dxy": 106.4367,
+    "dxy_lean": "neutral",
+    "dxy_source": "computed_ice_formula",
+    "dxy_calculation_note": "Computed from Alpha Vantage FX_DAILY closes (EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF) using ICE's published DXY formula. Null if any of the six FX pairs failed to fetch.",
+    "broad_dollar_index": 125.3748,
+    "broad_dollar_index_lean": "neutral",
+    "broad_dollar_index_note": "FRED DTWEXBGS (Nominal Broad U.S. Dollar Index, base Jan 2006=100) \u2014 a different, broader basket than ICE DXY. Not comparable in scale to dxy above.",
+    "spy_close": 738.58,
+    "spy_change_pct": -0.2229,
+    "spy_lean": "neutral",
+    "vix_close": 15.43,
+    "vix_lean": "neutral",
+    "coinbase_btc_price_usd": 48028.96,
+    "coinbase_premium_pct": -0.010493,
+    "coinbase_premium_lean": "neutral"
+  },
+  "tech_equities": {
+    "fetched_at": "2026-12-29T21:10:10 UTC",
+    "stocks": {
+      "NVDA": {
+        "close": 140.11,
+        "change_pct": -1.2266,
+        "prev_close": 141.85
+      },
+      "AMD": {
+        "close": 476.95,
+        "change_pct": -1.4831,
+        "prev_close": 484.13
+      },
+      "TSM": {
+        "close": 342.59,
+        "change_pct": -1.5631,
+        "prev_close": 348.03
+      },
+      "SMCI": {
+        "close": 26.34,
+        "change_pct": -1.459,
+        "prev_close": 26.73
+      },
+      "005930.KS": {
+        "close": null,
+        "change_pct": null,
+        "prev_close": null
+      },
+      "QQQ": {
+        "close": 674.72,
+        "change_pct": -0.582,
+        "prev_close": 678.67
+      },
+      "SOXX": {
+        "close": 139.97,
+        "change_pct": -1.8512,
+        "prev_close": 142.61
+      }
+    },
+    "tech_sector_lean": "bearish"
+  },
+  "etf_flows": {
+    "source": "sosovalue",
+    "data_date": "2026-12-28",
+    "total_net_inflow_usd": 147869616.0,
+    "total_net_assets_usd": 56117895732.13,
+    "total_value_traded_usd": 1408224818.8,
+    "cum_net_inflow_usd": 49224969941.18,
+    "flow_lean": "bullish",
+    "fetch_note": null
+  },
+  "liquidation_map": {
+    "source": "binance_futures",
+    "window_hours": 24,
+    "band_pct": 5.0,
+    "btc_reference_price": 48034,
+    "liq_clusters_above_usd": null,
+    "liq_clusters_below_usd": null,
+    "liq_pressure_lean": null,
+    "liq_count_above": 0,
+    "liq_count_below": 0,
+    "fetch_note": null
+  },
+  "sentiment": {
+    "fear_greed_value": 12,
+    "fear_greed_label": "Extreme fear",
+    "fear_greed_lean": "bullish"
+  },
+  "news": {
+    "source": "rss",
+    "article_count_24h": 39,
+    "positive_count": 5,
+    "negative_count": 6,
+    "neutral_count": 28,
+    "sentiment_ratio": 0.1282,
+    "news_volume_lean": "bearish",
+    "news_spike": true,
+    "top_headlines": [
+      {
+        "title": "Ethereum to pause attester slashing amid AI security concerns",
+        "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-29T20:35:54+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "FBI Investigates Hack That Stole Code From Google\u2019s Most Powerful AI Model",
+        "url": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
+        "published_at": "2026-12-29T20:34:57+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
+        "url": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
+        "published_at": "2026-12-29T20:08:10+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Bitcoin Supply Aged 6 to 12 Months Fell by 585,000 BTC. Was It Sold?",
+        "url": "https://bitcoinist.com/bitcoin-supply-585000-btc/",
+        "published_at": "2026-12-29T19:51:58+00:00",
+        "source": "Bitcoinist.com",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
+        "url": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
+        "published_at": "2026-12-29T19:16:03+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Crypto Liquidations Hit $258 Million. Two Hours Later, Bulls Had It Worse",
+        "url": "https://bitcoinist.com/crypto-liquidations-258-million-bitcoin-magma/",
+        "published_at": "2026-12-29T19:13:49+00:00",
+        "source": "Bitcoinist.com",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Argentina rules out crypto payments for citizenship amid economic recession",
+        "url": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-29T19:07:10+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Judge halts CFTC approval of single-stock perpetual futures, says agency \u2018acted unlawfully\u2019",
+        "url": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
+        "published_at": "2026-12-29T18:54:26+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Would You Let an AI Agent Trade Without Asking? One in Eight Brits Say Yes",
+        "url": "https://decrypt.co/385758/fca-uk-adults-ai-agents-invest-without-approving-trade",
+        "published_at": "2026-12-29T18:31:02+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+        "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-29T17:41:49+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      }
+    ]
+  },
+  "signal_summary": {
+    "signals_evaluated": 17,
+    "signals_available": 16,
+    "signals_null": 1,
+    "bullish_count": 2,
+    "bearish_count": 7,
+    "neutral_count": 7,
+    "overall_lean": "neutral",
+    "signals": {
+      "market_cap_direction_lean": "bearish",
+      "btc_dominance_lean": "neutral",
+      "altcoin_season_lean": "bearish",
+      "btc_direction_lean": "bearish",
+      "btc_funding_lean": "neutral",
+      "btc_ls_lean": "bearish",
+      "eth_btc_lean": "bearish",
+      "dxy_lean": "neutral",
+      "broad_dollar_index_lean": "neutral",
+      "spy_lean": "neutral",
+      "vix_lean": "neutral",
+      "fear_greed_lean": "bullish",
+      "news_volume_lean": "bearish",
+      "tech_sector_lean": "bearish",
+      "coinbase_premium_lean": "neutral",
+      "etf_flow_lean": "bullish",
+      "liq_pressure_lean": null
+    }
+  },
+  "fetch_errors": [
+    "Finnhub 005930.KS quote \u2014 HTTP 403",
+    "Binance BTC liquidation clusters \u2014 HTTP 404"
+  ]
+}
