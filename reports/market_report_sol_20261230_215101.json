@@ -1,0 +1,215 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-12-30T21:50:09 UTC",
+    "token": "SOL",
+    "config_file": "configs/solana.json",
+    "script_version": "3.0.0",
+    "schema_version": "3.0.0"
+  },
+  "price_data": {
+    "price_usd": 59.39,
+    "price_change_24h_pct": 0.4836,
+    "price_change_7d_pct": 0.3082,
+    "volume_24h_usd": 1611214320,
+    "market_cap_usd": 35445239797,
+    "volume_to_mcap_ratio": 0.045456,
+    "ath_usd": 293.31,
+    "ath_drawdown_pct": -79.7528,
+    "cex_price_usd": 59.55,
+    "cex_24h_high": 60.92,
+    "cex_24h_low": 58.47,
+    "cex_dex_spread_pct": 0.269406,
+    "volume_on_up_days_usd": 2442557236.942853,
+    "volume_on_down_days_usd": 3361337650.0353904,
+    "volume_lean": "bearish"
+  },
+  "technical_indicators": {
+    "rsi_14": 34.6319,
+    "rsi_lean": "bullish",
+    "macd": {
+      "macd_line": -10.017783,
+      "signal_line": -8.082445,
+      "histogram": -1.935337
+    },
+    "macd_lean": "bearish",
+    "sma_50": 84.3574,
+    "price_vs_sma50_pct": -29.5972,
+    "ema_200": null,
+    "price_vs_ema200_pct": null,
+    "ema200_lean": "neutral",
+    "bollinger_bands": {
+      "upper": 114.068284,
+      "mid": 77.2975,
+      "lower": 40.526716,
+      "width_pct": 95.1409,
+      "position": 0.2655
+    },
+    "bb_lean": "neutral"
+  },
+  "derivatives": {
+    "oi_usd": 571580683.3,
+    "oi_lean": null,
+    "funding_rate_latest": 0.0001,
+    "funding_rate_7d_avg": 4.9945238095238096e-05,
+    "funding_lean": "neutral",
+    "btc_long_short_ratio": 1.8233,
+    "btc_long_account_pct": 64.58,
+    "btc_short_account_pct": 35.42,
+    "btc_ls_lean": "bearish"
+  },
+  "on_chain": {
+    "tvl_usd": 4033654429.0,
+    "tvl_7d_change_pct": 0.3235,
+    "tvl_lean": "neutral",
+    "chain_fees_24h_usd": 6169049.97,
+    "chain_fees_7d_avg_usd": 5634543.38,
+    "chain_fees_lean": "neutral"
+  },
+  "news": {
+    "source": "rss",
+    "article_count_24h": 5,
+    "positive_count": 1,
+    "negative_count": 2,
+    "neutral_count": 2,
+    "sentiment_ratio": 0.2,
+    "news_volume_lean": "bearish",
+    "news_spike": false,
+    "top_headlines": [
+      {
+        "title": "An Anonymous GitHub User May Have Solved One of Math\u2019s Biggest Problems With Claude",
+        "url": "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude",
+        "published_at": "2026-12-30T18:46:04+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
+        "url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
+        "published_at": "2026-12-30T17:01:02+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
+        "url": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
+        "published_at": "2026-12-30T16:36:58+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Solana DEX Volume Fell 76%. Three Price Signals Point to $85 in 2027",
+        "url": "https://bitcoinist.com/solana-price-2027-dex-volume/",
+        "published_at": "2026-12-30T08:37:14+00:00",
+        "source": "Bitcoinist.com",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Solana lender Save to shut down after exploit, citing AI security risks",
+        "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-29T21:59:45+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      }
+    ]
+  },
+  "macro": {
+    "btc_price_usd": 48969.0,
+    "btc_24h_change_pct": 1.958,
+    "btc_direction": "bullish",
+    "btc_dominance_pct": 55.5174,
+    "btc_dominance_lean": "neutral",
+    "total_crypto_mcap_usd": 1775174473269.2854,
+    "eth_btc_ratio": 0.032165,
+    "eth_btc_lean": "neutral",
+    "dxy": 106.808,
+    "dxy_lean": "bearish",
+    "dxy_source": "computed_ice_formula",
+    "dxy_calculation_note": "Computed from Alpha Vantage FX_DAILY closes (EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF) using ICE's published DXY formula. Null if any of the six FX pairs failed to fetch.",
+    "broad_dollar_index": 125.3748,
+    "broad_dollar_index_lean": "neutral",
+    "broad_dollar_index_note": "FRED DTWEXBGS (Nominal Broad U.S. Dollar Index, base Jan 2006=100) \u2014 a different, broader basket than ICE DXY. Not comparable in scale to dxy above.",
+    "spy_close": 729.61,
+    "spy_change_pct": -0.9046,
+    "spy_lean": "bearish",
+    "vix_close": 15.55,
+    "vix_lean": "neutral",
+    "tech_sector_lean": "bearish",
+    "tech_sector_source": "global_report"
+  },
+  "sentiment": {
+    "fear_greed_value": 13,
+    "fear_greed_label": "Extreme fear",
+    "fear_greed_lean": "bullish",
+    "cg_sentiment_votes_up_pct": 76.92,
+    "cg_sentiment_votes_down_pct": 23.08,
+    "sentiment_lean": "bullish",
+    "cg_twitter_followers": null,
+    "cg_reddit_subscribers": null,
+    "cg_reddit_active_48h": null,
+    "cg_telegram_users": null,
+    "cg_github_forks": null,
+    "cg_github_stars": null,
+    "cg_github_commits_4w": null,
+    "cp_reddit_subscribers": null,
+    "cp_github_contributors": null,
+    "cp_github_stars": null
+  },
+  "upcoming_events": {
+    "unlocks_next_30d": [],
+    "unlock_lean": "bullish"
+  },
+  "signal_summary": {
+    "signals_evaluated": 20,
+    "signals_available": 19,
+    "signals_null": 1,
+    "bullish_count": 3,
+    "bearish_count": 7,
+    "neutral_count": 9,
+    "overall_lean": "neutral",
+    "signals": {
+      "rsi_lean": "bullish",
+      "macd_lean": "bearish",
+      "ema200_lean": "neutral",
+      "bb_lean": "neutral",
+      "volume_lean": "bearish",
+      "oi_lean": null,
+      "funding_lean": "neutral",
+      "btc_ls_lean": "bearish",
+      "tvl_lean": "neutral",
+      "chain_fees_lean": "neutral",
+      "btc_dominance_lean": "neutral",
+      "eth_btc_lean": "neutral",
+      "dxy_lean": "bearish",
+      "broad_dollar_index_lean": "neutral",
+      "spy_lean": "bearish",
+      "vix_lean": "neutral",
+      "fear_greed_lean": "bullish",
+      "news_volume_lean": "bearish",
+      "sentiment_lean": "bullish",
+      "tech_sector_lean": "bearish"
+    }
+  },
+  "fetch_errors": [
+    "CoinPaprika coin detail \u2014 HTTP 403"
+  ]
+}
