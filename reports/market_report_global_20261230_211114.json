@@ -1,0 +1,441 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-12-30T21:10:10 UTC",
+    "report_type": "global",
+    "script_version": "2.0.0",
+    "schema_version": "3.0.0"
+  },
+  "market_structure": {
+    "total_market_cap_usd": 1787420327423.25,
+    "total_market_cap_change_24h_pct": -2.2604,
+    "total_volume_24h_usd": 55486992134.95,
+    "btc_dominance_pct": 54.203,
+    "eth_dominance_pct": 10.6374,
+    "total2_usd": 818584756771.98,
+    "total3_usd": 628449477271.14,
+    "active_cryptocurrencies": 20516,
+    "altcoin_season_index": 19,
+    "altcoin_season_label": "bitcoin_season",
+    "altcoin_season_lean": "bearish",
+    "altcoin_season_data_note": "Computed from 7d returns (CoinGecko free tier does not support 90d window)",
+    "top_gainers": [
+      {
+        "symbol": "BAN",
+        "name": "Comedian",
+        "price_change_24h_pct": 35.636,
+        "price_usd": 0.103333,
+        "market_cap_usd": 103328988
+      },
+      {
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price_change_24h_pct": 25.9921,
+        "price_usd": 0.073717,
+        "market_cap_usd": 595315303
+      },
+      {
+        "symbol": "DASH",
+        "name": "Dash",
+        "price_change_24h_pct": 12.3851,
+        "price_usd": 32.7,
+        "market_cap_usd": 421033532
+      },
+      {
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "price_change_24h_pct": 11.3392,
+        "price_usd": 956.3,
+        "market_cap_usd": 16353491439
+      },
+      {
+        "symbol": "HASH",
+        "name": "Provenance Blockchain",
+        "price_change_24h_pct": 10.9557,
+        "price_usd": 0.0064131,
+        "market_cap_usd": 397245648
+      }
+    ],
+    "top_losers": [
+      {
+        "symbol": "TAO",
+        "name": "Bittensor",
+        "price_change_24h_pct": -13.3073,
+        "price_usd": 152.05,
+        "market_cap_usd": 1783964855
+      },
+      {
+        "symbol": "FF",
+        "name": "Falcon Finance",
+        "price_change_24h_pct": -12.9178,
+        "price_usd": 0.02294597,
+        "market_cap_usd": 90687568
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price_change_24h_pct": -12.6873,
+        "price_usd": 4.37,
+        "market_cap_usd": 1207983969
+      },
+      {
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price_change_24h_pct": -12.3889,
+        "price_usd": 0.382686,
+        "market_cap_usd": 275008280
+      },
+      {
+        "symbol": "SN51",
+        "name": "lium",
+        "price_change_24h_pct": -12.2932,
+        "price_usd": 18.27,
+        "market_cap_usd": 98098405
+      }
+    ]
+  },
+  "btc": {
+    "price_usd": 48231,
+    "price_change_24h_pct": 0.4112,
+    "price_change_7d_pct": 2.5691,
+    "market_cap_usd": 970617536819,
+    "volume_24h_usd": 22349206983,
+    "direction": "neutral",
+    "oi_usd": 5659813847.78,
+    "funding_rate_latest": 9.691e-05,
+    "funding_rate_7d_avg": 6.221666666666667e-05,
+    "funding_lean": "neutral",
+    "long_short_ratio": 1.8233,
+    "long_account_pct": 64.58,
+    "short_account_pct": 35.42,
+    "btc_ls_lean": "bearish"
+  },
+  "eth": {
+    "price_usd": 1556.06,
+    "price_change_24h_pct": 1.1233,
+    "price_change_7d_pct": 2.8828,
+    "market_cap_usd": 190384012172,
+    "volume_24h_usd": 7837532051,
+    "eth_btc_ratio": 0.032263,
+    "eth_btc_lean": "neutral"
+  },
+  "defi": {
+    "total_defi_tvl_usd": 60110948868.79,
+    "stablecoin_market_cap_usd": 280125084375.48,
+    "stablecoin_dominance_pct": 15.672
+  },
+  "macro_news": {
+    "source": "finnhub",
+    "article_count_24h": 73,
+    "headlines": [
+      {
+        "headline": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
+        "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html",
+        "published_at": "2026-12-30T19:43:26Z"
+      },
+      {
+        "headline": "World shares stay down after Fed minutes, oil drops as US inventories rise - Reuters",
+        "summary": "World shares stay down after Fed minutes, oil drops as US inventories rise\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
+        "published_at": "2026-12-30T19:43:16Z"
+      },
+      {
+        "headline": "Kia to recall about 93,000 US vehicles over instrument panel display failure - Reuters",
+        "summary": "Kia to recall about 93,000 US vehicles over instrument panel display failure\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM0RBUU5pakFENm5pOHlPakY1WTExbjl5aFpTUU5Hd1BvLThWTW9OeFcyNU50SUtISzYzdWdYS1VER05wVmtTeUhsR1NDcjAwUERRVllkamM4UVJ6Yk40ejNIOVhjT243V1dYRmxPUW45OS1GV0JEQjZ6YTZhd3VwR2xPVmhYZXZwU2J6aUhOSDZKQm9JVU1uOHdIR3RQZ21PLXFPTENGY3FHU19kWEJvNFRCN2cyaGJORFFoY1VoTkxvM1E?oc=5",
+        "published_at": "2026-12-30T19:22:15Z"
+      },
+      {
+        "headline": "EXCLUSIVE: Trump saw Israeli intelligence suggesting Cuba threat, sources say - Reuters",
+        "summary": "EXCLUSIVE: Trump saw Israeli intelligence suggesting Cuba threat, sources say\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5",
+        "published_at": "2026-12-30T19:21:52Z"
+      },
+      {
+        "headline": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+        "summary": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+        "published_at": "2026-12-30T19:13:20Z"
+      },
+      {
+        "headline": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah - Reuters",
+        "summary": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVy1JWWhOeGJIdk82by12RmlrWTd6NXZrS084Z1FsWjJPOVlVSi1MMExRWFdKTkc4M1NzY3hMZmNsbm5NeTNVNnJLVTlIcjJFc1FtVW9BNUs5ekFBTTFuTGZTV2w0VGMwaGUzclZjTFFWbHZWZ0Q0QThMTloxVVVEY3hHdVhKdGdJTzgxT2xkWDViQ3kwbWdvT1JacU0wd3JjSFV3SzlpOEFpVTBYOE1pQXowcklVdzc3M2k2cWJqdm04MU01dENMQw?oc=5",
+        "published_at": "2026-12-30T18:58:54Z"
+      },
+      {
+        "headline": "Markets in 2026: Bombs, bonds and bots - Reuters",
+        "summary": "Markets in 2026: Bombs, bonds and bots\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54Z0pIOVdzYjJmaVJvVWxDUmdvSjRBbDhkR0MzQ0Z0dnJnNlE5MW9NajhHYUNPOTJXaTl0YjhyU3NnbmNjd3JxRmkxTXJGRURVWXRYRUFrdEc2Y2pHa0x6aWFxdkJVem5XUHFkYkhLVV9CcjVNNVBmdEtEWQ?oc=5",
+        "published_at": "2026-12-30T18:55:46Z"
+      },
+      {
+        "headline": "In-person career fairs in the age of AI: Why college kids will wait hours to talk to a human",
+        "summary": "As college students vie for internships and entry-level jobs, they're increasingly willing to wait in long lines to speak with humans at in-person career fairs.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/make-it/2026/12/30/gen-z-college-career-fairs.html",
+        "published_at": "2026-12-30T18:14:38Z"
+      },
+      {
+        "headline": "Malta's biggest bank partially resumes services after suspected cyber attack - Reuters",
+        "summary": "Malta's biggest bank partially resumes services after suspected cyber attack\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZmc5LS1HejRWeUxTbkF5VXdtMnNUVHJCOFRKbXJseFM3N01JQmVzN2kxTGFKd0lHQUh6U19GcTBsc2F4YmFRWFVMUE9rZHhaUDRNc0lHaHNlUXZMcm11Tmplb1ZhMGxkVE9odDM5NUR4bEFpMERhQ1hHdXM2M0tQaWplc01Xa1hOQ0cwMFVyX1M5TGcyeERMSUdDOWRkNWE1YnNVY1dwS1dLZEZCTURiU2tqNk5ZVGRxRGFldV9kZHdyZ3M?oc=5",
+        "published_at": "2026-12-30T18:01:43Z"
+      },
+      {
+        "headline": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports - Reuters",
+        "summary": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5",
+        "published_at": "2026-12-30T17:39:45Z"
+      }
+    ]
+  },
+  "macro": {
+    "dxy": 106.808,
+    "dxy_lean": "bearish",
+    "dxy_source": "computed_ice_formula",
+    "dxy_calculation_note": "Computed from Alpha Vantage FX_DAILY closes (EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF) using ICE's published DXY formula. Null if any of the six FX pairs failed to fetch.",
+    "broad_dollar_index": 125.3748,
+    "broad_dollar_index_lean": "neutral",
+    "broad_dollar_index_note": "FRED DTWEXBGS (Nominal Broad U.S. Dollar Index, base Jan 2006=100) \u2014 a different, broader basket than ICE DXY. Not comparable in scale to dxy above.",
+    "spy_close": 736.27,
+    "spy_change_pct": -0.3128,
+    "spy_lean": "neutral",
+    "vix_close": 15.55,
+    "vix_lean": "neutral",
+    "coinbase_btc_price_usd": 48232.96,
+    "coinbase_premium_pct": 0.004064,
+    "coinbase_premium_lean": "neutral"
+  },
+  "tech_equities": {
+    "fetched_at": "2026-12-30T21:10:10 UTC",
+    "stocks": {
+      "NVDA": {
+        "close": 136.67,
+        "change_pct": -2.4552,
+        "prev_close": 140.11
+      },
+      "AMD": {
+        "close": 473.05,
+        "change_pct": -0.8177,
+        "prev_close": 476.95
+      },
+      "TSM": {
+        "close": 341.38,
+        "change_pct": -0.3532,
+        "prev_close": 342.59
+      },
+      "SMCI": {
+        "close": 26.07,
+        "change_pct": -1.0251,
+        "prev_close": 26.34
+      },
+      "005930.KS": {
+        "close": null,
+        "change_pct": null,
+        "prev_close": null
+      },
+      "QQQ": {
+        "close": 669.63,
+        "change_pct": -0.7544,
+        "prev_close": 674.72
+      },
+      "SOXX": {
+        "close": 137.82,
+        "change_pct": -1.536,
+        "prev_close": 139.97
+      }
+    },
+    "tech_sector_lean": "bearish"
+  },
+  "etf_flows": {
+    "source": "sosovalue",
+    "data_date": "2026-12-29",
+    "total_net_inflow_usd": -12616620.93,
+    "total_net_assets_usd": 55261385884.86,
+    "total_value_traded_usd": 1336504532.9,
+    "cum_net_inflow_usd": 49228701593.76,
+    "flow_lean": "bearish",
+    "fetch_note": null
+  },
+  "liquidation_map": {
+    "source": "binance_futures",
+    "window_hours": 24,
+    "band_pct": 5.0,
+    "btc_reference_price": 48231,
+    "liq_clusters_above_usd": null,
+    "liq_clusters_below_usd": null,
+    "liq_pressure_lean": null,
+    "liq_count_above": 0,
+    "liq_count_below": 0,
+    "fetch_note": null
+  },
+  "sentiment": {
+    "fear_greed_value": 13,
+    "fear_greed_label": "Extreme fear",
+    "fear_greed_lean": "bullish"
+  },
+  "news": {
+    "source": "rss",
+    "article_count_24h": 45,
+    "positive_count": 7,
+    "negative_count": 13,
+    "neutral_count": 25,
+    "sentiment_ratio": 0.1556,
+    "news_volume_lean": "bearish",
+    "news_spike": true,
+    "top_headlines": [
+      {
+        "title": "Meta\u2019s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
+        "url": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
+        "published_at": "2026-12-30T20:56:52+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "OKB Lost 21% in 2026 Even With X Layer Deposits Up Nearly 1,200%",
+        "url": "https://bitcoinist.com/okb-price-prediction-2027-x-layer/",
+        "published_at": "2026-12-30T20:39:12+00:00",
+        "source": "Bitcoinist.com",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
+        "url": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-30T20:04:25+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
+        "url": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-30T19:38:27+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Cardano\u2019s 63% Fall Nearly Tripled ADA Cost of a $1 Million Budget",
+        "url": "https://bitcoinist.com/cardano-price-prediction-2027-ada-budget/",
+        "published_at": "2026-12-30T19:29:29+00:00",
+        "source": "Bitcoinist.com",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Trump signs DEATH BETS Act, banning prediction market bets on war and assassination",
+        "url": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058",
+        "published_at": "2026-12-30T19:13:50+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+        "url": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-30T19:09:45+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "An Anonymous GitHub User May Have Solved One of Math\u2019s Biggest Problems With Claude",
+        "url": "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude",
+        "published_at": "2026-12-30T18:46:04+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Bittensor co-founder pledges to repay users after $39M hack",
+        "url": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-30T18:25:50+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "SpaceX Stock Sinks After Musk\u2019s Engineers Get Caught Secretly Using Claude to Train Grok",
+        "url": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+        "published_at": "2026-12-30T17:46:32+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      }
+    ]
+  },
+  "signal_summary": {
+    "signals_evaluated": 17,
+    "signals_available": 16,
+    "signals_null": 1,
+    "bullish_count": 1,
+    "bearish_count": 7,
+    "neutral_count": 8,
+    "overall_lean": "neutral",
+    "signals": {
+      "market_cap_direction_lean": "bearish",
+      "btc_dominance_lean": "neutral",
+      "altcoin_season_lean": "bearish",
+      "btc_direction_lean": "neutral",
+      "btc_funding_lean": "neutral",
+      "btc_ls_lean": "bearish",
+      "eth_btc_lean": "neutral",
+      "dxy_lean": "bearish",
+      "broad_dollar_index_lean": "neutral",
+      "spy_lean": "neutral",
+      "vix_lean": "neutral",
+      "fear_greed_lean": "bullish",
+      "news_volume_lean": "bearish",
+      "tech_sector_lean": "bearish",
+      "coinbase_premium_lean": "neutral",
+      "etf_flow_lean": "bearish",
+      "liq_pressure_lean": null
+    }
+  },
+  "fetch_errors": [
+    "Finnhub 005930.KS quote \u2014 HTTP 403",
+    "Binance BTC liquidation clusters \u2014 HTTP 404"
+  ]
+}
