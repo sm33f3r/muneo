@@ -1,0 +1,441 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-12-31T21:10:09 UTC",
+    "report_type": "global",
+    "script_version": "2.0.0",
+    "schema_version": "3.0.0"
+  },
+  "market_structure": {
+    "total_market_cap_usd": 1816510552741.33,
+    "total_market_cap_change_24h_pct": -1.3344,
+    "total_volume_24h_usd": 75125668644.9,
+    "btc_dominance_pct": 54.4741,
+    "eth_dominance_pct": 10.6782,
+    "total2_usd": 826982100141.72,
+    "total3_usd": 633011225303.17,
+    "active_cryptocurrencies": 20503,
+    "altcoin_season_index": 19,
+    "altcoin_season_label": "bitcoin_season",
+    "altcoin_season_lean": "bearish",
+    "altcoin_season_data_note": "Computed from 7d returns (CoinGecko free tier does not support 90d window)",
+    "top_gainers": [
+      {
+        "symbol": "FLUID",
+        "name": "Fluid",
+        "price_change_24h_pct": 20.732,
+        "price_usd": 1.34,
+        "market_cap_usd": 112028675
+      },
+      {
+        "symbol": "KMNO",
+        "name": "Kamino",
+        "price_change_24h_pct": 12.1333,
+        "price_usd": 0.0197358,
+        "market_cap_usd": 125241223
+      },
+      {
+        "symbol": "HYPE",
+        "name": "Hyperliquid",
+        "price_change_24h_pct": 10.0189,
+        "price_usd": 70.98,
+        "market_cap_usd": 16669218910
+      },
+      {
+        "symbol": "ZAMA",
+        "name": "Zama",
+        "price_change_24h_pct": 9.2636,
+        "price_usd": 0.03823195,
+        "market_cap_usd": 95710596
+      },
+      {
+        "symbol": "QRL",
+        "name": "Quantum Resistant Ledger",
+        "price_change_24h_pct": 8.5312,
+        "price_usd": 1.23,
+        "market_cap_usd": 96386560
+      }
+    ],
+    "top_losers": [
+      {
+        "symbol": "MAGMA",
+        "name": "Magma Finance",
+        "price_change_24h_pct": -39.0485,
+        "price_usd": 2.33,
+        "market_cap_usd": 443530489
+      },
+      {
+        "symbol": "M",
+        "name": "MemeCore",
+        "price_change_24h_pct": -29.4442,
+        "price_usd": 0.345589,
+        "market_cap_usd": 800109116
+      },
+      {
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price_change_24h_pct": -15.9864,
+        "price_usd": 0.319072,
+        "market_cap_usd": 229292746
+      },
+      {
+        "symbol": "BAN",
+        "name": "Comedian",
+        "price_change_24h_pct": -13.4991,
+        "price_usd": 0.089172,
+        "market_cap_usd": 89169094
+      },
+      {
+        "symbol": "THETA",
+        "name": "Theta Network",
+        "price_change_24h_pct": -8.7138,
+        "price_usd": 0.093012,
+        "market_cap_usd": 93011734
+      }
+    ]
+  },
+  "btc": {
+    "price_usd": 49212,
+    "price_change_24h_pct": 2.0817,
+    "price_change_7d_pct": 1.7824,
+    "market_cap_usd": 990364461840,
+    "volume_24h_usd": 33071390793,
+    "direction": "bullish",
+    "oi_usd": 5745100217.47,
+    "funding_rate_latest": 0.0001,
+    "funding_rate_7d_avg": 6.069714285714286e-05,
+    "funding_lean": "neutral",
+    "long_short_ratio": 1.8769,
+    "long_account_pct": 65.24,
+    "short_account_pct": 34.76,
+    "btc_ls_lean": "bearish"
+  },
+  "eth": {
+    "price_usd": 1586.08,
+    "price_change_24h_pct": 1.931,
+    "price_change_7d_pct": 3.3558,
+    "market_cap_usd": 194061144131,
+    "volume_24h_usd": 10607570520,
+    "eth_btc_ratio": 0.03223,
+    "eth_btc_lean": "neutral"
+  },
+  "defi": {
+    "total_defi_tvl_usd": 60693335583.78,
+    "stablecoin_market_cap_usd": 279821021938.02,
+    "stablecoin_dominance_pct": 15.4043
+  },
+  "macro_news": {
+    "source": "finnhub",
+    "article_count_24h": 53,
+    "headlines": [
+      {
+        "headline": "New York increases Times Square New Year's Eve security amid overseas conflicts - Reuters",
+        "summary": "New York increases Times Square New Year's Eve security amid overseas conflicts\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM1U0VXU3U2pqTXdpRWVsQjZ1NjlEWkx1OVRrcDhOeExIaEJOa3RvdW91eEY0dl9CNlZReE9rMjdOZzdoWUs4X1RiTUR3dnlVQ21wbW4tckZOVG9QUGZzX2FaYmZNTWktcEdfV3BOQThXdUU3SkItejViMy0wYzJFMnJoNG1oRHF3UHVpOUhxUTdyN0hKWGQ3RDV1czJNLVFJc3hFak9OZWZmaW9tUTJrckExSTAybjlwY3RTXzZBc0ljSm1mWXkxOA?oc=5",
+        "published_at": "2026-12-31T20:15:15Z"
+      },
+      {
+        "headline": "Oil surges 7% as Trump weighs resuming Iran strikes - Reuters",
+        "summary": "Oil surges 7% as Trump weighs resuming Iran strikes\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
+        "published_at": "2026-12-31T20:03:15Z"
+      },
+      {
+        "headline": "Dollar posts best year in a decade - Reuters",
+        "summary": "Dollar posts best year in a decade\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xYkRGMk0zUFF1WFROX2QxZzVQeWRtSmtIMnoyRkRVU2FQWHBwVnU1MG5TMm0ybkdfM05aM3R4VlRienJzNWMwRnE1ZV9vbVJGVFMxZjdaWDM1LTJ0elI0VDJ3NVFQTU9zSDdNV2ctazNPeDBRbFBRRVJB?oc=5",
+        "published_at": "2026-12-31T19:52:41Z"
+      },
+      {
+        "headline": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
+        "summary": "Iran says it is ready for renewed war as Trump weighs resuming strikes\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+        "published_at": "2026-12-31T19:43:39Z"
+      },
+      {
+        "headline": "Our top and bottom 3 stocks this year \u2014 and what the laggards need to get back on track",
+        "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
+        "published_at": "2026-12-31T19:29:07Z"
+      },
+      {
+        "headline": "Traders expect three Fed rate hikes by June as inflation risks rise - Reuters",
+        "summary": "Traders expect three Fed rate hikes by June as inflation risks rise\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
+        "published_at": "2026-12-31T19:20:48Z"
+      },
+      {
+        "headline": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
+        "summary": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
+        "published_at": "2026-12-31T19:19:55Z"
+      },
+      {
+        "headline": "Precious metals market report will not be published on Friday, Jan 1 - Reuters",
+        "summary": "Precious metals market report will not be published on Friday, Jan 1\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
+        "published_at": "2026-12-31T19:03:45Z"
+      },
+      {
+        "headline": "UN rights chief urges probe of strike in Sudan that killed Al Jazeera cameraman - Reuters",
+        "summary": "UN rights chief urges probe of strike in Sudan that killed Al Jazeera cameraman\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbzVuc1JieGJKbnh1bDRyU0M4blUtSG1GcFNuN0JXak1fRDZUTTJLUjhqUHJ4bGZmTVB6NGVDbUdIOFlfLTZuSTRUakIyYU9zNEthWTRKTUs4THlkcmlmTk9BT1N2OEt3WnA3VVRITFpHTklqVThISTdPRmtBZ1d2N0NIRENKMUNuVTBLU09wTHpSMFNIb0lPYWZBQ3F4THVWZUZTM0ZESnFoUEl0Z1pCU0lrdU9ORTEweGF0RnpjRTc?oc=5",
+        "published_at": "2026-12-31T17:42:16Z"
+      },
+      {
+        "headline": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist - Reuters",
+        "summary": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMUtqc3J1d0VHZlZDOFFQdnI1WVVqODNwa2tNR3l3ZkU2Uk01LV9GXzdLX3MyV19xRGliN1N0emZSMHpkUUNRN2g5NmZaX2xGdGNfcXdoTEFHbG9WTDV2U0IyUTl1NXN4bmdScU8tbUJqYTA3QzcyVVVyamotSHhETUhVdTFlU09GOU5Na3lnZG5qWnBCVGNveEttYnB3TnB3dTJlcmpDdzZQc1JTZWJhd1JBMA?oc=5",
+        "published_at": "2026-12-31T17:40:49Z"
+      }
+    ]
+  },
+  "macro": {
+    "dxy": 106.9812,
+    "dxy_lean": "neutral",
+    "dxy_source": "computed_ice_formula",
+    "dxy_calculation_note": "Computed from Alpha Vantage FX_DAILY closes (EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF) using ICE's published DXY formula. Null if any of the six FX pairs failed to fetch.",
+    "broad_dollar_index": 125.3748,
+    "broad_dollar_index_lean": "neutral",
+    "broad_dollar_index_note": "FRED DTWEXBGS (Nominal Broad U.S. Dollar Index, base Jan 2006=100) \u2014 a different, broader basket than ICE DXY. Not comparable in scale to dxy above.",
+    "spy_close": 729.61,
+    "spy_change_pct": -0.9046,
+    "spy_lean": "bearish",
+    "vix_close": 16.82,
+    "vix_lean": "neutral",
+    "coinbase_btc_price_usd": 49107.75,
+    "coinbase_premium_pct": -0.211839,
+    "coinbase_premium_lean": "bearish"
+  },
+  "tech_equities": {
+    "fetched_at": "2026-12-31T21:10:09 UTC",
+    "stocks": {
+      "NVDA": {
+        "close": 134.85,
+        "change_pct": -1.3317,
+        "prev_close": 136.67
+      },
+      "AMD": {
+        "close": 466.37,
+        "change_pct": -1.4121,
+        "prev_close": 473.05
+      },
+      "TSM": {
+        "close": 339.09,
+        "change_pct": -0.6708,
+        "prev_close": 341.38
+      },
+      "SMCI": {
+        "close": 25.65,
+        "change_pct": -1.611,
+        "prev_close": 26.07
+      },
+      "005930.KS": {
+        "close": null,
+        "change_pct": null,
+        "prev_close": null
+      },
+      "QQQ": {
+        "close": 662.52,
+        "change_pct": -1.0618,
+        "prev_close": 669.63
+      },
+      "SOXX": {
+        "close": 135.682,
+        "change_pct": -1.5513,
+        "prev_close": 137.82
+      }
+    },
+    "tech_sector_lean": "bearish"
+  },
+  "etf_flows": {
+    "source": "sosovalue",
+    "data_date": "2026-12-30",
+    "total_net_inflow_usd": 53145057.92,
+    "total_net_assets_usd": 55789698092.15,
+    "total_value_traded_usd": 1699378315.0,
+    "cum_net_inflow_usd": 49281846651.68,
+    "flow_lean": "bullish",
+    "fetch_note": null
+  },
+  "liquidation_map": {
+    "source": "binance_futures",
+    "window_hours": 24,
+    "band_pct": 5.0,
+    "btc_reference_price": 49212,
+    "liq_clusters_above_usd": null,
+    "liq_clusters_below_usd": null,
+    "liq_pressure_lean": null,
+    "liq_count_above": 0,
+    "liq_count_below": 0,
+    "fetch_note": null
+  },
+  "sentiment": {
+    "fear_greed_value": 14,
+    "fear_greed_label": "Extreme fear",
+    "fear_greed_lean": "bullish"
+  },
+  "news": {
+    "source": "rss",
+    "article_count_24h": 27,
+    "positive_count": 2,
+    "negative_count": 10,
+    "neutral_count": 15,
+    "sentiment_ratio": 0.0741,
+    "news_volume_lean": "bearish",
+    "news_spike": true,
+    "top_headlines": [
+      {
+        "title": "Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide",
+        "url": "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332",
+        "published_at": "2026-12-31T19:31:02+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
+        "url": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106",
+        "published_at": "2026-12-31T19:01:38+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
+        "url": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
+        "published_at": "2026-12-31T18:01:03+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Crypto\u2019s New Year\u2019s resolutions: What industry leaders want to see in 2027",
+        "url": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-31T18:00:00+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Sen. Blumenthal presses Polymarket CEO over suspicious bets ahead of US strikes on Cuba",
+        "url": "https://www.theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102",
+        "published_at": "2026-12-31T17:41:02+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+        "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-31T17:32:01+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Ethereum Fell From 80% of RWA Volume to 14%. Here\u2019s Who Took It",
+        "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979",
+        "published_at": "2026-12-31T17:00:00+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+        "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2026-12-31T16:59:29+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
+        "url": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
+        "published_at": "2026-12-31T16:01:03+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Fake Android VPN app gives hackers access to crypto wallet private keys: Kaspersky",
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087",
+        "published_at": "2026-12-31T14:54:45+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      }
+    ]
+  },
+  "signal_summary": {
+    "signals_evaluated": 17,
+    "signals_available": 16,
+    "signals_null": 1,
+    "bullish_count": 3,
+    "bearish_count": 6,
+    "neutral_count": 7,
+    "overall_lean": "neutral",
+    "signals": {
+      "market_cap_direction_lean": "neutral",
+      "btc_dominance_lean": "neutral",
+      "altcoin_season_lean": "bearish",
+      "btc_direction_lean": "bullish",
+      "btc_funding_lean": "neutral",
+      "btc_ls_lean": "bearish",
+      "eth_btc_lean": "neutral",
+      "dxy_lean": "neutral",
+      "broad_dollar_index_lean": "neutral",
+      "spy_lean": "bearish",
+      "vix_lean": "neutral",
+      "fear_greed_lean": "bullish",
+      "news_volume_lean": "bearish",
+      "tech_sector_lean": "bearish",
+      "coinbase_premium_lean": "bearish",
+      "etf_flow_lean": "bullish",
+      "liq_pressure_lean": null
+    }
+  },
+  "fetch_errors": [
+    "Finnhub 005930.KS quote \u2014 HTTP 403",
+    "Binance BTC liquidation clusters \u2014 HTTP 404"
+  ]
+}
