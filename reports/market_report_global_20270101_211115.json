@@ -1,0 +1,441 @@
+{
+  "report_metadata": {
+    "generated_at": "2027-01-01T21:10:11 UTC",
+    "report_type": "global",
+    "script_version": "2.0.0",
+    "schema_version": "3.0.0"
+  },
+  "market_structure": {
+    "total_market_cap_usd": 1792331635106.25,
+    "total_market_cap_change_24h_pct": -3.4517,
+    "total_volume_24h_usd": 37947378070.27,
+    "btc_dominance_pct": 54.0039,
+    "eth_dominance_pct": 10.7846,
+    "total2_usd": 824403163181.62,
+    "total3_usd": 631107075424.65,
+    "active_cryptocurrencies": 20481,
+    "altcoin_season_index": 52,
+    "altcoin_season_label": "neutral",
+    "altcoin_season_lean": "neutral",
+    "altcoin_season_data_note": "Computed from 7d returns (CoinGecko free tier does not support 90d window)",
+    "top_gainers": [
+      {
+        "symbol": "MAGMA",
+        "name": "Magma Finance",
+        "price_change_24h_pct": 44.3487,
+        "price_usd": 3.39,
+        "market_cap_usd": 644598189
+      },
+      {
+        "symbol": "BAN",
+        "name": "Comedian",
+        "price_change_24h_pct": 35.981,
+        "price_usd": 0.120861,
+        "market_cap_usd": 120856243
+      },
+      {
+        "symbol": "GOMINING",
+        "name": "GoMining Token",
+        "price_change_24h_pct": 18.1317,
+        "price_usd": 0.36898,
+        "market_cap_usd": 148397242
+      },
+      {
+        "symbol": "UB",
+        "name": "Unibase",
+        "price_change_24h_pct": 14.3536,
+        "price_usd": 0.092555,
+        "market_cap_usd": 150364025
+      },
+      {
+        "symbol": "QNT",
+        "name": "Quant",
+        "price_change_24h_pct": 12.6191,
+        "price_usd": 128.18,
+        "market_cap_usd": 1865813242
+      }
+    ],
+    "top_losers": [
+      {
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price_change_24h_pct": -12.498,
+        "price_usd": 0.279222,
+        "market_cap_usd": 200655398
+      },
+      {
+        "symbol": "CAP",
+        "name": "Cap",
+        "price_change_24h_pct": -7.6996,
+        "price_usd": 0.087732,
+        "market_cap_usd": 110800197
+      },
+      {
+        "symbol": "SN51",
+        "name": "lium",
+        "price_change_24h_pct": -7.5593,
+        "price_usd": 17.3,
+        "market_cap_usd": 93087046
+      },
+      {
+        "symbol": "SENT",
+        "name": "Sentient",
+        "price_change_24h_pct": -5.1548,
+        "price_usd": 0.02518103,
+        "market_cap_usd": 182257331
+      },
+      {
+        "symbol": "S",
+        "name": "Sonic",
+        "price_change_24h_pct": -4.7076,
+        "price_usd": 0.02410113,
+        "market_cap_usd": 105679936
+      }
+    ]
+  },
+  "btc": {
+    "price_usd": 48472,
+    "price_change_24h_pct": -1.4755,
+    "price_change_7d_pct": -1.3139,
+    "market_cap_usd": 975467237147,
+    "volume_24h_usd": 15773014204,
+    "direction": "bearish",
+    "oi_usd": 5764522372.41,
+    "funding_rate_latest": 2.312e-05,
+    "funding_rate_7d_avg": 4.858666666666666e-05,
+    "funding_lean": "neutral",
+    "long_short_ratio": 1.9386,
+    "long_account_pct": 65.97,
+    "short_account_pct": 34.03,
+    "btc_ls_lean": "bearish"
+  },
+  "eth": {
+    "price_usd": 1590.25,
+    "price_change_24h_pct": 0.3593,
+    "price_change_7d_pct": 1.6945,
+    "market_cap_usd": 194575705442,
+    "volume_24h_usd": 5374086623,
+    "eth_btc_ratio": 0.032808,
+    "eth_btc_lean": "bullish"
+  },
+  "defi": {
+    "total_defi_tvl_usd": 61007745310.52,
+    "stablecoin_market_cap_usd": 280043280269.71,
+    "stablecoin_dominance_pct": 15.6245
+  },
+  "macro_news": {
+    "source": "finnhub",
+    "article_count_24h": 25,
+    "headlines": [
+      {
+        "headline": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+        "summary": "President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+        "published_at": "2027-01-01T20:58:33Z"
+      },
+      {
+        "headline": "Cuba, Nicaragua depending on China for drone systems, US intelligence says - Reuters",
+        "summary": "Cuba, Nicaragua depending on China for drone systems, US intelligence says\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCSUlXUHY2Ml84VGJhc0FQRUtwaHlnbnZCM1lEVlJkMTNMQ0JaOUg3bG1pZ1BOWUdncUVKSUxsSDY0RjFjSFpyY3d5a2NXS1lBbXEzemRQTjNNbURKX1gxOThuVzF0ZWdkSnVTTUJIWXpSb0FCRlJpbmljVDI4bVhqb0kyX1FlZ3BuSTBpRko3M0htWkVWZXlvdw?oc=5",
+        "published_at": "2027-01-01T17:24:20Z"
+      },
+      {
+        "headline": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure - Reuters",
+        "summary": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXBDME03ZHpTeHM0SmJ1OEFHWlQ2UlF3VDBTUG5xb2J4dU5fMHNsdkhRZlhrTTRETTZ1TGdydjFCckNtMnJtV2FwRV9nZ3NsUVB4TzF3NERVNXItMldlOXU1dFJLMWJJU3U0NWZ3Z1dvLUstejZxQmV2SC1HdWhyNUlkcjF3LUJmTWRkUXBGejNBbzg5WWh0S2t5dDhnbG5rTmx1MExhWFZVWmdtNEUySEg4aUJPMWxiVzZxWW1yTTlvQjVN?oc=5",
+        "published_at": "2027-01-01T16:08:07Z"
+      },
+      {
+        "headline": "PODCAST: British tobacco ban, Canada tariffs and AI hacking - Reuters",
+        "summary": "PODCAST: British tobacco ban, Canada tariffs and AI hacking\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWp0T2JfUnlFRnpKQkRKeGtVcHNEaTZ5NjF2bzB4UExOYkVSM1ZkTVVtZnNoTUtFVlpjTURZZDBfdnZnRWV2cWpyUFRzMXVuaWEzbmFLd1hrbjIyenlGV19ya2VfcXVLRVNSaVRLMHZISVdqSTY4RURWRmpCV2RGU3dPMVY4LXI0cXN6NWJTLXp4YVlN?oc=5",
+        "published_at": "2027-01-01T15:39:31Z"
+      },
+      {
+        "headline": "Britain becomes first in Europe to enforce generational tobacco sales ban - Reuters",
+        "summary": "Britain becomes first in Europe to enforce generational tobacco sales ban\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSmt3ODRoUnVUUzJDVDY3SDNMa1daZWUwcEJHb292RS0tcnctU3JpNGZNLThsbWhLcGNYaW92dmM5a2RmLTJBNWtRMTFBUW51Z0piMlg5eUxRSEszZGRFclZZN05GRHlabkpDX3ZQWi05X25BYjhMMFVpQzFmUkhVVlhaTTRnLWNJVS1KdUJNWWlqUVQ2czFJMUdQamdDanZ6MkktUHZMTDA5dWpaWmp2VVM4MEdnSGw4Z3hKdU1UekZQSldKeXJ0WVFVU2c5eVZSZkJ6bDdn?oc=5",
+        "published_at": "2027-01-01T15:05:15Z"
+      },
+      {
+        "headline": "Lebanon says 24 security personnel were wounded in New Year's Eve protests - Reuters",
+        "summary": "Lebanon says 24 security personnel were wounded in New Year's Eve protests\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcU5NREhrY2JOY1BObkhvNU10MmtvaU9zeGFNQkxOdkpLYzZCNXBGcUZRUWNURk1Fc1dyR1hNQ1E1NUVwR0RWdEdtSmxiSGhVdU82d0ZzOWdwaDVGYXJUdUhuaGU3eEJ2OUJmTGpybVAzemhUT1VXYjQycThCMmJYbktySklNZ1NvWEk2NXFIWmtOSUxfLTR5ZE4zUVhKSTVnWmxJejcwbWZManRJdHBkdmZoT3ZfQVJMTWhzTFh4N2tCZw?oc=5",
+        "published_at": "2027-01-01T14:09:12Z"
+      },
+      {
+        "headline": "Sales of Chinese cars in Norway rise in 2026, despite some security concerns - Reuters",
+        "summary": "Sales of Chinese cars in Norway rise in 2026, despite some security concerns\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbnRUUXhiVk9ZYzNEV0wtQ1FVdFlDai12X1hMZXZydlVWZU9oUDFkRzgtNmM1eU85eHkwbmNHdEE4aGtXTFVvQ05XMjVUN1F1d1JUZ1UwR3BqZnhiaTFleGR2Zk1JZE1CaENHenFuZU5qLXhPalRTSTR3eU1XU29XUk1rT2EzZWxsN180?oc=5",
+        "published_at": "2027-01-01T13:54:01Z"
+      },
+      {
+        "headline": "India cuts windfall tax on diesel exports to zero - Reuters",
+        "summary": "India cuts windfall tax on diesel exports to zero\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPblMwYXI3d1FkRHV0NmhGMnZnMldoVGdxZTYtOHZ6bmF3MkNQM2V2Y2V0ak1FdHNhTTR0akxrdTdQb01mbXllT3BvWmkycXdrUEZXRmZEbWMwOEx1d2YwUnh4N2dQb2VUZ0JkSDV0Umd1YjduRHpnRGlJeW9DRVNqMDRpaXpSY0l3bnA0Y2JfX1Q3b3ExR3c?oc=5",
+        "published_at": "2027-01-01T12:07:20Z"
+      },
+      {
+        "headline": "Pope Leo urges Mozambique to protect Christians after deadly attacks - Reuters",
+        "summary": "Pope Leo urges Mozambique to protect Christians after deadly attacks\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV0FyUjVvbjdjV1NsMUNYNkFfQ2Y0V0VBM1BqNjJNeGhGYVVsb29BQzFsamV2NlI2NllBU0xHY2psMjNhMlpTTDBOSGFSdE03S1NPSWwxX3dqZlp5ZDNkVzRwWUhyTTI1M2M0aHNPREc5OUkwX1BtYTZCYjE5Umw4MEVlaUEzazRpRExqTDJYYWlTMFJucnV0WWUxQllrTEVzV0ZjSmJQUjVBRnpFUU5WWjJmMzc?oc=5",
+        "published_at": "2027-01-01T12:01:44Z"
+      },
+      {
+        "headline": "India's Maruti Suzuki says dealer inventory at just one day amid fire incident at supplier - Reuters",
+        "summary": "India's Maruti Suzuki says dealer inventory at just one day amid fire incident at supplier\u00a0\u00a0Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdWRmMk82QU5aOUdmYndvbnRGREtmTU55R0s2RUFQOEs0bHo4MjBHQy1VaVZwaDR0LTF0UHV4d0JMOU1SWnJrQXdZcHl6elQxeGJPNkRFQWN4Y3R2dUZ2bzVfQTNBSGI1bUllVnV2UjlIOGswLXJhTUZFRTdwSk1MbDM1X3FIcmlkdEZCOVpFcDh5dEpJaWdVdkNncDNZYk5RMkl3ZjFEcHlEVG1NWEpiTnpBSHBwOWV2SXpwSjI2M00?oc=5",
+        "published_at": "2027-01-01T11:37:33Z"
+      }
+    ]
+  },
+  "macro": {
+    "dxy": 107.4785,
+    "dxy_lean": "bearish",
+    "dxy_source": "computed_ice_formula",
+    "dxy_calculation_note": "Computed from Alpha Vantage FX_DAILY closes (EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF) using ICE's published DXY formula. Null if any of the six FX pairs failed to fetch.",
+    "broad_dollar_index": 125.3748,
+    "broad_dollar_index_lean": "neutral",
+    "broad_dollar_index_note": "FRED DTWEXBGS (Nominal Broad U.S. Dollar Index, base Jan 2006=100) \u2014 a different, broader basket than ICE DXY. Not comparable in scale to dxy above.",
+    "spy_close": 723.41,
+    "spy_change_pct": -0.8498,
+    "spy_lean": "bearish",
+    "vix_close": 16.82,
+    "vix_lean": "neutral",
+    "coinbase_btc_price_usd": 48314.18,
+    "coinbase_premium_pct": -0.32559,
+    "coinbase_premium_lean": "bearish"
+  },
+  "tech_equities": {
+    "fetched_at": "2027-01-01T21:10:11 UTC",
+    "stocks": {
+      "NVDA": {
+        "close": 134.85,
+        "change_pct": -1.3317,
+        "prev_close": 136.67
+      },
+      "AMD": {
+        "close": 466.37,
+        "change_pct": -1.4121,
+        "prev_close": 473.05
+      },
+      "TSM": {
+        "close": 339.09,
+        "change_pct": -0.6708,
+        "prev_close": 341.38
+      },
+      "SMCI": {
+        "close": 25.65,
+        "change_pct": -1.611,
+        "prev_close": 26.07
+      },
+      "005930.KS": {
+        "close": null,
+        "change_pct": null,
+        "prev_close": null
+      },
+      "QQQ": {
+        "close": 662.52,
+        "change_pct": -1.0618,
+        "prev_close": 669.63
+      },
+      "SOXX": {
+        "close": 135.67,
+        "change_pct": -1.56,
+        "prev_close": 137.82
+      }
+    },
+    "tech_sector_lean": "bearish"
+  },
+  "etf_flows": {
+    "source": "sosovalue",
+    "data_date": "2026-12-31",
+    "total_net_inflow_usd": -32336873.4,
+    "total_net_assets_usd": 56796623064.73,
+    "total_value_traded_usd": 2320560641.9,
+    "cum_net_inflow_usd": 49249509778.28,
+    "flow_lean": "bearish",
+    "fetch_note": null
+  },
+  "liquidation_map": {
+    "source": "binance_futures",
+    "window_hours": 24,
+    "band_pct": 5.0,
+    "btc_reference_price": 48472,
+    "liq_clusters_above_usd": null,
+    "liq_clusters_below_usd": null,
+    "liq_pressure_lean": null,
+    "liq_count_above": 0,
+    "liq_count_below": 0,
+    "fetch_note": null
+  },
+  "sentiment": {
+    "fear_greed_value": 14,
+    "fear_greed_label": "Extreme fear",
+    "fear_greed_lean": "bullish"
+  },
+  "news": {
+    "source": "rss",
+    "article_count_24h": 13,
+    "positive_count": 1,
+    "negative_count": 3,
+    "neutral_count": 9,
+    "sentiment_ratio": 0.0769,
+    "news_volume_lean": "bearish",
+    "news_spike": false,
+    "top_headlines": [
+      {
+        "title": "How crypto VC changed in 2026 and how liquid funds traded in a bear market",
+        "url": "https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126",
+        "published_at": "2027-01-01T20:04:02+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+        "url": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
+        "published_at": "2027-01-01T18:01:03+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "New year, new Congress poised to crash crypto\u2019s party as Warren, Waters and Brown take charge",
+        "url": "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986",
+        "published_at": "2027-01-01T18:01:02+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "negative",
+          "score": -1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Where crypto\u2019s biggest predictions went wrong in 2026",
+        "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2027-01-01T17:13:39+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+        "url": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2027-01-01T16:14:13+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
+        "url": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check",
+        "published_at": "2027-01-01T16:01:04+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Prediction market mania: Where do they go from here?",
+        "url": "https://www.theblock.co/news/regulation/2027-01-01-prediction-market-mania-where-do-they-go-from-here-455911",
+        "published_at": "2027-01-01T15:01:02+00:00",
+        "source": "The Block",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
+        "url": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
+        "published_at": "2027-01-01T14:01:03+00:00",
+        "source": "Decrypt",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+        "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2027-01-01T13:33:03+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "positive",
+          "score": 1.0
+        },
+        "is_breaking": false
+      },
+      {
+        "title": "Here\u2019s what happened in crypto today",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published_at": "2027-01-01T13:31:03+00:00",
+        "source": "Cointelegraph.com News",
+        "sentiment": {
+          "polarity": "neutral",
+          "score": 0.0
+        },
+        "is_breaking": false
+      }
+    ]
+  },
+  "signal_summary": {
+    "signals_evaluated": 17,
+    "signals_available": 16,
+    "signals_null": 1,
+    "bullish_count": 2,
+    "bearish_count": 9,
+    "neutral_count": 5,
+    "overall_lean": "slight_bearish",
+    "signals": {
+      "market_cap_direction_lean": "bearish",
+      "btc_dominance_lean": "neutral",
+      "altcoin_season_lean": "neutral",
+      "btc_direction_lean": "bearish",
+      "btc_funding_lean": "neutral",
+      "btc_ls_lean": "bearish",
+      "eth_btc_lean": "bullish",
+      "dxy_lean": "bearish",
+      "broad_dollar_index_lean": "neutral",
+      "spy_lean": "bearish",
+      "vix_lean": "neutral",
+      "fear_greed_lean": "bullish",
+      "news_volume_lean": "bearish",
+      "tech_sector_lean": "bearish",
+      "coinbase_premium_lean": "bearish",
+      "etf_flow_lean": "bearish",
+      "liq_pressure_lean": null
+    }
+  },
+  "fetch_errors": [
+    "Finnhub 005930.KS quote \u2014 HTTP 403",
+    "Binance BTC liquidation clusters \u2014 HTTP 404"
+  ]
+}
